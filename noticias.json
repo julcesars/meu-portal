@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-07T01:39:20.599735+00:00",
+  "updated": "2026-12-07T10:48:37.124357+00:00",
   "thenews": [
+    {
+      "title": "07/12/2026",
+      "url": "https://thenewscc.beehiiv.com/p/07-12-2026",
+      "summary": "tudo que você precisa saber pra começar seu dia bem e informado",
+      "date": "2026-12-07T09:02:00+00:00",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a4b16bec-a54e-4c97-aa78-7c5b1a8b581e/image.png"
+    },
     {
       "title": "SUNDAY'S EDITION (06/12)",
       "url": "https://thenewscc.beehiiv.com/p/sundays-edition-06-12",
@@ -98,13 +105,6 @@
       "summary": "tudo que você precisa saber pra começar seu dia bem e informado",
       "date": "2026-11-28T09:02:00+00:00",
       "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/ac1ac0fb-dd52-406d-8991-212a51ceec35/1uG9dOAM4arBR5oHgy2mt-.webp"
-    },
-    {
-      "title": "NIGHT #360",
-      "url": "https://thenewscc.beehiiv.com/p/night-360",
-      "summary": "27/11/2026",
-      "date": "2026-11-27T21:18:52+00:00",
-      "image": ""
     }
   ],
   "andreazza": [
@@ -123,10 +123,10 @@
       "image": ""
     },
     {
-      "title": "Andreazza: O caso Van Hatten. A imunidade parlamentar sob o Direito Xandônico | Estadão Analisa - Estadão",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNa1VxUktKUkVDMVBmR3RsT1dYcFg4R19LYm5DUnFQcElUeHEyRF95RHNOQTJsVGljMk1JVUMwcVFTZ3JQOEM3a2JtSmZ5bEl2dnNOR3dna1F0X1cwd1hUaTFDaV9aWW9GQXhmMWxFNkpFRVEyakp1dUlINGlUQWk2c2hrdFRYWVpzZXQ5X3I5MVJsQWE0bFN6MkFUaHczemZ6ekJVYW9VRkpPcmxIbVVjdlNqU3pvRkJOcmZ1LVZRaWoxS0tuamNieF9rSGJwWXAtUEJOQlZLYVBQS1h40gHiAUFVX3lxTE0zNGlyRjVSWHpVLU9IODdISDFMdkVzUWhTcjl4OHRqOThheFkxSEVISnc2NExLcmxiTzhrVUoxaUFya2laakNQVWFNWF91cTRnRElaZDRfUmR3SFdpRElmMkpCRDZudWN0Ri1DLUNqZWtiMm5jZmdPdkJCRVNpdGlmWHJ6REpGRTIxVFVUYXVRMEZHRFlDQzhzanRfWldJWExyZzU5QXZYT0RmaGc3M0tBcXhJZlloSE0waFZBYWtQTmJURk9KWnhWUnBrejBkdVhIVmNEVU16cGdQRE5pUm1lR2c?oc=5",
-      "summary": "Andreazza: O caso Van Hatten. A imunidade parlamentar sob o Direito Xandônico | Estadão Analisa Estadão",
-      "date": "2026-11-25T08:00:00+00:00",
+      "title": "Carlos Andreazza: Trabuco ou Trabuco | Estadão Analisa - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUTh6UndKOHR4N05lSTZqWVVNV3cweXdyUFlMX2U0bmhBTUhxY0hvYmFkX2puU29rSThuTWs5V0VGUEhFT0hOV0xFZTJENGl2OVBYMjJLVkJzQTNzSThSVjR4eGFGckt5czJ3MHI0OS1Dc19nVGtqNDNCTWtQN0VlM2ZBVUc4enJKWnhUZ2V2WmF3MjJxRkJQZE9xSF9vTUUzTG42MkhtRQ?oc=5",
+      "summary": "Carlos Andreazza: Trabuco ou Trabuco | Estadão Analisa Estadão",
+      "date": "2026-11-27T08:00:00+00:00",
       "image": ""
     },
     {
@@ -137,10 +137,10 @@
       "image": ""
     },
     {
-      "title": "Andreazza: STF da patota. Lula prestigia o clubinho Gilmar-Alcolumbre | Estadão Analisa - Estadão",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd2VuX1pJTWRsOXdITEt4V3JMV3pTVS1hX2R2UTJRNjR1MGIxZXJfTnNZV2hDQVpuZDliY3pkYmNjdzRlUG5mMkkxNlIzMTN1MlNRNkdFb2xsWER4Y0JyeV9NWHZtQURjeXFScTJqLXlSNEtRc201c1lEdHhvdDhhanNXNHR0Ujdma05WT1dVR29XZUEyZmxJTkpFVUgzY2psa0w3QWxYNHhLSHEzb0lxdG5GYzBPV3JnSWhKV3NaVVg5TnoyS19KcnlJMmtyVTRGalHSAdcBQVVfeXFMTWhVUWlxNXdXeHNZV2R2eHV2X1hJMkZ6Vld1NldPY2J4eUY0ZExDS0RWeE5VQ2E2ZEdDejE3dU5Cd3RmcVFvNnBsMUR5bWI3U0c0WGFDWGgxTTJWOUIyc0VsSzVGbGRYVXgzZlBJb0ZiNkFwVVNnbHFBckVQSGdJMTFEZGxwWk9KcnZpQnFWYkJtbWJyYmR0RjJHaDk3STdpWVlGWHBSbzFIY1VlaWdpd0xFZTlYNG85d1dDRkx3Wk84M3MycjF5WlR0OVh6V2M0YzFnbXJFbFk?oc=5",
-      "summary": "Andreazza: STF da patota. Lula prestigia o clubinho Gilmar-Alcolumbre | Estadão Analisa Estadão",
-      "date": "2026-12-01T09:50:18+00:00",
+      "title": "Andreazza: Andrei Rodrigues enrolado na blindagem a Alexandre de Moraes | Estadão Analisa - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa2RpTmZ4akFnc2FNZGVPVEQzQy13SkhISmd1VS1LLS1tZWloczZsMkxLRkVoM2haZmFGUV8wUlByVUd4QkU3d1E1UTAyR0ItZ0pib1hKN3NLZmx4SU9MbGtKbVk4TkR0ekE2bTRHbmlzOVA1Vnc1em5KY2lvWEc1MGN1SVFqVUFYYnhUcG5XcUd4el9jXzV3Qm9zN214NTZwaFMtT2VIY0hTeV92WVFqbTFXbENNM0JFdnQ1UV90MXRFSnJBT1Uxb3ExbDZReTViWFJsNldn0gHbAUFVX3lxTE04a082azVvc01IT1Uta2k1RmxCb3ItV0VLZy1jdVUwejFCQjRxcTdfY0IyUG9TaXhHUkpXMEpNVW5ZeUtMdlhuZUJtaDJXVUk5ajFNRFFiTmdFYjB1RjQ3Y3JueWN1TGN1a25valFPc0M3VTVXLWpDZWJFNFV4RkJCc0VMcFVKOHJXSE54R19yS0tTN2ZIUGJDVzMtdW5CRkRfTF9MaVBkUzZ1Z0ZORTJKM3o1ZUpzWlNXTzVScWhMSEowam84VGo2cWJ6bXdYREhGSUlaSVE2WGFhNA?oc=5",
+      "summary": "Andreazza: Andrei Rodrigues enrolado na blindagem a Alexandre de Moraes | Estadão Analisa Estadão",
+      "date": "2026-11-19T08:00:00+00:00",
       "image": ""
     },
     {
@@ -151,6 +151,13 @@
       "image": ""
     },
     {
+      "title": "Andreazza: O caso Van Hatten. A imunidade parlamentar sob o Direito Xandônico | Estadão Analisa - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNa1VxUktKUkVDMVBmR3RsT1dYcFg4R19LYm5DUnFQcElUeHEyRF95RHNOQTJsVGljMk1JVUMwcVFTZ3JQOEM3a2JtSmZ5bEl2dnNOR3dna1F0X1cwd1hUaTFDaV9aWW9GQXhmMWxFNkpFRVEyakp1dUlINGlUQWk2c2hrdFRYWVpzZXQ5X3I5MVJsQWE0bFN6MkFUaHczemZ6ekJVYW9VRkpPcmxIbVVjdlNqU3pvRkJOcmZ1LVZRaWoxS0tuamNieF9rSGJwWXAtUEJOQlZLYVBQS1h40gHiAUFVX3lxTE0zNGlyRjVSWHpVLU9IODdISDFMdkVzUWhTcjl4OHRqOThheFkxSEVISnc2NExLcmxiTzhrVUoxaUFya2laakNQVWFNWF91cTRnRElaZDRfUmR3SFdpRElmMkpCRDZudWN0Ri1DLUNqZWtiMm5jZmdPdkJCRVNpdGlmWHJ6REpGRTIxVFVUYXVRMEZHRFlDQzhzanRfWldJWExyZzU5QXZYT0RmaGc3M0tBcXhJZlloSE0waFZBYWtQTmJURk9KWnhWUnBrejBkdVhIVmNEVU16cGdQRE5pUm1lR2c?oc=5",
+      "summary": "Andreazza: O caso Van Hatten. A imunidade parlamentar sob o Direito Xandônico | Estadão Analisa Estadão",
+      "date": "2026-11-25T08:00:00+00:00",
+      "image": ""
+    },
+    {
       "title": "ESTADÃO ANALISA 🎧 \"Já há um relatório sobre as relações de Moraes e Vorcaro, mas ele está empastelado desde a sessão em que Flávio Dino catimbou\", diz Carlos Andreazza. 📲 Assista ao episódio completo e acompanhe de segunda a sexta, às 7h, no - Instagram",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DWVRwQ1pEcW01NEVOTWFYdmlKSVlFR2RoSnF3LXZJdHJkbW9DWF9ycFA2Qmg2Qzk4eTZHd1hPNHNNdWZQdW1MX0kzRWJIVzNTZ19tS2xB?oc=5",
       "summary": "ESTADÃO ANALISA 🎧 \"Já há um relatório sobre as relações de Moraes e Vorcaro, mas ele está empastelado desde a sessão em que Flávio Dino catimbou\", diz Carlos Andreazza. 📲 Assista ao episódio completo e acompanhe de segunda a sexta, às 7h, no Instagram",
@@ -158,24 +165,10 @@
       "image": ""
     },
     {
-      "title": "Andreazza: STF virou clube e seus donos têm poder de veto sobre Lula | Estadão Analisa - Estadão",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdDFPSmV3WkVjelBaY1JEd0xteWJNVGJCaHl1bHFUSlJPQktkTmlycnVTQnJNamxfOFpJVVFDMHJqRHdRUzFOSG85c000cVZYcTJ4LWZSUjByY3JFX3J0cjhBQkp5Y0NEY1p1M2VCYi1tMHpueE1zTTB0M08yenJjUF9oVGFtLUY0MnR2d0NSOThqUlQzakJtVTlMTTFkeUVSUlZnVHQ0MlF4VkVUT2VUdmdLTTBQX1J6N2RFU3V4OHc3Mzdfb2F4VlBabFNVdTRWVVHSAdcBQVVfeXFMUG9RcFlPcmdsVWJuMHlXbVhlbHJPeEwxUUhJSUdjNnFnSnZRbVk0Yy1oaXg3Vk0xQk9na2FGRmo0RzFBWXJKSlEzVG5Zd3ZxYUdwblpKV0Q2VGd6SFRqb2l1VlhESUxQakpzYU11dGRhUjZVcXg2Xy02YnhvNU9fMWJwV0NSVXlHWDBpLTcxTWhpQ1B4dUJPbHo5UFFja3V3X2NKTnRiZklCM1draFhTejUzSWppeU55Z2JmblhHalhjRFFjNkNZTnpSMG5BYVlzRzNmQXVhYW8?oc=5",
-      "summary": "Andreazza: STF virou clube e seus donos têm poder de veto sobre Lula | Estadão Analisa Estadão",
-      "date": "2026-11-30T09:42:18+00:00",
-      "image": ""
-    },
-    {
-      "title": "ESTADÃO ANALISA | \"O 'Alcolumbrismo cultural' não pode admitir a existência da Lei das estatais, diminui a superfície para a ocupação e negociação\", avalia Carlos Andreazza.⁣⁣⁣⁣ ⁣⁣⁣⁣ Assista ao programa completo, transmitido ao vivo de segunda a - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6YmFNSDBCVDJEZDExRnpJZWE4c0FhZkNFNkJCVlFhMXI1NzAya3BuSUxhZ3FMZnA2MWx6b0dRMktMUmwwMGo3bERBZTdEQzRIUG10cDN3?oc=5",
-      "summary": "ESTADÃO ANALISA | \"O 'Alcolumbrismo cultural' não pode admitir a existência da Lei das estatais, diminui a superfície para a ocupação e negociação\", avalia Carlos Andreazza.⁣⁣⁣⁣ ⁣⁣⁣⁣ Assista ao programa completo, transmitido ao vivo de segunda a Instagram",
-      "date": "2026-12-01T15:02:11+00:00",
-      "image": ""
-    },
-    {
-      "title": "Lula na TV: a campanha não acabou e a gastança continua. Um react | Estadão Analisa - Estadão",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ2tYZmpRYmE0OEdDeWE3TjFXWWg0UXp0RG43OHQza3ZWSmxYYU9kd0R0a203ekozTlpFSWk3NFUzYnlGZnVZRmYxNi1JUXdJZmIxY1p4amd2a080UmhiQU1TM1o5V3plMTNPRXNXVmpiYUdkZHRCS1BiaDMwUWtObTZVZ0M3N3dxajE3dlU1MV80aU9tVzBFdkcwQnJBZVA5dGF2UllORHZ1R184SEJDcmY4YzRGcGptUmI4d2JYVjllWU95d3Y3R3kyQU8?oc=5",
-      "summary": "Lula na TV: a campanha não acabou e a gastança continua. Um react | Estadão Analisa Estadão",
-      "date": "2026-11-09T08:00:00+00:00",
+      "title": "Andreazza: STF da patota. Lula prestigia o clubinho Gilmar-Alcolumbre | Estadão Analisa - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd2VuX1pJTWRsOXdITEt4V3JMV3pTVS1hX2R2UTJRNjR1MGIxZXJfTnNZV2hDQVpuZDliY3pkYmNjdzRlUG5mMkkxNlIzMTN1MlNRNkdFb2xsWER4Y0JyeV9NWHZtQURjeXFScTJqLXlSNEtRc201c1lEdHhvdDhhanNXNHR0Ujdma05WT1dVR29XZUEyZmxJTkpFVUgzY2psa0w3QWxYNHhLSHEzb0lxdG5GYzBPV3JnSWhKV3NaVVg5TnoyS19KcnlJMmtyVTRGalHSAdcBQVVfeXFMTWhVUWlxNXdXeHNZV2R2eHV2X1hJMkZ6Vld1NldPY2J4eUY0ZExDS0RWeE5VQ2E2ZEdDejE3dU5Cd3RmcVFvNnBsMUR5bWI3U0c0WGFDWGgxTTJWOUIyc0VsSzVGbGRYVXgzZlBJb0ZiNkFwVVNnbHFBckVQSGdJMTFEZGxwWk9KcnZpQnFWYkJtbWJyYmR0RjJHaDk3STdpWVlGWHBSbzFIY1VlaWdpd0xFZTlYNG85d1dDRkx3Wk84M3MycjF5WlR0OVh6V2M0YzFnbXJFbFk?oc=5",
+      "summary": "Andreazza: STF da patota. Lula prestigia o clubinho Gilmar-Alcolumbre | Estadão Analisa Estadão",
+      "date": "2026-12-01T09:50:18+00:00",
       "image": ""
     },
     {
@@ -186,10 +179,10 @@
       "image": ""
     },
     {
-      "title": "Andreazza: Gonet trai o movimento. Moraes se irrita. Andrei é o modelo | Estadão Analisa - Estadão",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTFBRY3g5alhYUmxWY0w2SlV1bVkwTC1NQzdzRUNDS2pJOUxMMWUtMl90M1pvcTE3bUlBalltNHFSYjltYjBDdWN1aGNzMVExckJpZ2xhODRqdy14SXVEdFFVOUNTcU53NGx6aWxmUW4xNmx6TjB3ZV9jQmFvSUpSVTdpUGhwQWVpekQ4cnFNZmxPZVNweWxPRDNzXzJaYThCelZfcnZwZnhkLXJlaXdnaGV1UHh2aE5keWI0S0FqMW9XTDFsaWtDajk1bmR1cElQN3AwX3U1MNIB1wFBVV95cUxOTFBRY3g5alhYUmxWY0w2SlV1bVkwTC1NQzdzRUNDS2pJOUxMMWUtMl90M1pvcTE3bUlBalltNHFSYjltYjBDdWN1aGNzMVExckJpZ2xhODRqdy14SXVEdFFVOUNTcU53NGx6aWxmUW4xNmx6TjB3ZV9jQmFvSUpSVTdpUGhwQWVpekQ4cnFNZmxPZVNweWxPRDNzXzJaYThCelZfcnZwZnhkLXJlaXdnaGV1UHh2aE5keWI0S0FqMW9XTDFsaWtDajk1bmR1cElQN3AwX3U1MA?oc=5",
-      "summary": "Andreazza: Gonet trai o movimento. Moraes se irrita. Andrei é o modelo | Estadão Analisa Estadão",
-      "date": "2026-12-04T09:34:23+00:00",
+      "title": "Andreazza: STF virou clube e seus donos têm poder de veto sobre Lula | Estadão Analisa - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdDFPSmV3WkVjelBaY1JEd0xteWJNVGJCaHl1bHFUSlJPQktkTmlycnVTQnJNamxfOFpJVVFDMHJqRHdRUzFOSG85c000cVZYcTJ4LWZSUjByY3JFX3J0cjhBQkp5Y0NEY1p1M2VCYi1tMHpueE1zTTB0M08yenJjUF9oVGFtLUY0MnR2d0NSOThqUlQzakJtVTlMTTFkeUVSUlZnVHQ0MlF4VkVUT2VUdmdLTTBQX1J6N2RFU3V4OHc3Mzdfb2F4VlBabFNVdTRWVVHSAdcBQVVfeXFMUG9RcFlPcmdsVWJuMHlXbVhlbHJPeEwxUUhJSUdjNnFnSnZRbVk0Yy1oaXg3Vk0xQk9na2FGRmo0RzFBWXJKSlEzVG5Zd3ZxYUdwblpKV0Q2VGd6SFRqb2l1VlhESUxQakpzYU11dGRhUjZVcXg2Xy02YnhvNU9fMWJwV0NSVXlHWDBpLTcxTWhpQ1B4dUJPbHo5UFFja3V3X2NKTnRiZklCM1draFhTejUzSWppeU55Z2JmblhHalhjRFFjNkNZTnpSMG5BYVlzRzNmQXVhYW8?oc=5",
+      "summary": "Andreazza: STF virou clube e seus donos têm poder de veto sobre Lula | Estadão Analisa Estadão",
+      "date": "2026-11-30T09:42:18+00:00",
       "image": ""
     },
     {
@@ -200,6 +193,13 @@
       "image": ""
     },
     {
+      "title": "ESTADÃO ANALISA | \"Gonet não teve escolha. Com a pressão da sociedade e a imposição do mundo real, todo mundo conhece esse conteúdo\", afirma Carlos Andreazza sobre relatório da PF no caso Master.⁣ ⁣ Assista ao programa completo, transmitido a - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PQzdjTUF1VWtMRmtjR1ZqbDY1UkE5cnhnRGNaR0NHakpsQ1R4TGdMQU9VTm5yMG14c0RDdlYwajdaN0x6UEdOUThDRHpYUjFwWjJ5VzJB?oc=5",
+      "summary": "ESTADÃO ANALISA | \"Gonet não teve escolha. Com a pressão da sociedade e a imposição do mundo real, todo mundo conhece esse conteúdo\", afirma Carlos Andreazza sobre relatório da PF no caso Master.⁣ ⁣ Assista ao programa completo, transmitido a Instagram",
+      "date": "2026-12-04T15:03:08+00:00",
+      "image": ""
+    },
+    {
       "title": "Não é normal que Lula se reúna com ministros do STF para discutir quem será indicado à Corte - Estadão",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZ2I3bTV1TWxXcl9hbV9FQW84aVFJYTltSU5RNXVwcnVmUFFzS3NhajYzTTJJWlhKX25TOVdDM3NlMVhDbGVKSFlaQTRkY1Rjbk02ekl3MFhBQy1SeHotelB5eHpmYkRYNUU1UjY5V3NqcjNpcFlRTXV6djhRYlZTRU42d1dDcW1wMUVMV2dOdnc5RjFRSFVJUWtwQXR1WXEzSEJZX2ZpVkRSckJoWEFVZy16ZG5jS09mTnpJYjdaN0ZQQlJ6c1hCbWZRbUluYXZzcVdKTldRcVRGT09Gd0tV0gHkAUFVX3lxTFB4LTdpUHhFRDJCTFptZVRCWHVJT1l3RGlfa2VKSGpZS3hRbE1lOXg5eGc0emV6NUJGQ09VVllGNDUtNGRfQTNHZ0dmUWFYSXdrNkRxNEpFN1dKSnNwU3hQMldUazVqMlBRMUIwZmVTNTlFRnZ5XzlXZ1RqNW1KOExiejZQTUlOVDB6ZEo0MUVhdjUtNjVmalVPZXVCUzRPYVZqeEswc2YxcktaTDdJdzdYbHg2eGUxcmFLNGI3Tl9ESk5LSmRHSVhjZkdfdjBheUs4aTA3b244bDBmRkNBT0ttNXh5Uw?oc=5",
       "summary": "Não é normal que Lula se reúna com ministros do STF para discutir quem será indicado à Corte Estadão",
@@ -207,19 +207,19 @@
       "image": ""
     },
     {
-      "title": "ESTADÃO ANALISA | \"Gonet não teve escolha. Com a pressão da sociedade e a imposição do mundo real, todo mundo conhece esse conteúdo\", afirma Carlos Andreazza sobre relatório da PF no caso Master.⁣ ⁣ Assista ao programa completo, transmitido a - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PQzdjTUF1VWtMRmtjR1ZqbDY1UkE5cnhnRGNaR0NHakpsQ1R4TGdMQU9VTm5yMG14c0RDdlYwajdaN0x6UEdOUThDRHpYUjFwWjJ5VzJB?oc=5",
-      "summary": "ESTADÃO ANALISA | \"Gonet não teve escolha. Com a pressão da sociedade e a imposição do mundo real, todo mundo conhece esse conteúdo\", afirma Carlos Andreazza sobre relatório da PF no caso Master.⁣ ⁣ Assista ao programa completo, transmitido a Instagram",
-      "date": "2026-12-04T15:03:08+00:00",
+      "title": "OPINIÃO | CARLOS ANDREAZZA: No episódio desta quinta-feira, 3, o colunista Carlos Andreazza analisa o discurso do presidente do Senado, Davi Alcolumbre, sobre o adiamento, para o ano que vem, da indicação de um nome ao Supremo Tribunal Feder - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrYUZ2OFVuNnRHdlZZZ2FvT3dmQXRYeVdYNURvbGltTHNrV2tPejFxeE1nR1h4QVJ5WDZyOFppUlJYSm56WmpkbVFka2NjSnktNGlwZW5B?oc=5",
+      "summary": "OPINIÃO | CARLOS ANDREAZZA: No episódio desta quinta-feira, 3, o colunista Carlos Andreazza analisa o discurso do presidente do Senado, Davi Alcolumbre, sobre o adiamento, para o ano que vem, da indicação de um nome ao Supremo Tribunal Feder Instagram",
+      "date": "2026-12-04T02:46:31+00:00",
       "image": ""
     }
   ],
   "espn": [
     {
-      "title": "Foi pênalti para o Palmeiras contra o Grêmio? A opinião de Renata Ruel sobre lance na final da Copa do Brasil - ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMm9Jd2xsMHZObXd5STdvbVlhb1RiNFRpVUpRWUVxVlgyZnpkRFJkWndMLXNoTmVIN2xvczFHemJiUFA2bjdEbHJSS01VUFo5S1lBNUtNT3BsZllmeFFmZ0lia3VZbHN3b3FJZUR5Z3VVTGdSeUg1ajJScUlmTHc1NGpHWnlZQXpDMlVjX0lzVS1IdnhaVlE2V21qREpXSHp4QjFoV3hyaUFXNktyZjI2aFFRd2hXaFhjdUtUNHJYRlRQRTB4ajVmX3B0bWpxdw?oc=5",
-      "summary": "Foi pênalti para o Palmeiras contra o Grêmio? A opinião de Renata Ruel sobre lance na final da Copa do Brasil ESPN Brasil",
-      "date": "2026-12-06T20:52:00+00:00",
+      "title": "Flamengo x Palmeiras na Supercopa do Brasil já tem local encaminhado para 2027 - ESPN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV2hxM3J6UW1qRTJSVVdmZjB0SWFSUXZKa09aWk55WDdZRWtOSF9NN2M0RzU0dU5ScHVuQ2JISEIwTzhZVGp1Q09pSnp4WlhpSXhTbHA0bi11V0owZkNPNGNDX1lBc3FERUdEVW9nalZDUUNnTjVPd2wxY253XzF5bmk2b0lZbHlhc3lNQlpHUFZOTlVxdjJ4TWFqOE1yeldTQTE2RA?oc=5",
+      "summary": "Flamengo x Palmeiras na Supercopa do Brasil já tem local encaminhado para 2027 ESPN Brasil",
+      "date": "2026-12-06T23:41:00+00:00",
       "image": ""
     },
     {
@@ -230,10 +230,10 @@
       "image": ""
     },
     {
-      "title": "Campeão da Copa do Brasil, Palmeiras garante nova final com Flamengo em 2027 - ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZXFMVUlzNFc5YjV0eTNZeWF5cnlmUUZvV0dDSWR3d3YydFB0TDJ1amVNS3RpR2lhaE5CcGxJNzV5ZGV6aVVCa0wzMmdKdWVidjhQUUVUdkJDaUk1ZWFFSjNod1JBTGFkZnEwQUpvUkxmTTRQUWNKU21QU0NIc29NMW1HaUNfQU1KZ1NUYjlTamZ0cVVSRE5VamtaRXV4UDRWMjlXUzlpZ2RNdzlETXhqTjhERFJnYXotY09lb0dQWHBfa1lXR3RDZ01n?oc=5",
-      "summary": "Campeão da Copa do Brasil, Palmeiras garante nova final com Flamengo em 2027 ESPN Brasil",
-      "date": "2026-12-06T22:10:00+00:00",
+      "title": "Foi pênalti para o Palmeiras contra o Grêmio? A opinião de Renata Ruel sobre lance na final da Copa do Brasil - ESPN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMm9Jd2xsMHZObXd5STdvbVlhb1RiNFRpVUpRWUVxVlgyZnpkRFJkWndMLXNoTmVIN2xvczFHemJiUFA2bjdEbHJSS01VUFo5S1lBNUtNT3BsZllmeFFmZ0lia3VZbHN3b3FJZUR5Z3VVTGdSeUg1ajJScUlmTHc1NGpHWnlZQXpDMlVjX0lzVS1IdnhaVlE2V21qREpXSHp4QjFoV3hyaUFXNktyZjI2aFFRd2hXaFhjdUtUNHJYRlRQRTB4ajVmX3B0bWpxdw?oc=5",
+      "summary": "Foi pênalti para o Palmeiras contra o Grêmio? A opinião de Renata Ruel sobre lance na final da Copa do Brasil ESPN Brasil",
+      "date": "2026-12-06T20:52:00+00:00",
       "image": ""
     },
     {
@@ -244,10 +244,31 @@
       "image": ""
     },
     {
-      "title": "Quem são os maiores campeões da Copa do Brasil? Veja o ranking de títulos - ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZkZyd2NQaW5ZN244cW40T096M0JGNzN0UkcwMmVUVmJXWlNEY2NNTGNicnV1bi1CTFluZ1Zud0tnaFdRN29zV3hEdXpwVngxU1BpaHRSSkF5WDRacGtQaERsOGw4dXl6dnItaUVreVFTdWNrWjdYS2xWYU5LZ1pnek9HVzFEclBnQlRBQVVOQTdqaUJwWXo5a2JrZmRHbTdURzRMbklyMEx4RHc1QURqcVNDbV9kNUdXNnVST2NKZ3RsZkxfYTd6UklyVV9WX2Iz?oc=5",
-      "summary": "Quem são os maiores campeões da Copa do Brasil? Veja o ranking de títulos ESPN Brasil",
-      "date": "2026-12-06T09:00:00+00:00",
+      "title": "Campeão da Copa do Brasil, Palmeiras garante nova final com Flamengo em 2027 - ESPN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZXFMVUlzNFc5YjV0eTNZeWF5cnlmUUZvV0dDSWR3d3YydFB0TDJ1amVNS3RpR2lhaE5CcGxJNzV5ZGV6aVVCa0wzMmdKdWVidjhQUUVUdkJDaUk1ZWFFSjNod1JBTGFkZnEwQUpvUkxmTTRQUWNKU21QU0NIc29NMW1HaUNfQU1KZ1NUYjlTamZ0cVVSRE5VamtaRXV4UDRWMjlXUzlpZ2RNdzlETXhqTjhERFJnYXotY09lb0dQWHBfa1lXR3RDZ01n?oc=5",
+      "summary": "Campeão da Copa do Brasil, Palmeiras garante nova final com Flamengo em 2027 ESPN Brasil",
+      "date": "2026-12-06T22:10:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Palmeiras sofre com um a menos no fim, mas vence Grêmio e é pentacampeão da Copa do Brasil - ESPN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcm5VODRrVG5GckRsdTdtR0tqOWVNV3dEODdjUDFTMlhhRVhycE9sTHBuR1FGNjNEaFM3UWhHS1lNbHRfbjJhclIxQ2c2dnlic0tTRHBkQWlBVWR2c2R5ejJkTzVmSlFqMkx2Qnh3OGdvckV2NmRRaVNENTM5MS1wUEZiLXJ2Q1YzLVRRLWNXQTB4eUhSeHQzS3ZuU0hLaGhoX2hkWWpTdVo1UnRBUnpNWkRoNFhnZVFZaW9QaW9JdFhNLXN6ZnY2UW5pX0k5VVpIaWwwVnFaOENka3JsZXU4M1VhbEE5TGs?oc=5",
+      "summary": "Palmeiras sofre com um a menos no fim, mas vence Grêmio e é pentacampeão da Copa do Brasil ESPN Brasil",
+      "date": "2026-12-06T22:04:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Janikian admite 'clima muito difícil' no Corinthians e indica pagamento de parte dos atrasados - ESPN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcm1RMXp1NDZ2aWt2TW1vS3pPUHBrWF9vdkJVcW8tZHIwQWhzM18wai1tb3Q3eXc2S3VRR0ZPMXFua2hhcUE2MEZxRFVwaTZINjVZRk9PU0pOeTJzZ2l2TEdmUWt3Y2J3Q3dCRmpZQmc3M1RUTWZuX0x4SWd2ajg0YXduYm1MaVVNd2d4RWFaUkcteTh3QmNaNmRRS3UyVnJsMXRpcDJuY2gwWlR6anZNdG9yRnU1Nlk2aXRwRjFXdEd3TTd1LVdV?oc=5",
+      "summary": "Janikian admite 'clima muito difícil' no Corinthians e indica pagamento de parte dos atrasados ESPN Brasil",
+      "date": "2026-12-06T19:32:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Novo presidente do Corinthians crava permanência de Seedorf e Julio Cesar: 'Trouxeram tranquilidade' - ESPN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQThGckFGY3BPNXlPNXlZcmhxZUIzYlRia3c5WUZLa2xNNEF5b0FRY2RFZk1LcWJZLTBVMDNmVHBjSHh4TWlHREZWbzBXMk5NTm12V1ZEY002M3liTlVtallJVjhxZEJHd2c0UmdNRTF0VWt3aEF5djVXOV83d0tWVTlHS1UzQWtaSzh4djBRSDJPbmllNnJqTUNLdlJDTHB0Zk45V1JzRlpxUFhLQ1F6emY2WG8wUTh0M1hiY1BPWi11QQ?oc=5",
+      "summary": "Novo presidente do Corinthians crava permanência de Seedorf e Julio Cesar: 'Trouxeram tranquilidade' ESPN Brasil",
+      "date": "2026-12-06T19:04:00+00:00",
       "image": ""
     },
     {
@@ -258,17 +279,10 @@
       "image": ""
     },
     {
-      "title": "À ESPN, ex-Palmeiras celebra título da Libertadores no Qatar, revela conselho de Abel para a vida e relembra 'final fácil' contra o Grêmio - ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSUpZR3Zyc3BzYzVPTElRM3RtZzMzdGh4Y3FIYVhENDhPZVpnMG40NzRTeGNvZERzZ2t4NXRtdFZVc0p6ampoUGhmR3dEc05HaUgwSkVJSUxaSXByWU80ZHdZd2dUMUZFS1BUN1FQb2FJM2U5WUNvUzdhbld4UnFBNl9IQUpWTUlqcHpmelR0MGZ5M08wcDBtQ0FFbm1GQ3dYUmo3NjI4a0R4LWE3bkRtSHk0Yk5mLWVmVGdyNm94ZWdBRWd5YmdWOW1KMW10MmtkQ0pYR0lRb2tOcjBKd2poUHUtUDRUSnFnNkhxMHNxVmtqU19jbmhiU0dwVkJXVFpjTVBrdmh4VQ?oc=5",
-      "summary": "À ESPN, ex-Palmeiras celebra título da Libertadores no Qatar, revela conselho de Abel para a vida e relembra 'final fácil' contra o Grêmio ESPN Brasil",
-      "date": "2026-12-06T07:00:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Vini Jr é substituído por Mbappé em jogo do Real Madrid e deixa campo esbravejando em LALIGA - ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb0c3UE1KTk9OTU1RbWJ1eGZucEtXMEdqYkd1dHNXSDZJcFFVZjZYZHMxNjMyWmFRRElqTDBwdUYyV1JRSnZnbmNlbVJXLWxwYU1OWldJSmthVUR1SjltWWFmY3BnbVN4dkVkenZ6SW9fRG5hWTF0Z3p3V3p5ekZSU0p2bU8zeG9UOHdDQzlJR2dKVmFwT0Eyc0RyQ0FjSjkyTnItS2ZFMGRBV3pwN3VzNUQ1VHpUazA0?oc=5",
-      "summary": "Vini Jr é substituído por Mbappé em jogo do Real Madrid e deixa campo esbravejando em LALIGA ESPN Brasil",
-      "date": "2026-12-06T17:59:00+00:00",
+      "title": "Quem são os maiores campeões da Copa do Brasil? Veja o ranking de títulos - ESPN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZkZyd2NQaW5ZN244cW40T096M0JGNzN0UkcwMmVUVmJXWlNEY2NNTGNicnV1bi1CTFluZ1Zud0tnaFdRN29zV3hEdXpwVngxU1BpaHRSSkF5WDRacGtQaERsOGw4dXl6dnItaUVreVFTdWNrWjdYS2xWYU5LZ1pnek9HVzFEclBnQlRBQVVOQTdqaUJwWXo5a2JrZmRHbTdURzRMbklyMEx4RHc1QURqcVNDbV9kNUdXNnVST2NKZ3RsZkxfYTd6UklyVV9WX2Iz?oc=5",
+      "summary": "Quem são os maiores campeões da Copa do Brasil? Veja o ranking de títulos ESPN Brasil",
+      "date": "2026-12-06T09:00:00+00:00",
       "image": ""
     },
     {
@@ -279,24 +293,10 @@
       "image": ""
     },
     {
-      "title": "Corinthians: Seedorf defende Yuri Alberto e revela à ESPN quem o decepciona após pedido de rescisão - ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRlNSb0k2emx6TEN3blZHX3pMbjIyUDVDME85d0s0SzRFQXA3eG83N2lEQzFRSTQtajJGZmZyMkJ1X1lqMEZ3V0NCcG5IanRoOEdMQzRsNUxRUVFBLTVxR0puc2ZoYVRxNk5fQk9oV2NNS1UzWlF1ZWxiT19SbktlWXFYMVZsSDRyTEpzU2trZFZXbFlOanFYYWhMSExKOUs2Q1RiN1lVRXdGRV9iY3FUcWRiSVo2ZjdEem5rYmFGbFNrVU8yTllHc3BFX3dtNWRwNmJac0xBbU9WTVF3aUt0bXlhNDY5cjRWRmRqdXpKaFItLXdla0E?oc=5",
-      "summary": "Corinthians: Seedorf defende Yuri Alberto e revela à ESPN quem o decepciona após pedido de rescisão ESPN Brasil",
-      "date": "2026-12-05T18:17:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Vasco negocia a contratação do atacante Mosquera, do RB Bragantino - ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTFdTSUlSZG1HcVFET3g5OTF1emhFMTNtcjNXY19YLXhzTXpSd212THV5djdpbDcyeUpMeWhZT3UxR3ByLUt0MW91U0VINDBXWUE2WlJZQklfSGpQT3BVOG5rVFFjRW9oeVVrU2h2ZWlFY0lWekQwMUVadDhZZU84bkVBMS1XcVJBcU00Ui1jTjk3NHV2X1cwTTV0VUhWSG1PZjZFcQ?oc=5",
-      "summary": "Vasco negocia a contratação do atacante Mosquera, do RB Bragantino ESPN Brasil",
-      "date": "2026-12-05T18:24:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Destaque do Ceará, Melk pede rescisão na Justiça; clube contesta decisão - ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS3JfQnY0bUdGbk1Ub0hXOFpGd0VuYWp4c3pDVmxwaGplNFpORnNtdWh3c2lDOVg2TkNNbHlySHgzTDJLWjRBVjNCdXp3RkxxWkprWnhXSUFPckRmWHNicEoyTHZpYURTYjFCUkM3T0kxbGtvYlItb0JJN0JXdkN2TGFpRzZ4XzVUNVNzbGlZczBrVUIzeGZiZ1VRNF9JckVCWXNDbnRKOGFNZw?oc=5",
-      "summary": "Destaque do Ceará, Melk pede rescisão na Justiça; clube contesta decisão ESPN Brasil",
-      "date": "2026-12-05T16:36:00+00:00",
+      "title": "Róger Guedes discute com ex-Premier League por pênalti, se revolta e pede para sair - ESPN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORVlTVGdiZVU1WTgzZ2Jza0VwVVVqdXJ1V3JUTEx4WXZiNUpRMlphc3ZpZVU2T29DekR6bnpqXzhQQkJjMEk3QnZQaG1XWkw1czFGQkNlcXF5VWFDUjUtVGVBNmkzci05WUNpdXZCNzNpRV9CZkVUNkhadUtEVnFQSHBuTV8xQlplb2hQd3hqTmxHZGZreFJ4NzhTa0FqckNnMG0zQUlrTE9SVUFvZUZ0M2NsM1ozSlh1LW9hLTZybw?oc=5",
+      "summary": "Róger Guedes discute com ex-Premier League por pênalti, se revolta e pede para sair ESPN Brasil",
+      "date": "2026-12-05T22:42:00+00:00",
       "image": ""
     },
     {
@@ -307,17 +307,17 @@
       "image": ""
     },
     {
+      "title": "Vini Jr é substituído por Mbappé em jogo do Real Madrid e deixa campo esbravejando em LALIGA - ESPN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb0c3UE1KTk9OTU1RbWJ1eGZucEtXMEdqYkd1dHNXSDZJcFFVZjZYZHMxNjMyWmFRRElqTDBwdUYyV1JRSnZnbmNlbVJXLWxwYU1OWldJSmthVUR1SjltWWFmY3BnbVN4dkVkenZ6SW9fRG5hWTF0Z3p3V3p5ekZSU0p2bU8zeG9UOHdDQzlJR2dKVmFwT0Eyc0RyQ0FjSjkyTnItS2ZFMGRBV3pwN3VzNUQ1VHpUazA0?oc=5",
+      "summary": "Vini Jr é substituído por Mbappé em jogo do Real Madrid e deixa campo esbravejando em LALIGA ESPN Brasil",
+      "date": "2026-12-06T17:59:00+00:00",
+      "image": ""
+    },
+    {
       "title": "Diretor de base do Palmeiras, João Paulo Sampaio recusa convite para assumir cargo no São Paulo - ESPN Brasil",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX2czQy12TXJYOElna1pudFU4a0pwQngySkppZDVpSmlwaThOd1oyQklyZUxsQmVnT2prYlpKckRrZ3UycGVTQWVLVm9acHV3d1V2YmpUX2VfaUx2NldSMEpkdTlydjFRWmNoM09KaXcwLVFPZzlGb3gwUXp6Q29TbXVmVkdyYlRVVWxET1NzYUROa2ZnZk9mSXNDd2dtNHVDRmZQMkhVNWJ5R1YzWjhsSkhpQXVRRDlxeUNLN3hn?oc=5",
       "summary": "Diretor de base do Palmeiras, João Paulo Sampaio recusa convite para assumir cargo no São Paulo ESPN Brasil",
       "date": "2026-12-05T21:03:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Gabigol questiona jogador do Santos fora da Seleção e crê em volta de Neymar: 'Para mim, vai estar na Copa América' - ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQjBnV1l2OF9hYjdCR3dBQkpzNEg5UG44MGdsRDY5Vjl1Rzlyc2M4aGt1aVExTGd4U0wzb0VlQm1DRG5HcUhEOHViR3VYaHptRTg1ZTI3WUhPZ2VPcGk5bVdpWldrRXphRHlHclRnU0stOF9qcnZrSWZFZXZ1Ym84YS02WW1HRHl3cjV0QkF0UWRRcWRKRlozUmpNT1NKdUw5MUxkRUdzRFZ0SVpWVzYzWDlkNWdhOGpCNTg3Vzd3SkNmM3B6SUUtMHMxV0ZBUGZJaTVHaTlBOUx6NFRpTWVpcG8zQks0dw?oc=5",
-      "summary": "Gabigol questiona jogador do Santos fora da Seleção e crê em volta de Neymar: 'Para mim, vai estar na Copa América' ESPN Brasil",
-      "date": "2026-12-05T20:27:00+00:00",
       "image": ""
     }
   ],
@@ -327,13 +327,6 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdDZBZXFqaFhHUk00eURBc25oXzBod1Q1d2trT1hjamxDeFVIcEhhdUlaVVZNcGluMTVrTnE4c0h4N1RuRWR3TUU4VEUyMFN1a255dWo4anlVY2hRSzZOaWVhMVkwTkxuUWNhVnNCRzRnOEVIQ1c5WkNUVjhuRjRGS3UxckZtUG1zbGEwWno2RGZuc1NBMXhWdEs5ZWQzVG1BRm1LbFlibVNqWnd3YUFVbkY2eUNURnpjTzh6UzJ3SktZQlhnbUVqSHBIdETSAdsBQVVfeXFMTWQ4MlFBdVlCaU1NYzFIZDl3b0JZeTliX19FckVGc1FQMnBfQV9saEpHU056MHVkWTZQTE0wUFRhWUFhSUdyMGdGWERYbkRZaTZXcXJrWVh4NU1EX3Y2bERPcF93aXo5U3JCQV9uQkZLdFNRLU1TU1ptaUR4X004eG1jdzloeVg5cXhmMF95aTZVM1NDZkJTaGVBaTlzbDFXeGFiTTJhbktudXF4NERWSGtPUEpIOG5NYi04SnpNaS1vYzYyYjdoMkUyM3cyY013S295a21sY3dVeXdj?oc=5",
       "summary": "Mansur defende que caso Grêmio x Mirassol vá a julgamento ge",
       "date": "2026-12-06T23:43:58+00:00",
-      "image": ""
-    },
-    {
-      "title": "Edição de 05/12/2026 - ge",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc19rUjg1MTJBYVRrOTZMR0FfS0hYdkEtS3U2QW5pRjJIekxveVVBMHR5ek5ZLUlCUVJ2aldnRGZCQW5UN1hmSUUzbGtWRkN5OC1XMm85V2g4WmVIUVFwanJ3LUxLa0xnOFRxZ3BZdnNLRjV4LXJyREdfNTA2NzIxMEJBT3dHb3hFc28wbHA0OXN2NndDNmZWNNIBpwFBVV95cUxNbFRiMjZDRDY0YktPRGF3NkFzNVJ1emNSbnRlYnJTOG5OS21zSVJNNEtUQWZ3aHJEN3FEcFZxRzRDa2ZJZ3E4Vl9MZU9lY2RULVR3czB1cktNeTJpOXh1d3RXcEQ2ZzNWS1BHQmhCRGtjRldwdjJ4OThva2IxTkNueUZGdTVUZ2ZoSmh0Wm5QUk9yT3BFenh3Qmh2emFTTjZYTkNoTWd1UQ?oc=5",
-      "summary": "Edição de 05/12/2026 ge",
-      "date": "2026-12-06T00:43:29+00:00",
       "image": ""
     },
     {
@@ -351,13 +344,6 @@
       "image": ""
     },
     {
-      "title": "Samuel Lino destaca trabalhos com Filipe Luis e Jardim ao ser o melhor jogador do ano - ge",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQR1FkbmxjMVFsZlRwMlNtb3VKYm9Gc0s5OTNtTHJDUGw1YkdHZ1o5RkNHbjFCb0dfN2JaaDZsMkxLZ25nWlpQZHJYdkRPd2I0U1lDSE9Wc3E4YnNhNE1fRklMdzVMWlhUbkdHbG9HMFZiVnlhbWNPNTNnQWxYMXFwYkFQN2RRby1nQ0had0N4aV9lR0pyd0hJajNnZHFiQVdZZTBLTXhvRTBKUUZNYk5xRTBwcGlKZFFLeE85bG4xeGlpemNVN0tTaXVxVGJuY0c2aHd4V1ZOeUhZc0tsWEgtdHd0MWRFa1l5amVCUTk4ajhDd9IBgAJBVV95cUxNcHJwZjdnZHlHZmFXWGpXNGZnUzhDQ1FvUE83cS1VUkJMa2dGT3JYUFdaSFR3bHBpeUswLXR1MmNKbHhuRDhUdURSanE1Rk9rRFFLN083NkVld3o5QnBNM0l1eEd5Z1poSTRkbno0OUtBY1ZoR0Y1ZnN2WWpobjJmNVBjQ1NlVkNkUEphWmVmWmlMcVV5SmE0T1Y2UGpWTmhuRG13b0hiQjlDankyVV90cGhMNXdMVTgzTnFsNUhQTV90cll5a0x5NVlMa2dfU193MHhTNW1yRmFRWWFWYWxZUjZmTnhWVFBGOXdPaVlfcmxnT0h6Y1FMT0xxRjNWLWtV?oc=5",
-      "summary": "Samuel Lino destaca trabalhos com Filipe Luis e Jardim ao ser o melhor jogador do ano ge",
-      "date": "2026-12-04T01:52:11+00:00",
-      "image": ""
-    },
-    {
       "title": "\"O coração dele que manda\", diz Pedro Lourenço sobre possibilidade de retorno de Gabigol - ge",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUFE3MEpjbEpwcEJIaHNoMjBSREJ3NjNDdVNFeTNpdVdhWmt2OFhJelJ4enZmVndwODB4ZXJKT2tuTlJvVno3LUtCVmxkSG5zWk9IOV92emp6U0QtS3RJTmhwZTI1S0xaZFYzRXVrTS1yeDRzcmUyQTU1RnRhNGtiM2xMY2sxUjNDQS1Xa0RyLXR1RnN0Xy1TWlM1OTBFb3h1Z3dkbjdpdThsdG1iVjF3eUJBUXNiX0ZHV0sta3kyMmIyb09IejByLUlSZGF1SHhjTW92OE8yaFcxTFZiWExRNERuNlVwSV80UDdfZDgyZFZIQdIBgAJBVV95cUxQYm5aMGxzLXdJNHQtUnU3VlpfeEwyc2xLVmE3SWx4S1RpTXJTcTlhbGE3U2p6cVBuX2g4OGI1cXZKNGdrdjF1NHVIRURweXJLZHlxT1JoSkJ4WmdUT0pRYnVtandHR1NQMmhzWTBMV1VLMnVlUU1MS2hPMzc0bmVqejVxc2haRVRLUVhfYndLNXpyMWlHSHFTRVNOV1BqZmRIN3dTZEdfcTVyZURrV0lWdW9nRnFNNmFXQ0lOVUlYbDdZamFQSkF4LXFGMDR2SlFydWhsUFM4RDJJSFV3UTZ6RlhNQ2J2VHlYTnJ1bkg1SHR4ZENNLUt0SUNVNERLRXdS?oc=5",
       "summary": "\"O coração dele que manda\", diz Pedro Lourenço sobre possibilidade de retorno de Gabigol ge",
@@ -365,10 +351,17 @@
       "image": ""
     },
     {
-      "title": "Lino: 'O Mirassol abriu mão de lutar por uma vaga na Sul-Americana' - ge",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdGF5dW9pdEJxVjdlQ2pBbVFhZFZmZmhHc2x5TlF0MVZqcjFPRnRJTlBHNkdWSzI1RjRKWEJBYTJ3M1VlWVVoNEVJd29GSTZtWF9keWdQQ3RhM3BKdWtpcmMyNHFCZnozRlo4Wk9LWEVhREFNUVJWdEIyUjBKRi1xcTYwNG42d1B5Rk5qQ0h4S0k3U3gtTGhpVXNsM2wwRzl1Z2xlTTFIX2pOMTZobkRmTVhKTHNiZWhsOHZiUjl6QnpHRnV5NGxxYjlxX1h6YU5rSlBHN9IB4wFBVV95cUxPY01EWDk4eUhQWWVDRlNwVFdLNHFOa1l4Ny1QdXVCa1NOZk1BeHloalppQ0FoakVORm9Jcll2NWMtUElSVTRsV1JaUm4tOVJWU0pmZ2t3UEtoS0FBSGZGNl9ZVkI2Nnh0ZEp0RXBoVFJSLXZjQ0laQ1gwV0d4UFI1OUFsby01TDZnMTRmd3RVb0tpNkFuRDhkaFdIWXF4UzNIS0lUWnZLRWQ5RG1JSEV0d0tpODZsaVBxOUhFaWppSDNfUW1ack5oYkJXVnViX2dfdkFMLTE3ZFpjdVVCUERzWVdBTQ?oc=5",
-      "summary": "Lino: 'O Mirassol abriu mão de lutar por uma vaga na Sul-Americana' ge",
-      "date": "2026-12-03T20:54:57+00:00",
+      "title": "Edição de 03/12/2026 - ge",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdktkVFBsMTA0OS00N1JxOGpDSFpXVGFGLUpZN2l0MXpJVUFWekpjZXdYem0yQnJORzNLcmNid1NJT0pQVE5BakxDNnlpTjFNMmVoa3VWZktlcVBLWXo5TE5NYUhDdnU5QUtYam9NdEthYTdQMlRqc2Z1N25tbXgzclkyS2FIbTlwcTA4V3BjTHktWVp1bS1icdIBpwFBVV95cUxPaEpaOUxKU3F6NmFlR2R6Y2R6VzVrMkJCdE9TZTRKTXFUeFo2Z3kzd0ROdzhoMDN0RnJqaGdNMzNSa2ZmRkQtNnRHZFFfQVFBeUNnUGhaZ2F6bWd4ckNaemNSU3dySU5WQkFYeUZhcG9LNjVKS0pCaW1JUTljZXkyUXhrV2dkSG9uZEpkcThPVkFBYmNQOXBPZS1Qd1VyZHEyMUxxZXNYWQ?oc=5",
+      "summary": "Edição de 03/12/2026 ge",
+      "date": "2026-12-04T03:02:47+00:00",
+      "image": ""
+    },
+    {
+      "title": "Samuel Lino destaca trabalhos com Filipe Luis e Jardim ao ser o melhor jogador do ano - ge",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQR1FkbmxjMVFsZlRwMlNtb3VKYm9Gc0s5OTNtTHJDUGw1YkdHZ1o5RkNHbjFCb0dfN2JaaDZsMkxLZ25nWlpQZHJYdkRPd2I0U1lDSE9Wc3E4YnNhNE1fRklMdzVMWlhUbkdHbG9HMFZiVnlhbWNPNTNnQWxYMXFwYkFQN2RRby1nQ0had0N4aV9lR0pyd0hJajNnZHFiQVdZZTBLTXhvRTBKUUZNYk5xRTBwcGlKZFFLeE85bG4xeGlpemNVN0tTaXVxVGJuY0c2aHd4V1ZOeUhZc0tsWEgtdHd0MWRFa1l5amVCUTk4ajhDd9IBgAJBVV95cUxNcHJwZjdnZHlHZmFXWGpXNGZnUzhDQ1FvUE83cS1VUkJMa2dGT3JYUFdaSFR3bHBpeUswLXR1MmNKbHhuRDhUdURSanE1Rk9rRFFLN083NkVld3o5QnBNM0l1eEd5Z1poSTRkbno0OUtBY1ZoR0Y1ZnN2WWpobjJmNVBjQ1NlVkNkUEphWmVmWmlMcVV5SmE0T1Y2UGpWTmhuRG13b0hiQjlDankyVV90cGhMNXdMVTgzTnFsNUhQTV90cll5a0x5NVlMa2dfU193MHhTNW1yRmFRWWFWYWxZUjZmTnhWVFBGOXdPaVlfcmxnT0h6Y1FMT0xxRjNWLWtV?oc=5",
+      "summary": "Samuel Lino destaca trabalhos com Filipe Luis e Jardim ao ser o melhor jogador do ano ge",
+      "date": "2026-12-04T01:52:11+00:00",
       "image": ""
     },
     {
@@ -400,6 +393,13 @@
       "image": ""
     },
     {
+      "title": "No Redação Sportv, Tim Vickery analisou a qualidade da decisão da Libertadores - ge",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNM0xKTUJReUhZQWpDcjRKQjU1dDNMZWhZRnU3VTNnTGZSY1NqN29vUTI0eGJ6Zmhrc1hDOWwwZTFMb2YwQWFNbXdZT1pYYUZkekZOWXJDTWg2MjcyOF9uT2NnRURJUHJWTnVraUUxOWZTWl9aai04MGdnY0pjTkdfT0Q0M2FwTW5QSVdxYlJFTWNrTkVtUE83OUpkeC1DeFdiRnBfSlc3bmx0NDA1bEFTLTkxSEhkTHFuc2JvVG80TkVTX2pJWmI5NGdKXzFjZTdmRlc5Z2pyVWEwRVNnd1g0LUNXaGx1Z9IB9AFBVV95cUxPX3JXMVRoeWpQOXFwSHRWRG0wM2RfVW1jdV9FZHU5VmZIc3VFRjlXMnRVMU13R3RTZ2RhZ1JOcUl4VVVvNDVPa3JfY1pJaUx6b3NLLTkyeHJkQi1SNVFTUjNwSFF2a2xpRUVFS0VoOERUNU5TTFpkZHpEeWJhY25Yb3lFQzBVSlQ2dGFob2l6cThSSXVLUU5LdGFDYlhQVWw1NklEclZkUm9iWnlZUWc4eTdXa25BTGFqNFpTbzA2SUtMTXVKalV5WWctTjBWZGlOWDlUdVJJcXByMXdDZE5leDc2LWV6UWRfZnJzZkVTc2x4ZUtz?oc=5",
+      "summary": "No Redação Sportv, Tim Vickery analisou a qualidade da decisão da Libertadores ge",
+      "date": "2026-12-02T13:52:53+00:00",
+      "image": ""
+    },
+    {
       "title": "Edição de 01/12/2026 - ge",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcUg3Y1BCem5UVl9EV2JNbENsaFF1aUU3NGd5dmhwQkhVNmd0TTE2dTg4Q2RtN0VtMVQ1VWNtWEkyMDRldU0ydWRlYjRWSERPbksxZzM4VlFhZ0JORTRpS2R5dUZHUVkyWmtBUUtCay1Nd0ZTU01pUUh0MFNYdmRiR1NFX2N5aFBOLUZ3aExZUG5sdUc4VDBlU9IBpwFBVV95cUxPcFpud2hQQW9naDlMNUhNS01JdFlPRU5SYkE1ZDFweDB1eFc5R3lRTWtHSWtBTDlicWJ6UFZuMERYdFI0M0NwOC1HN1JVVGpmZHA5SDB3N3BLOEpFMzE5SXV2OWhiZHMxeHlnaWViUFFFSHh3Q3IzNS14bm5STTEtSDQ0RkFjZnlXdmU3RGh3SFFFRkRRUjdiR1h6andld2J0Q01NeUFhUQ?oc=5",
       "summary": "Edição de 01/12/2026 ge",
@@ -414,26 +414,47 @@
       "image": ""
     },
     {
+      "title": "Paulo Nunes: 'O Grêmio lutou e conseguiu salvar a temporada' - ge",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNWwtdHFhMGlLTlg4TDVyOWpkTnpoUS1UNWxlVHNEbFJfOVFTMzYwMUNVNmdIYVYwWkd6S0tzYlR2aDRsd0hTSmFQRThzeTVnS2ZWUmtSVEVuTWk1OHJPVU5zLUwyQnMwNTdQQkIwUGprNzhYcGNMRUxhQ2dDcXR3UWliMEx4cEhWVXo3VEF2eXVwcG91dXRJNUw2VWlZOFFyamU3ZVdzMXJCaGoza0Y0ejY5VFZvSmR3QThRcDktS08zcWJRZWM4Nm00MNIB2gFBVV95cUxNS1Y4TVZwa1lvWkpZbW5MZnJIYm1aTS1DdnNybE8zeTJ5b0dibGYxQjRRWTdLYWtZRmZJNTlNTkN2RW51bTNhWnFtdVljczdrV19ibzBpeXVsNXdXSDJDMUg1cjF6OFFsSEhteERLZFM4LUV2ampIRjAxejZJYkRSV0tzR1J0YzdWazVJS0JkNk5BTEFWZ0F6VmRvWXdvUjlCSmtCWVM3aTY5NmhsSFBkenFRNi03Y25sclFRUnAxNkxDR29FNGd2WTBoLVowTFFHLUJ6OVVKRnVudw?oc=5",
+      "summary": "Paulo Nunes: 'O Grêmio lutou e conseguiu salvar a temporada' ge",
+      "date": "2026-12-03T20:44:23+00:00",
+      "image": ""
+    },
+    {
       "title": "Yuri Alberto pede rescisão de contrato com o Corinthians por atrasos salariais - ge",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNXYxRGw0WHp6LTlnZl92R1BGQU9RbmU5U2dadmxINzFiVzZEUDJyNFdzTENfUDNtSWNzSnFGTFVmS0Z1NjJsNGptQ2hoTHNoT2lwQlJxMGVrT0xuY2lHU0pseWd2SVJwem9Rd19uVjlwOHJ2c05FeHM3VE9GM1BHeFdjZEYzSnE0VUstdlV4dWs1UnJZMTRaYVZjSTBqcDI2VGdWN2hoelpqSmFUcS1vZDFkSkNQNEFYZTNNNkZscExYSUhIRVBFVFhnYmJwUkxIMzF0V2NLcDVOYkcyRGFWdG5n0gHwAUFVX3lxTFB6N2JuejdKTGFIbHpEUHJXYjNOQ2NHNzFCRnFZd0dhLWdiOU9ZX3kxR0twUGc3ZnpXLW5aWkNKeW1VejkycnYySl9RdFZkVkVNRjZoVUY1QS0yU3JRZm5hcXJVR09NUkt4WUpzanlVUjNQWmVtVHQwbkc2ZmptOTRleW0xTlQyTUx3cDZ4dEQyNG15cjkyTEpqMDhvYzdQaEk1eFlzSWNRUXNtbjgxWGtobHFhV3M4UG9QM2NjVGx5RkdYMDk2Y2VtRElRdXVBblVPMzlvOWRIMVN2ZTY4UW8xWXNpaWVESTJFenI2bl9yRg?oc=5",
       "summary": "Yuri Alberto pede rescisão de contrato com o Corinthians por atrasos salariais ge",
       "date": "2026-12-03T22:24:47+00:00",
       "image": ""
-    },
-    {
-      "title": "Luciano Mello compara os rebaixamentos de Botafogo e Internacional! - ge",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVVRXNHZwQ3pwaDRGWTFObUhVNlZsZzIwZGctVGpYa3RzcE9PT2tFZE9ORkEtTkdtNExlelYzamJDb2dkekpMbGROcDY2N3p4TTFGamZ6cENZWDFCdm9qMUQ1aWRIbUlYNlMwbnJraWJueFpRMkZvREJ5WHpLVGxqMWJiMkIyR25hNF9CSzFPR29hNDNyblF5Y1kyVjIyZ3BRck13UUJfSlo1OTFMRGxGQ3E2UTNHUjlzYU02MzhnNkVfSjM5TkVzS0tFU2MyUFdKVDBjRjhKRdIB5gFBVV95cUxOZURESnJKc19NRFZUTjEtSmh2QkpMY1RHTE5DTXNTeGZzdi1pT0ZuTlJEYXVfRnNjLWd4LVAzM2tBblNxR2cwVnc4cHlYLTVGSVlxa3luQTBDeGNTaVRaNW90T21yOUFBWlFIX1lmSmotNkpNNXY1QnFodDhMbXY5ajNsVTc1aXQtNFMwRW1UdDlqUllOZnIxY1NpWU8yWmNfUWxrejZsSktRZ01BaWpxekpmWkxoWlJ1MXpJTGtzeGE4MzVrYkhfUF92WndwcWw3M2VOSURlb0d1WXdYaDBqd1doZG5jdw?oc=5",
-      "summary": "Luciano Mello compara os rebaixamentos de Botafogo e Internacional! ge",
-      "date": "2026-12-03T15:59:40+00:00",
-      "image": ""
     }
   ],
   "palmeiras": [
     {
+      "title": "Ranking de premiações: Palmeiras supera R$ 350 milhões e soma mais que o dobro do valor do Flamengo - ge",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZm1EVW9RMFo1S0dUZWxNanJHU2xqVWNnTk8wcVoxTVBiLURpVkxncmQ3TlJoQ05GdUhqdGlwZE5jS0ZqanUyQ0x4YmdXblNYb2JTUUJ0dzNuYXlVVG14S0wyQ0ZMUEZkcUZhelJXdVRPcGZVaFlyZ3VUZUdfOFY0My1wRTA3cUJyQWFNcV96UTVFa215N3ZyNjZTTE9nOWt3Y1k0UnJmLXFMSFNXTENsSEJjZWw4b2NCc2lXNlBxZkh5a080QS15ZHJFdFdkU2EzeDMxX25JV1djLXk0aXZUOF9ZVFVJNDJaM29n0gH6AUFVX3lxTE5oUko0a2d6QzJvTUc1ZWNfNmdPZHpmVWhJWTcxV1lNMGtVY2N4UTBwYnpYMjF0WWE1MW43V01rZVFWNzczSDFCcmVOdTVLZV9CajVQRmFRMkF1NUZfQmpRWjhFOFJvWUhld09Bb3E5aVVpbW9YVERtRnMweDVEVmJzdHB3TkZueF9ReUpZTTZRWW5oNnJoVnFLZzl5Q0l5NWdCRVdTTzNQSVNqOERFdmNlRzUyTFZkU21pQTRteExVcTZwNmx3Y0Z6Yk5sVXVrcy1yV3g5UVZibEhKb0NlcHZJYUhBRW0ycUZfbkF1bjc2c1JzY2xyOFk0UFE?oc=5",
+      "summary": "Ranking de premiações: Palmeiras supera R$ 350 milhões e soma mais que o dobro do valor do Flamengo ge",
+      "date": "2026-12-07T09:00:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Palmeiras controla festa por título e inicia atividades com foco no Intercontinental; veja programação - ge",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPekJPc1N6LUhJOFBuNFBzUEtiSGNTYUN0WE5NdE9oZTY5R3dQdTdYR1podC1ZZjY5VkZRY1J1QlUxbG5DNlJXR2psNEVMdFJESU9JMzJwbll3NDB2Vm1fUHNoOHZmOThWRnR3a1NvM2daVnJxSzhIckZhNnZIZGh1eWdpSmI5X2MycEp2ZUR5UFNUOXNLSHNIQVpmSU1ZMV9KbndEaG5MQmxfQXV0ZzA0TDFKUDMtdWV1eVBna2ZHVW9hQUFMVURkX2NESjZWeTYtVTh0c1VrQXZRZVFHdm9QTjQ2NnkwWTl4WDlJc1FSOGpTSXdUSEloVG9ZQlVnYXRZ0gGPAkFVX3lxTFBMSWpqY3JZU0pjWGE0Ymxkb0ZxcC1wRWFkQXhXcUdrY3JEMDlMR1FMamlxX1hPRy04eEkzeWtQQlg3WkQ2dGliRkY0NDh4elMxU1lUQWdjQk11U2F1dXN3clFkd2Z0Z1p3Sk9uUkx1ZjMyRzZOSWotS0dIdE4wRTVGOWt2OFpRVlVSQUpwdF9jM3ZnV0FCQVM0US11OTJoekZSXzA5YTdRSUxVVWJBanZucGdYT1IxRmQyc0tmQkFONURuUTRqbVBsVnp4OE9lOXoyVXZVQzlDcWtKXzkzTXdaa051YVFjQkhvMnNubXdtMmJ1eHc2Y1NFTGZlRjRJSk1aM1B0OEJhOXZhYWNWNlk?oc=5",
+      "summary": "Palmeiras controla festa por título e inicia atividades com foco no Intercontinental; veja programação ge",
+      "date": "2026-12-07T09:00:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Análise: Palmeiras de Abel joga como campeão para viver ano mágico e tentar feito inédito - ge",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVjlMV1NmX1pjX2dEbWtZUzNiTkFLQVNUZ1JsMmpuc2dXd1hHOWEwVUx5QUlSZklaaHZoVnNONkhPT0pmaHNWaURBWnlDa1Y4b25ab0czZjdpeGZDekxfSmpqdUM5eTdGV2tCUEZiTER4czBVQWV0QjQ3NDhiMUNQR1JQcUxuOVZPUzZ5LTNhbV95V21ZamJUUWttNmF0TTYtZVVZYi10dWpSWWhNeV9ZVmduLU8tRWhOVGtBQVNqWkJJMG0wYlVYQUFZX3J0bUd3LV9XVkNoNGNveEVkam93TTdoRDFGWG95V2NGWTJCb9IB_gFBVV95cUxNeXNuSHN6TXNFalZ1ZFk5ZHVJbDlURG5Ma2RZa1BJSkhqWGJSQ29jRGF2V015dENPaUVnR3hlUVNUSU9iMHlXWHdvbWJxc1NKWXZLa1cybVdkNXkwRzVzZ1ItMDdxNkdxNmdjeXY3UmUxRFhfSzZuVmN2cDlDcC1UWkhoMkQ5UEFDQUNhdnk1SFBnTkp4WWhMTlZ6Q3VkdEw2dDZrZ2VrbzRoYjFVUjBWd3FaY0FOZW40VlBySHVDQmRiSlRjcnpzSzY2Z3ZNQ0k1Y28yS0NJQ1Y0dGdoMzFBX2Y0RF9LaEdRQmMzLWExWWhrVkJUTE94UF9wWDhLZw?oc=5",
+      "summary": "Análise: Palmeiras de Abel joga como campeão para viver ano mágico e tentar feito inédito ge",
+      "date": "2026-12-07T07:00:00+00:00",
+      "image": ""
+    },
+    {
       "title": "Flamengo x Palmeiras na Supercopa do Brasil já tem local encaminhado para 2027 - ESPN Brasil",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV2hxM3J6UW1qRTJSVVdmZjB0SWFSUXZKa09aWk55WDdZRWtOSF9NN2M0RzU0dU5ScHVuQ2JISEIwTzhZVGp1Q09pSnp4WlhpSXhTbHA0bi11V0owZkNPNGNDX1lBc3FERUdEVW9nalZDUUNnTjVPd2wxY253XzF5bmk2b0lZbHlhc3lNQlpHUFZOTlVxdjJ4TWFqOE1yeldTQTE2RA?oc=5",
       "summary": "Flamengo x Palmeiras na Supercopa do Brasil já tem local encaminhado para 2027 ESPN Brasil",
-      "date": "2026-12-06T22:59:55+00:00",
+      "date": "2026-12-06T23:41:00+00:00",
       "image": ""
     },
     {
@@ -444,10 +465,10 @@
       "image": ""
     },
     {
-      "title": "Palmeiras arrecada quase R$ 100 milhões na campanha do título da Copa do Brasil - ge",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPN1VoMlktX1BPZjJObUVfLTN4SGFSLXAxaF9OUzc3ai1YUF9ZOGZlTGQwWHhlbTBPbzR4Qk83NDhLN0dFeGw0OU9OOG1uVkpkdnNjY3JLczloMWZqRlpobGRRcFRWRE96Y1BHZGJickJKZ1lITGkwNjgxU19sVDNDWlloM0NDQ2tmMndDNGdUUnZrQWp3WFdObWZ5a0hMNlhJcm5VTGloSEtLb0ZQaFR6NmdaTm5RM2pWZ1JjcU5FWUE2NUF5UDluR2t4SDRKakpDMGVtT211YzBGeF9wX1BaOEFR0gHwAUFVX3lxTE9nV2Z6WUc4YXpfa3lsRlM2RnhVQmhfZ2gzMFRFalNjSnRwcHhPN3RXdzVmNE5XSTJuYnpCY1BGRVJwSGhjZ1p3cTFrU3J1a3pRZlp5c09TcUptQnMtRENCVHl4QkJHMFBkQ3MwbmZma1NCMlNPUjBXYkxzbGxieXVQbEJoQUhRV2M5OFBGU2ZTay1jTVRQVk9EQTNKWXVsRVNId2VsV21ReGJlbjh1Vm9rdHg5R2trbnFDbW42em9KZnh2V3hZQzNsMXp1aFF1aW9mWW0yWEtNS1BmMmsxckZTWWh4WDNlWUEwdTNEZU9kSg?oc=5",
-      "summary": "Palmeiras arrecada quase R$ 100 milhões na campanha do título da Copa do Brasil ge",
-      "date": "2026-12-06T21:05:15+00:00",
+      "title": "Copa do Brasil 2026: final quebra recorde de público, e renda é a maior da temporada - ge",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZWdhQ3Z4Y2FKZERRWXA1N1hMdnRMdWp0dm9DTTJNdzh6QUZrZ0szaU1PTUtaWERud2swR1VqMFQzMTZ1eG16cnB6RWhfZUhGeE9qaG1UZGxUaWMwRENZZjVKRC0tRExqR0kyV3N1bGJpS296N0oxdjNzcFBhS1VTXzlLZlZZTUlDUnZlVlJmc25xMVhBT3RzUUxkQjZTcXpER2F3aVk0dm1adkV0ZXVULVdWek1iVGk0aGp5aDRJMTBEeWlEVVFOSXpraEFMQTJaSGE3N0Zn0gHkAUFVX3lxTE1hVm1Ia3VBd1poWGE2SFpjZWQzNE5EbXo2dmNaR2tZVlBKT09wMHRWR0VCWEs4TDlub3hrQUZUa012ejgyOVIzYUFYekxjdW40TVhKZXpMYkxEVHhxZHJyTnhkb1ZOOFVWMWRlRXFpLXRpNDNabjdqODdPTXJwQWlPb2M4UW9WZ2hmUDRrSEwyMTcxV3p2Zl8zQ3Q4bjFSNncxNzk4VVdQYVVpVXk1VmVTVUs1U1NqZGpuU1EybkNval9TVm1WUXpiNThPaUEzZFowYUp2UU5QYzZDWlpJd2p2LVlVRA?oc=5",
+      "summary": "Copa do Brasil 2026: final quebra recorde de público, e renda é a maior da temporada ge",
+      "date": "2026-12-06T21:05:29+00:00",
       "image": ""
     },
     {
@@ -458,17 +479,10 @@
       "image": ""
     },
     {
-      "title": "Copa do Brasil 2026: final quebra recorde de público, e renda é a maior da temporada - ge",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZWdhQ3Z4Y2FKZERRWXA1N1hMdnRMdWp0dm9DTTJNdzh6QUZrZ0szaU1PTUtaWERud2swR1VqMFQzMTZ1eG16cnB6RWhfZUhGeE9qaG1UZGxUaWMwRENZZjVKRC0tRExqR0kyV3N1bGJpS296N0oxdjNzcFBhS1VTXzlLZlZZTUlDUnZlVlJmc25xMVhBT3RzUUxkQjZTcXpER2F3aVk0dm1adkV0ZXVULVdWek1iVGk0aGp5aDRJMTBEeWlEVVFOSXpraEFMQTJaSGE3N0Zn0gHkAUFVX3lxTE1hVm1Ia3VBd1poWGE2SFpjZWQzNE5EbXo2dmNaR2tZVlBKT09wMHRWR0VCWEs4TDlub3hrQUZUa012ejgyOVIzYUFYekxjdW40TVhKZXpMYkxEVHhxZHJyTnhkb1ZOOFVWMWRlRXFpLXRpNDNabjdqODdPTXJwQWlPb2M4UW9WZ2hmUDRrSEwyMTcxV3p2Zl8zQ3Q4bjFSNncxNzk4VVdQYVVpVXk1VmVTVUs1U1NqZGpuU1EybkNval9TVm1WUXpiNThPaUEzZFowYUp2UU5QYzZDWlpJd2p2LVlVRA?oc=5",
-      "summary": "Copa do Brasil 2026: final quebra recorde de público, e renda é a maior da temporada ge",
-      "date": "2026-12-06T21:05:29+00:00",
-      "image": ""
-    },
-    {
-      "title": "Palmeiras provoca Flamengo e ironiza Renato Gaúcho depois do título da Copa do Brasil - ge",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPd3FfbVVESks0eTdxRlFjMndfbjNuVDlpVXZKR1ozQVR0M2NjbDM1TjhnVjhBcDRTWThORDRJa3lZNHFkVlQyZWtfeFRPOEozZmRvUWpIOFhidjNvTnVVQXVJendZYmh4V0poMXU5VlJrODA5d0VHeGJYb0xyeEI5RjBwZG9SVTdiOFJ2Y19zblo3ZFVmQlhueG1oOEhmSnZOSzdXaTNlU09uT0V4M0FVNkJqU1hpWDFyaGVpb1pXM1pIT2g5cVVPWTBUQzJfVGxRTTJoU1ppUUFzb2JKM3BLODNkZzNWT2lQLS1Z0gH6AUFVX3lxTE1rVWJsVnVJM1k5LXdEQk8wTXhYSmIxdTBMdXVGN1NYeWJ2TG0yZU51blRkb3RqS19UdkxOc3ZxcnhkQTMzbk5rU1NZME9FM3BBcktfSmpqUFJKVXBBSEQ1UlJJN185MlQzVmx1eHN5YlRyYVdfYWw0R0pUZWhwVmZXSXJtNUNhb2tjTXg1YVJzUlJEUVVqazVQeDVNMHY3T1RFZjRzdS1sejFGeGdhM1FmMWpIQWJVMGlvWjlZbExlRldkS0JtRlZFMVpCLWZjZlBHWl9LQW84RlMzQVNIOXBIMzh0akhVZW9aU09TSGM2ZUFvYlRVbUJNLWc?oc=5",
-      "summary": "Palmeiras provoca Flamengo e ironiza Renato Gaúcho depois do título da Copa do Brasil ge",
-      "date": "2026-12-06T23:25:34+00:00",
+      "title": "Palmeiras arrecada quase R$ 100 milhões na campanha do título da Copa do Brasil - ge",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPN1VoMlktX1BPZjJObUVfLTN4SGFSLXAxaF9OUzc3ai1YUF9ZOGZlTGQwWHhlbTBPbzR4Qk83NDhLN0dFeGw0OU9OOG1uVkpkdnNjY3JLczloMWZqRlpobGRRcFRWRE96Y1BHZGJickJKZ1lITGkwNjgxU19sVDNDWlloM0NDQ2tmMndDNGdUUnZrQWp3WFdObWZ5a0hMNlhJcm5VTGloSEtLb0ZQaFR6NmdaTm5RM2pWZ1JjcU5FWUE2NUF5UDluR2t4SDRKakpDMGVtT211YzBGeF9wX1BaOEFR0gHwAUFVX3lxTE9nV2Z6WUc4YXpfa3lsRlM2RnhVQmhfZ2gzMFRFalNjSnRwcHhPN3RXdzVmNE5XSTJuYnpCY1BGRVJwSGhjZ1p3cTFrU3J1a3pRZlp5c09TcUptQnMtRENCVHl4QkJHMFBkQ3MwbmZma1NCMlNPUjBXYkxzbGxieXVQbEJoQUhRV2M5OFBGU2ZTay1jTVRQVk9EQTNKWXVsRVNId2VsV21ReGJlbjh1Vm9rdHg5R2trbnFDbW42em9KZnh2V3hZQzNsMXp1aFF1aW9mWW0yWEtNS1BmMmsxckZTWWh4WDNlWUEwdTNEZU9kSg?oc=5",
+      "summary": "Palmeiras arrecada quase R$ 100 milhões na campanha do título da Copa do Brasil ge",
+      "date": "2026-12-06T21:05:15+00:00",
       "image": ""
     },
     {
@@ -479,10 +493,31 @@
       "image": ""
     },
     {
-      "title": "Palmeiras é penta da Copa do Brasil, supera o Corinthians e cola no líder Cruzeiro; veja lista - ge",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxON0hmdjNBYUp5bHlNeGtyQ2Q2MDJheFA0bVZtc2tiMjl4V0s2Rkw2STFtc1FCYUNhOTBabkZnamhUOUY3TWlraElZRzM3cFR6SGhvSDRua0FmdGxqWDU5cktPVTVsNnppR29PMnoyaXdqaWd0S01lNzlqbi1WVElRWmVuQ1RZQmpkenp3THozZm85NDNxMDZjcWEtS0hQeXNETkdGRXpmdVhWQzZUWE4yWVBpbnIwSTJGMWlfTHlRb1FndVpMUTB3di1EUXFlNjNSYXhRZHBXbU9xUmt4V0dPMy1uWXpWdmp1ZTNfTGpGcTk1NzZK0gGDAkFVX3lxTE1IVHhoQVVKMjFwM3N1ZWczZkJfc1ZmRGl5aW5PcXNDWE00NzJhc0FfRWlRSTQwd21nTzdHVUVCMWxLbVpOV2M4RXNLdU9BeGp4QjBIbmhxVzF3WnRnTDYwekl2d1lwSTJScTdUQmVsWmktY3hjbHlZNV9obVdDSmd3NTZoWHdFZU1iZEZHNTZhR2J3ZDRyZkZfZkhRR3JQazZMMjNUQzVVNDVKMFRyREhxRmFXbHdQbktvTlU4RXJON2xwaXVTSG5qWVFxUnJjV0Jpc3FNdXk5ZDVxTExQclNkaTVoUmpWWDR0U2NFRXQyb2k2TTNfdW5ZaHFNT3VhWDVsbmM?oc=5",
-      "summary": "Palmeiras é penta da Copa do Brasil, supera o Corinthians e cola no líder Cruzeiro; veja lista ge",
-      "date": "2026-12-06T21:05:14+00:00",
+      "title": "Palmeiras provoca Flamengo e ironiza Renato Gaúcho depois do título da Copa do Brasil - ge",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPd3FfbVVESks0eTdxRlFjMndfbjNuVDlpVXZKR1ozQVR0M2NjbDM1TjhnVjhBcDRTWThORDRJa3lZNHFkVlQyZWtfeFRPOEozZmRvUWpIOFhidjNvTnVVQXVJendZYmh4V0poMXU5VlJrODA5d0VHeGJYb0xyeEI5RjBwZG9SVTdiOFJ2Y19zblo3ZFVmQlhueG1oOEhmSnZOSzdXaTNlU09uT0V4M0FVNkJqU1hpWDFyaGVpb1pXM1pIT2g5cVVPWTBUQzJfVGxRTTJoU1ppUUFzb2JKM3BLODNkZzNWT2lQLS1Z?oc=5",
+      "summary": "Palmeiras provoca Flamengo e ironiza Renato Gaúcho depois do título da Copa do Brasil ge",
+      "date": "2026-12-06T23:25:34+00:00",
+      "image": ""
+    },
+    {
+      "title": "Abel declara amor pelo Palmeiras e diz: \"O maior desafio é pensar quando vai ser a despedida\" - ge",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNX0E0Y19Ienl2S3dJenI1OGtnXzNyVnNkUlVnclkyLTdJNnVrS3Q0a05hU2U5QTREZkdPZmNOeTdZamJFQ0llQnpKWGlBdXlybnR0NkZDT1MzMnpRa0FNVzRkZDFlX2dhT1QzdS1fdWJuZjlIWUY3cXNWSlRqdGhjTGtNUHFEVEJiaHl0bDZia01lV19oMy0yRFI2VWZSajdjTDc0Z2V5SkUwS1VKSUVJWUdOaU43eHpfTDlVNVhDekM4TGMwWlU1UlVtX0JxMmxQUU9NWkhhM210NFpBUXU3S0ZaUXlkNnBya2swRjRzT192QdIBgAJBVV95cUxQbUFZQnE2Q1dvOXFzMGp1bmhMc1I2QXhGc3dxT3RBMURuYm11LURnRTcwMEU0OVJVQUVPaFR1cXNtVHJDNlJ6TXR5N01qak1fTU1lU25nN1ItWTNYSENETlo5QmdQM3FrbTI2ZDU5UkJlVVlkd01wYVNQMGpabURCQWJ6akVuXzBpcFRxTWtnVW50emIyV0NNckJCR1JkRlcxTG83ZEdXN3NCTnV0NDJPeE1zNWtCSTZNczNMUnlocHlfWkJrUXMtdUZ5NEJYUFpyWHJudGNPLV94VGhnSWpGQi1aSWZWTEJpcUhXQ29WWFVZQ21Kb3pUTFEteEJvTmJE?oc=5",
+      "summary": "Abel declara amor pelo Palmeiras e diz: \"O maior desafio é pensar quando vai ser a despedida\" ge",
+      "date": "2026-12-06T22:57:25+00:00",
+      "image": ""
+    },
+    {
+      "title": "Entenda como Marlon Freitas destravou o ferrolho do Grêmio no penta do Palmeiras - ge",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPR1ZoOUUydjJURnFYcG1taml2MDVNckJnZjZIOXpqNGNUR3ExUmhhazFXRVIzTVd5S211NnZwMWFFVkVDNjZ5b1RBMVBPTEF4M2xPNExBZEs0N2JnYWozaUhnUFlOWUdaTmVZbTNZYzRkMHdRbjV1ZW1OaVAtYUZpVjRfd0JmQnNSMGJKaEVRUnR6Zjh3U1pRWlFXd1pEWFR6SERPMFAzRUxZTTVTcjBQMWRjd05vc3lOX3hGUm5HWWNsb2ctcW51MXU2UzRRQjR5aVEySXNfcGhpU03SAeoBQVVfeXFMT3ZLYTE0eDlMTTYwUnl3YWo5U3o5UmxjZUhMOWdHWTBCNWNGeGdETDh3bkhOQmhzMWFaUjRVdXV6d2dSV3NDZ2wybmhPSG42ek5HQkxlYXBHczZTMnFSVllGYm5YVVYxOVBzTXVjcTNrUDdGVVJmdDdOazh0TG1UR2M2TS1LVmdiZVNIM2RXdFpfY05iOGJIX094QzEtZVlyRG5qS0tpekVXZ3M1V2FSNUNEN3JqOTh6MHl1ZzVBUkxfNXM0UmkxLURNTC1UdkNtc1pWVlhHUzhYaFhXTHlZR2dvblZEQXBVUXVB?oc=5",
+      "summary": "Entenda como Marlon Freitas destravou o ferrolho do Grêmio no penta do Palmeiras ge",
+      "date": "2026-12-06T22:21:46+00:00",
+      "image": ""
+    },
+    {
+      "title": "Grêmio x Palmeiras: veja o lance de Wallace que gerou pênalti na final da Copa do Brasil - ge",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbWxKeUlraFYwc19Yc2FxcGFJa01uT2xVaTVPS0NmNWVzQ1FBNnBsY0d3TkJBMDdORS0xWGZycGVUSFBBVndUMWdlX2RtbTlyeHkzQzBWeUNWTVJCOF9KaXpZd2w1NjROa1o3dGVtZzNSUmZVWHprVVZLTkNqQ0s0RzNGd2lIZ0U0T19FQVFxck5iYVBSbHY4LVk0WWRHQ0x0TVFuY1hfYlRpYzNEUU5JN3E5SHF4UzdkZkxBUm1GY0UwV1pJY1AyQ0ZqZ1hORmZEMm5PZVp2LUJXbkE0UDZFRFlZN1BuN242VkI2RlJ4ZnfSAf8BQVVfeXFMTnIyb2sxNllhd0VlWERBLWNMLWU0cVlGS0tWektScm5ycjBlZjZmbWpaeGpCVW94VVVYbndyWDNyLWZ4b1J5TzB5djNvZmlUaVJiSURaV2ZqMEx5RjlNSFhSdXhPRWRVc2V3amhMelBIY3RNVUNmWnA1VVJYQTRlTDkyT2RFM2stT1BhVnVrTE1oeTdQOUx6SDg4ZDBibHNYMm1VbEs4T0ZleEpjR0E0RFhkZ3NSQWFCZWFrNlR6VmVjQ3M5NW5iSDJFWVd6OThzalBKQ0ZBRGNtQnVuMm9OSXRxLU03cU5IMGlsLUlVUjFoanVsLUFtUG9tXzluVDRj?oc=5",
+      "summary": "Grêmio x Palmeiras: veja o lance de Wallace que gerou pênalti na final da Copa do Brasil ge",
+      "date": "2026-12-06T19:36:39+00:00",
       "image": ""
     },
     {
@@ -498,51 +533,9 @@
       "summary": "Foi pênalti para o Palmeiras contra o Grêmio? A opinião de Renata Ruel sobre lance na final da Copa do Brasil ESPN Brasil",
       "date": "2026-12-06T20:52:00+00:00",
       "image": ""
-    },
-    {
-      "title": "Entenda como Marlon Freitas destravou o ferrolho do Grêmio no penta do Palmeiras - ge",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPR1ZoOUUydjJURnFYcG1taml2MDVNckJnZjZIOXpqNGNUR3ExUmhhazFXRVIzTVd5S211NnZwMWFFVkVDNjZ5b1RBMVBPTEF4M2xPNExBZEs0N2JnYWozaUhnUFlOWUdaTmVZbTNZYzRkMHdRbjV1ZW1OaVAtYUZpVjRfd0JmQnNSMGJKaEVRUnR6Zjh3U1pRWlFXd1pEWFR6SERPMFAzRUxZTTVTcjBQMWRjd05vc3lOX3hGUm5HWWNsb2ctcW51MXU2UzRRQjR5aVEySXNfcGhpU03SAeoBQVVfeXFMT3ZLYTE0eDlMTTYwUnl3YWo5U3o5UmxjZUhMOWdHWTBCNWNGeGdETDh3bkhOQmhzMWFaUjRVdXV6d2dSV3NDZ2wybmhPSG42ek5HQkxlYXBHczZTMnFSVllGYm5YVVYxOVBzTXVjcTNrUDdGVVJmdDdOazh0TG1UR2M2TS1LVmdiZVNIM2RXdFpfY05iOGJIX094QzEtZVlyRG5qS0tpekVXZ3M1V2FSNUNEN3JqOTh6MHl1ZzVBUkxfNXM0UmkxLURNTC1UdkNtc1pWVlhHUzhYaFhXTHlZR2dvblZEQXBVUXVB?oc=5",
-      "summary": "Entenda como Marlon Freitas destravou o ferrolho do Grêmio no penta do Palmeiras ge",
-      "date": "2026-12-06T22:21:46+00:00",
-      "image": ""
-    },
-    {
-      "title": "Grêmio x Palmeiras: Kannemann é expulso no banco na final da Copa do Brasil - ge",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTk5WcUlYY2tjZUdoTzFKbF9MQnN1VkROcW01M1VyWGlwRFJBOVN1aUZ5UDlYQ28wb0UxWWdFWEFWT2NUNnNKdHZSNERrVDBLNDVRMWJsd2x3U2RWbjBaTFlKYTRoUkV2bVpmVzBpYU84REVBb1p3SzdhVnRldXl3R2JLRk9RLVRRUXQwa3ZkNlc3Q1JFZlhGZWFpYU1UbzhaMEF0T3JDa0N4YW5XWmRiTnFYM1ZyRnNMQlQxX0QzbFZoNU5YczA2Q0RLdENTZGZvRnpLMzlrYVNrOU1q0gHrAUFVX3lxTE5qRktqd1p6RHd2aG9rUk1WZjR1MXdTM2VhbUhHUzhjNTF6YTY0eEYzQUs3VmFYdXhSZDFRblBiYkF1aWxkQWsxdXFaNVdGOU9iRnZGMWdxdnN5cXd4cmpBdWdNY1ZoSUlobmt3eGFWWjdMaVpBLVF2NkNfYktPY0tEaXRjYzFLT2RFcmhCN0twRmRtNm5pS3FYTEh6RzdiUGViYllXSjBIYmZfMDh0LTBzSEZWaHFjQUdvaHJsUjcwVGVOTlNoNHQyeWFpazNGOGVJOVpRVVB4YllseFVQYjZoeENjLXRCTVNhOWM?oc=5",
-      "summary": "Grêmio x Palmeiras: Kannemann é expulso no banco na final da Copa do Brasil ge",
-      "date": "2026-12-06T20:47:35+00:00",
-      "image": ""
-    },
-    {
-      "title": "Paulinho diz que só volta a jogar pelo Palmeiras em 2027 - ge",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOWnpKdy1samdRZFE1ZGwxemVQUlpiSUl4OUQ5RTNla0dtNjFXTXZna05xOG1NTnBDRmRQbTFTYzQxS3FXNXBLbDRUVU12Q3BGUXdGdEFaQmFfN0k4Mm53Q1liMWZSNm9jU1ZzQWs2b3RBMG9qSzlYb2RhUEJGcDRBUURLREtJWWZZS2FXR0hKRzMwLVBmUWZZUy1URHc3U0VNYi1leTBpYUJKUlQtLWhSNU1GQ001cC1NXzgwZVl4M28xSDh3ZGFQdWhUMzZPakNUNFZsMXlka1lWaXdmLUhfMktxbi0zeHJyeTlUdzBZV3ZMd9IBgAJBVV95cUxPOU1jZ1VOUzFXakhFY1NyczNBV3RmWFVjZ0hqLW1ZTm81eVZaRHFEcVlJcnZxTmdfU2NWZElfY2tUeE1CSU04R20taVY3aHljOGg4WTdDMC0tRmZfV1RCVTljRVhnX2dhZDZYTm1qU1pTZVh6bksxMDZ5eGZCN0QzaWRlcXhEV3RJRVFpSF9INHMxemhuaWdUU3pOWUpNbjdqM2tWTXVjZlFRU2NnTHBQbld5bGFTWnczRXF0QkVNM0NyeTRHcFB3aDFGT2hIZjJic3RPMVBiU29SV01VcEY2VkxyaGo2MTMtUFpMd3BXQmhtZUFEMld3QUFjNUQwSk5r?oc=5",
-      "summary": "Paulinho diz que só volta a jogar pelo Palmeiras em 2027 ge",
-      "date": "2026-12-06T22:01:30+00:00",
-      "image": ""
-    },
-    {
-      "title": "Palmeiras? Como brasileiro ex-Corinthians pode influenciar futuro de David Neres - ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUDl5cW93N09CaHVaQUtMRzZ1RUxoSW1rN3JzT2NFNnh5TF9WYnFUV1l4N0dRTGl3d3ZiSU5vdmxFbkpiWDB2Y3pSay1Xc0xKRll0ZlhVQkJmVVNRa3dBQWsyUzU0RERuTUNCU1lrcklfSkdJRGZCNEQ1Rzh1c3BYMk9weFlmT0lxWU14T0t4cWZQamNSM08yNnRKU2FWakhDYk1MSjJVOFB2c0xPNVByT25vU25laGdGeDlnb1lNSXFmWVlJb0FqM1RRb0dsYllRWW92YW1GQ2Zldw?oc=5",
-      "summary": "Palmeiras? Como brasileiro ex-Corinthians pode influenciar futuro de David Neres ESPN Brasil",
-      "date": "2026-12-06T17:04:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Grêmio fatura R$ 34 milhões com vice da Copa do Brasil; veja total arrecadado com premiação - ge",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbU5SaHIwcmdOZHEwOGt0LWNiRi0yYUwzQTgzTzJIQlczMnRGVmRjVlF1Q0t2XzZ4S0E0NTZjcUswZXBlNWNHRnpsTHBtOWZnX1p5ZDlSWmF6WW5uOUY4TlJGODRBRWIzQi1QeC0xRmNVTkdUN1dQaDZBbVBtTkY0SkdfTEZEZFlCbHRpT2ZOQllHOGF6eVpFMkVsTEVIbkdPLUNBZDRCdnVhdXpOSUdrZUY4YkhSM1VYeFdsLW9zM1ZvN1N4Z1dqbzJ3T2Qzd0lpMU1aOXhyMUY3NEZvOFZmaHk4WkVWVHV5b0hWcEpTbFfSAf8BQVVfeXFMT1Z4djFCc3ZsMDVLMkE2cDhzdm1YR1E4ZElFRHZCLVV1LWlpaXRpX21VY0g4MnFHdVVNdFlFcnpoaUhGeFFEb09GODdMcHNzemlkNV9KUlduSm1uTE5UX0VHdUlKU3NRVXhpckR0RnBTVjQ0NDZ3M3otSzQ5N3pNeFR0UlF1VFpwbU1FXzJBUnRyb2l2aEVIM09uTlJ6alBGZXdlQnI2NjQxWVlvTnUxNzVPYkpuNTdseXloejJEZ2htTFVHZi1xZ29rbVhlQVlzZkp0Z0VHZXVHMklkdGprbkJVdzd4alBDeHZrZDM4cXVLb3ZmeFVUS1dGem8xcElr?oc=5",
-      "summary": "Grêmio fatura R$ 34 milhões com vice da Copa do Brasil; veja total arrecadado com premiação ge",
-      "date": "2026-12-06T21:09:45+00:00",
-      "image": ""
     }
   ],
   "selecao": [
-    {
-      "title": "Atuações do Palmeiras: Fuchs vai bem, e Andreas marca de pênalti em empate; dê suas notas - ge",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSWxITmRRbnhJQ05HVkFRNi12MGZEM1A4NXZBTXJUdkpDMlYycnpoMXlsQkZfSUktOHMyZER3d1U3d0tHU1ZVOWRGOHVzX0t2ajVONDdtNHZfY2pZSWlvdklRc3ZjVDR0TTRlajRET05CTDVwRlktUTRwMXNEbm85V1AzSHcyRWI3TlZ6MDJKdE1CVlVRV29FMzFoU3lLWTNyT3h5eXVnVkN1aFh3QVNYNnI3cXhlZ3JPX2ZTNXJtVWhyT3NaZnhlSTY3RmdZajFZUVpqbk5zTTJ4Y2twdUN6ZUJnQkdSWFFMRk9yY2FCYk9aRUdIaVZLNThKNNIB-wFBVV95cUxPSWxITmRRbnhJQ05HVkFRNi12MGZEM1A4NXZBTXJUdkpDMlYycnpoMXlsQkZfSUktOHMyZER3d1U3d0tHU1ZVOWRGOHVzX0t2ajVONDdtNHZfY2pZSWlvdklRc3ZjVDR0TTRlajRET05CTDVwRlktUTRwMXNEbm85V1AzSHcyRWI3TlZ6MDJKdE1CVlVRV29FMzFoU3lLWTNyT3h5eXVnVkN1aFh3QVNYNnI3cXhlZ3JPX2ZTNXJtVWhyT3NaZnhlSTY3RmdZajFZUVpqbk5zTTJ4Y2twdUN6ZUJnQkdSWFFMRk9yY2FCYk9aRUdIaVZLNThKNA?oc=5",
-      "summary": "Atuações do Palmeiras: Fuchs vai bem, e Andreas marca de pênalti em empate; dê suas notas ge",
-      "date": "2026-12-03T02:36:46+00:00",
-      "image": ""
-    },
     {
       "title": "Brasileiro detalha fratura sofrida na canela no UFC BJJ: \"Quando ouvi o estalo, foi um susto\" - ge",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWEF2WmV3b3JZel90QWtqbzZ4djZGVGo0TnJCQWhiTF8za2dHTVZSR0FjbTNBLXVRQkVpR0FIaXZuRVdvdGgtZUN4SWFONzViT2NPeFZVc2F5SXpGRmdfTUdqMHZXT1lrVlk1QTRlRi1GS1VTZHk2V2dmSFhYNmVtN193Y3M4SUYwaVNfYUs4NWlXeGsxNzY4MHlGRlBiblhqVnM5U1VsQlgwLWJObGN4MkNXeEF3RFJja1k1MDNMWWFOc2plUW5POUpjZzlZdmpad2NGdG9SeWcxWVF6YTN3cENmdGl5LVZWUHfSAeoBQVVfeXFMTlhBdlpld29yWXpfdEFram82eHY2RlRqNE5yQkFoYkxfM2tnR01WUkdBY20zQS11UUJFaUdBSGl2bkVXb3RoLWVDeElhTjc1Yk9jT3hWVXNheUl6RkZnX01HajB2V09Za1ZZNUE0ZUYtRktVU2R5NldnZkhYWDZlbTdfd2NzOElGMGlTX2FLODVpV3hrMTc2ODB5RkZQYm5YalZzOVNVbEJYMC1iTmxjeDJDV3hBd0RSY2tZNTAzTFlhTnNqZVFuTzlKY2c5WXZqWndjRnRvUnlnMVlRemEzd3BDZnRpeS1WVlB3?oc=5",
