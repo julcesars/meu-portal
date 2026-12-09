@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-09T00:27:31.303899+00:00",
+  "updated": "2026-12-09T13:58:09.605947+00:00",
   "thenews": [
+    {
+      "title": "09/12/2026",
+      "url": "https://thenewscc.beehiiv.com/p/09-12-2026",
+      "summary": "tudo que você precisa saber pra começar seu dia bem e informado",
+      "date": "2026-12-09T09:02:00+00:00",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/731575a6-9687-42e1-a66a-ed46a68402cd/image__5619___1_.png"
+    },
     {
       "title": "NIGHT #367",
       "url": "https://thenewscc.beehiiv.com/p/night-367",
@@ -98,13 +105,6 @@
       "summary": "tudo que você precisa saber pra começar seu dia bem e informado",
       "date": "2026-12-01T09:02:00+00:00",
       "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/4d3e1894-46a2-4c70-8bf2-e99d62161410/image.png"
-    },
-    {
-      "title": "NIGHT #361",
-      "url": "https://thenewscc.beehiiv.com/p/night-361",
-      "summary": "30/11/2026",
-      "date": "2026-11-30T21:20:29+00:00",
-      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/3d4aea7f-0139-4fc4-9267-6199e4e11773/image.png"
     }
   ],
   "andreazza": [
@@ -123,10 +123,10 @@
       "image": ""
     },
     {
-      "title": "Carlos Andreazza: Os abusos de poder que blindam o STF | Estadão Analisa - Estadão",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeXZIT1BlU3lMcVlRX3haYzFseTZyX29Gc1VmUjVkQWQ5ZGJLRHcwV2xFZlpvTzAxVWlDNE9vbnZHVEdIcGE2ZE9GajVnSlY2dTBHandBUkhnUU1WSjlNR2VLemhWNmFRemo2aG0tWFZBd3V3b1gyZkx4ZklOSHJGU0V1NHBYNE5oblR1UWFEUjZtNDFpeExGQmJHZUpta19yaUNqWWp1a2tXSVNRZVYwZUtKMmxVVFZIalVLc1BCWdIBxAFBVV95cUxOd0F3QmtWbm1HNjJoSlRGTjdick1KdkVJMGZMcFhMcDhkekJLNE11d0tGR1poQVcxTWR0bjBvQUQxWDMyVS1VNWZrUXk3U0RQd3dKc29VbzJKak9OSUZSX0FyNXRqa2lieW12TUFIeDZDUzMyZ0VwdzF4NmRwWHJYWDRzTWljS3RENXotaHVEN3lUcXQ0aGRvc19vYzI0aVdBUGk2T2ZmRnAxUks5T3FvZm05QjRGMUNYbGR6bkJQV0xHWEpC?oc=5",
-      "summary": "Carlos Andreazza: Os abusos de poder que blindam o STF | Estadão Analisa Estadão",
-      "date": "2026-11-13T08:00:00+00:00",
+      "title": "Carlos Andreazza: A blindagem a Moraes, um ano após a prisão de Vorcaro | Estadão Analisa - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdlM2N0Uwb3NBUFFWT1RDb2ZBVm9qaGJYbnFWM0xPZF9vOF9EQkU0LTVEcUUyQy1aRGQ3bzdlWGNVUFVCNHpfWG9QRVhndWU3bjJCZF9fSmNaUU9nUjZzLWprRDdReXFRZG9wY1c4dkpGMjV0emcxU3FnQ1kzTVh2SThYX2RxMGVpeWpLaVJBMDBWTUVJZC14a1NNTjF5eV9yUkJXMWlHb0otRlgySXRsVGVZQWpCenRTWnpKMWtFTGoxbl9vV3hjNWk0QWtZNG1PVzNDVdIB2gFBVV95cUxPUnliV21udXlmUm1ZMHQyQk5MUEdsUHBBZDFrdm1MRFI1MGFmb2Iydkx2R0Z2bmR4cDBzVmFQRl9tYlFCMXJFb3NsTlFETVdHZHpxSU5hQlp4TGlhZjBjbkR1Y3J4aDZLaXBXcWt6eTN1Q3gtWU9UeXlYb2NHQlhwTi15QUJhM3lfRGxKX1pFZEFEQXUwY2RqUmVBODkyendDMUItdl9RUm9nNEdEcEV4RzQ3UnU1WEwwNklmTGVkQmNRbzA1c1l4WG81SEtCblUwNjdOTkFieHg0Zw?oc=5",
+      "summary": "Carlos Andreazza: A blindagem a Moraes, um ano após a prisão de Vorcaro | Estadão Analisa Estadão",
+      "date": "2026-11-17T08:00:00+00:00",
       "image": ""
     },
     {
@@ -137,10 +137,17 @@
       "image": ""
     },
     {
-      "title": "Andreazza: Andrei Rodrigues enrolado na blindagem a Alexandre de Moraes | Estadão Analisa - Estadão",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa2RpTmZ4akFnc2FNZGVPVEQzQy13SkhISmd1VS1LLS1tZWloczZsMkxLRkVoM2haZmFGUV8wUlByVUd4QkU3d1E1UTAyR0ItZ0pib1hKN3NLZmx4SU9MbGtKbVk4TkR0ekE2bTRHbmlzOVA1Vnc1em5KY2lvWEc1MGN1SVFqVUFYYnhUcG5XcUd4el9jXzV3Qm9zN214NTZwaFMtT2VIY0hTeV92WVFqbTFXbENNM0JFdnQ1UV90MXRFSnJBT1Uxb3ExbDZReTViWFJsNldn0gHbAUFVX3lxTE04a082azVvc01IT1Uta2k1RmxCb3ItV0VLZy1jdVUwejFCQjRxcTdfY0IyUG9TaXhHUkpXMEpNVW5ZeUtMdlhuZUJtaDJXVUk5ajFNRFFiTmdFYjB1RjQ3Y3JueWN1TGN1a25valFPc0M3VTVXLWpDZWJFNFV4RkJCc0VMcFVKOHJXSE54R19yS0tTN2ZIUGJDVzMtdW5CRkRfTF9MaVBkUzZ1Z0ZORTJKM3o1ZUpzWlNXTzVScWhMSEowam84VGo2cWJ6bXdYREhGSUlaSVE2WGFhNA?oc=5",
-      "summary": "Andreazza: Andrei Rodrigues enrolado na blindagem a Alexandre de Moraes | Estadão Analisa Estadão",
-      "date": "2026-11-19T08:00:00+00:00",
+      "title": "Carlos Andreazza: Os abusos de poder que blindam o STF | Estadão Analisa - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeXZIT1BlU3lMcVlRX3haYzFseTZyX29Gc1VmUjVkQWQ5ZGJLRHcwV2xFZlpvTzAxVWlDNE9vbnZHVEdIcGE2ZE9GajVnSlY2dTBHandBUkhnUU1WSjlNR2VLemhWNmFRemo2aG0tWFZBd3V3b1gyZkx4ZklOSHJGU0V1NHBYNE5oblR1UWFEUjZtNDFpeExGQmJHZUpta19yaUNqWWp1a2tXSVNRZVYwZUtKMmxVVFZIalVLc1BCWdIBxAFBVV95cUxOd0F3QmtWbm1HNjJoSlRGTjdick1KdkVJMGZMcFhMcDhkekJLNE11d0tGR1poQVcxTWR0bjBvQUQxWDMyVS1VNWZrUXk3U0RQd3dKc29VbzJKak9OSUZSX0FyNXRqa2lieW12TUFIeDZDUzMyZ0VwdzF4NmRwWHJYWDRzTWljS3RENXotaHVEN3lUcXQ0aGRvc19vYzI0aVdBUGk2T2ZmRnAxUks5T3FvZm05QjRGMUNYbGR6bkJQV0xHWEpC?oc=5",
+      "summary": "Carlos Andreazza: Os abusos de poder que blindam o STF | Estadão Analisa Estadão",
+      "date": "2026-11-13T08:00:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Carlos Andreazza: Código de ética agora? STF precisa é de código penal | Estadão Analisa - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRHh3WGQ1MjlodS15X0lubXdGVWFfOTVBNHllNUozc3ZtNU9UcEUzSk5qcTZfRzdBUzNSSVg3X0pPdm9ncC1aWDlUSVZxSUdFMUVwN19aTVUwZnhIMXJpMEluSVdxUWtrbkpuYnhsSG1fbnBzamxON0xRaktJRzZ1b2VjdmdYZk5pelFmSjZqaGE5WU1la3BPLXU5cmxmNkpxN1hhY0d5bmpXQjVzemJfU1JXT29qbEtmbG9xM1pHZ2xhaTNQbGtzRTlpYkgyUUxqTGhB0gHYAUFVX3lxTE1Eczdidl9xXzA2UU4zQ1hGYlAzWXhrNmlHNzlKaFVQZ2k5NlFhWEJHQVNnV0hfOTRpUGhYRl9DY1h3SXdDUkJIZ2VoS1ZzcHFRdkx3X0FhcnM0OVFkY0s3aEVkZzBIbFpqWjF1Y2hYMWdWdWZaR2N3c2lwUEJNSjVqNGtFSEZsaEZmZDk1aGdiZnllSXRyQ2tFSGxpVHBxTm9CNTk0Z3dWUVRnVGVuSU9wcFRDaUxaWWJRRE1VVDNmWFpVUEJtbE1qWDhOM05Qb1lNMEtYSzgyUg?oc=5",
+      "summary": "Carlos Andreazza: Código de ética agora? STF precisa é de código penal | Estadão Analisa Estadão",
+      "date": "2026-12-09T09:47:00+00:00",
       "image": ""
     },
     {
@@ -151,13 +158,6 @@
       "image": ""
     },
     {
-      "title": "Andreazza: STF virou clube e seus donos têm poder de veto sobre Lula | Estadão Analisa - Estadão",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdDFPSmV3WkVjelBaY1JEd0xteWJNVGJCaHl1bHFUSlJPQktkTmlycnVTQnJNamxfOFpJVVFDMHJqRHdRUzFOSG85c000cVZYcTJ4LWZSUjByY3JFX3J0cjhBQkp5Y0NEY1p1M2VCYi1tMHpueE1zTTB0M08yenJjUF9oVGFtLUY0MnR2d0NSOThqUlQzakJtVTlMTTFkeUVSUlZnVHQ0MlF4VkVUT2VUdmdLTTBQX1J6N2RFU3V4OHc3Mzdfb2F4VlBabFNVdTRWVVHSAdcBQVVfeXFMUG9RcFlPcmdsVWJuMHlXbVhlbHJPeEwxUUhJSUdjNnFnSnZRbVk0Yy1oaXg3Vk0xQk9na2FGRmo0RzFBWXJKSlEzVG5Zd3ZxYUdwblpKV0Q2VGd6SFRqb2l1VlhESUxQakpzYU11dGRhUjZVcXg2Xy02YnhvNU9fMWJwV0NSVXlHWDBpLTcxTWhpQ1B4dUJPbHo5UFFja3V3X2NKTnRiZklCM1draFhTejUzSWppeU55Z2JmblhHalhjRFFjNkNZTnpSMG5BYVlzRzNmQXVhYW8?oc=5",
-      "summary": "Andreazza: STF virou clube e seus donos têm poder de veto sobre Lula | Estadão Analisa Estadão",
-      "date": "2026-11-30T09:42:18+00:00",
-      "image": ""
-    },
-    {
       "title": "ESTADÃO ANALISA 🎧 \"É o eterno 15 de setembro de 2025, a sessão que nunca acabou. É o racha no Supremo, e o Fachin entrou nessa\", diz Carlos Andreazza.⁣⁣ ⁣⁣ 🔗 Assista ao programa completo e acompanhe de segunda a sexta, às 7h, no YouTube - Instagram",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wM09sdV8wV1M2cGVZeHRpYXVPV1BfVXRmdnVuZ2sxUW5NczhtQV85MGJnM1FDQS1Ddi1qaUpuYXI3Z2VRUVZMTlppVDFLbFNWUGdFTHBB?oc=5",
       "summary": "ESTADÃO ANALISA 🎧 \"É o eterno 15 de setembro de 2025, a sessão que nunca acabou. É o racha no Supremo, e o Fachin entrou nessa\", diz Carlos Andreazza.⁣⁣ ⁣⁣ 🔗 Assista ao programa completo e acompanhe de segunda a sexta, às 7h, no YouTube Instagram",
@@ -165,10 +165,10 @@
       "image": ""
     },
     {
-      "title": "Lula na TV: a campanha não acabou e a gastança continua. Um react | Estadão Analisa - Estadão",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQ2tYZmpRYmE0OEdDeWE3TjFXWWg0UXp0RG43OHQza3ZWSmxYYU9kd0R0a203ekozTlpFSWk3NFUzYnlGZnVZRmYxNi1JUXdJZmIxY1p4amd2a080UmhiQU1TM1o5V3plMTNPRXNXVmpiYUdkZHRCS1BiaDMwUWtObTZVZ0M3N3dxajE3dlU1MV80aU9tVzBFdkcwQnJBZVA5dGF2UllORHZ1R184SEJDcmY4YzRGcGptUmI4d2JYVjllWU95d3Y3R3kyQU8?oc=5",
-      "summary": "Lula na TV: a campanha não acabou e a gastança continua. Um react | Estadão Analisa Estadão",
-      "date": "2026-11-09T08:00:00+00:00",
+      "title": "Andreazza: Andrei Rodrigues enrolado na blindagem a Alexandre de Moraes | Estadão Analisa - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa2RpTmZ4akFnc2FNZGVPVEQzQy13SkhISmd1VS1LLS1tZWloczZsMkxLRkVoM2haZmFGUV8wUlByVUd4QkU3d1E1UTAyR0ItZ0pib1hKN3NLZmx4SU9MbGtKbVk4TkR0ekE2bTRHbmlzOVA1Vnc1em5KY2lvWEc1MGN1SVFqVUFYYnhUcG5XcUd4el9jXzV3Qm9zN214NTZwaFMtT2VIY0hTeV92WVFqbTFXbENNM0JFdnQ1UV90MXRFSnJBT1Uxb3ExbDZReTViWFJsNldn0gHbAUFVX3lxTE04a082azVvc01IT1Uta2k1RmxCb3ItV0VLZy1jdVUwejFCQjRxcTdfY0IyUG9TaXhHUkpXMEpNVW5ZeUtMdlhuZUJtaDJXVUk5ajFNRFFiTmdFYjB1RjQ3Y3JueWN1TGN1a25valFPc0M3VTVXLWpDZWJFNFV4RkJCc0VMcFVKOHJXSE54R19yS0tTN2ZIUGJDVzMtdW5CRkRfTF9MaVBkUzZ1Z0ZORTJKM3o1ZUpzWlNXTzVScWhMSEowam84VGo2cWJ6bXdYREhGSUlaSVE2WGFhNA?oc=5",
+      "summary": "Andreazza: Andrei Rodrigues enrolado na blindagem a Alexandre de Moraes | Estadão Analisa Estadão",
+      "date": "2026-11-19T08:00:00+00:00",
       "image": ""
     },
     {
@@ -179,10 +179,10 @@
       "image": ""
     },
     {
-      "title": "Andreazza: Blindagem a Moraes. Forno ligado. Qual será o tamanho da pizza? | Estadão Analisa - Estadão",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPN3NGaWlMZWotQlBtbVFMcGlWM01BWGF0YlpKZnRuRDFEWVQwYU9jRE5Bd2xfeWZFNkRJSHc2UHpJak9WeXBvdk5Rb1ZoMVBGYTUyMU9kM1dxSWZ0MGRKQVh2RnpaVEJCYVdhRWJrU2RQRng2YUdvaTMta1BwT2pCRFJkUm53eFRzWl9QMERHbm9oU0lWU0VyY2tZTm9XeTA1eTJxdVFuUndfNTNrR1pmR2FQWUE5QzM0UHQ5c0tnVnhSZDZ1NWt6WWwxbHZLY0pJSmZ5U0M5OG44ZHfSAdsBQVVfeXFMTzdzRmlpTGVqLUJQbW1RTHBpVjNNQVhhdGJaSmZ0bkQxRFlUMGFPY0ROQXdsX3lmRTZESUh3NlB6SWpPVnlwb3ZOUW9WaDFQRmE1MjFPZDNXcUlmdDBkSkFYdkZ6WlRCQmFXYUVia1NkUEZ4NmFHb2kzLWtQcE9qQkRSZFJud3hUc1pfUDBER25vaFNJVlNFcmNrWU5vV3kwNXkycXVRblJ3XzUza0daZkdhUFlBOUMzNFB0OXNLZ1Z4UmQ2dTVrellsMWx2S2NKSUpmeVNDOThuOGR3?oc=5",
-      "summary": "Andreazza: Blindagem a Moraes. Forno ligado. Qual será o tamanho da pizza? | Estadão Analisa Estadão",
-      "date": "2026-12-07T09:36:22+00:00",
+      "title": "Andreazza: Davi Alcolumbre e Alexandre de Moraes: ninguém solta a mão de ninguém | Estadão Analisa - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaUZDbDdWU1IyaFNvVGU0ZzZWcmF5WXIzOVhUOXNGeDg4ZVJqM2hyNmpDMDJtV1lwX2RnSTh5cEZRWkpWQ1FLbk44d2VYTWdsVDV1cEJNY0NDTVRtYWFBX0F3NEczQ051akJ3TDY3a2xzNHZSU1FFcTNoTm8tQmJLNEpNa0c4V01jY1dTSFRpakJHbHQxNXY3OW9JR1hHc2VVTVYtZkU1TmE0YXhYdUlnVENXbVY3bnk0ZDkxYnJVYnRsQW5PUmhvekdpb2FVbWc1TDdianlOOGZoVEo2SF9hMNIB5gFBVV95cUxOT1NhSWNiSGFLSGhadlYxVXZobGg2OUZXbUNkVlFsb2JNaXloY1Q1ODM5UVZka1pEd21Lbk90eVJFRUt3UXlqZnE3M2NCTkp6WDVvR1JhY1loTlkzRlpsMlU4ZlZmT19sNndORFJ6ZDhVMGZ2T29adUh0TVNFanU2MHBhQm9yMW5XbFl0Ry1VOV9MRU5ybGpyUzhnY3V1Qm5kZ2pBZHFuWDNMRjB2Z2JQZm05Yy1fNU1fTEtKT3MyR0lCNlhpSzJSMkF5WnBaWEZmQ1FuelhELWZRU0ZtcFRkQjdSVG9PUQ?oc=5",
+      "summary": "Andreazza: Davi Alcolumbre e Alexandre de Moraes: ninguém solta a mão de ninguém | Estadão Analisa Estadão",
+      "date": "2026-11-18T08:00:00+00:00",
       "image": ""
     },
     {
@@ -193,6 +193,13 @@
       "image": ""
     },
     {
+      "title": "O puxadinho fiscal de Lula; e a PF de Andrei Rodrigues, puxadinho do STF | Estadão Analisa - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUlZtemM2RW41X1ZUb3ozVzRLdjJlMG9EcmZKdUszNnhHZ1ctdkp5Mi1CRWt5Y3ZmTno5bnV2VmJjVTEyMVhNWTBJcHA4bUZtcWt1ODBERW11eEVLellpa3lLUlFnU29pbG95UldmNmRuekkwV2pMRF93bGp6UFRwUktQdk5sYjFvV2RUN1ZkOXhyQmpNUlR1bkxCWlB2ZlFDWlczM1Fyb0U3OVBWdHVqcXNrenlJdEJpbTNmb1kxQ054UVlYeUUwcnl6cjVTX0V3NzI1YnJn0gHbAUFVX3lxTE8xcm11Z3Zfa0Y4LW1QaURkc3MxbUVwdWxwTW04Skk2RWN2cUZGeTh2eVphUXJ5WWpGMjZPV19CSnpGVkVtSkVwZERSb0d3WGVRLU12QW93clF3NWNsdWRTZ2x3Q2xqampYeXFzZ3pXYWw4NElzMG1fcWl5ZWd3TzhtVEJjRUNrRk03QmNtc0dRX1BfNjBQV2lKNmxuSTRUUGxqSkU0Tng2d3E1YmRfOFg0TEoxa1B5Z19PMHU5eUF4Q3F3T1czVmxuSzlxWjRNNkhXemczei1XMlo3UQ?oc=5",
+      "summary": "O puxadinho fiscal de Lula; e a PF de Andrei Rodrigues, puxadinho do STF | Estadão Analisa Estadão",
+      "date": "2026-11-12T08:00:00+00:00",
+      "image": ""
+    },
+    {
       "title": "ESTADÃO ANALISA 🎧 \"Relatório de Rodrigues é prova de que é impossível investigar ministros. Com esse conteúdo, Gonet fica a vontade para dizer que não vê razões para investigar ninguém\", avalia Carlos Andreazza.⁣⁣⁣ ⁣⁣⁣ 🔗 Assista ao programa co - Instagram",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwVmU2UE1ocU56djVidXlYWVJTcUppVWsyS1lqVGpQUWFOYURBNXRhcXpvbHdyamlOOWtpT3hmcU9JWTZLc2g4ZmVqdGZ0WEN0aW5WN3N3?oc=5",
       "summary": "ESTADÃO ANALISA 🎧 \"Relatório de Rodrigues é prova de que é impossível investigar ministros. Com esse conteúdo, Gonet fica a vontade para dizer que não vê razões para investigar ninguém\", avalia Carlos Andreazza.⁣⁣⁣ ⁣⁣⁣ 🔗 Assista ao programa co Instagram",
@@ -200,33 +207,54 @@
       "image": ""
     },
     {
-      "title": "ESTADÃO ANALISA 🎧 \"Uma das lógicas da manutenção desse inquérito aberto há tanto tempo é a ameaça, a geração de medo\", diz Carlos Andreazza. 📲 Assista ao episódio completo e acompanhe de segunda a sexta, às 7h, no YouTube e redes sociais. A - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBka2dwWkxVLTV5ZlRtWjMzT0xyTW5sZWJCc0FEMkg1Zl9UU0xBRFBZXzl5MF8xQUh4M0YyY3RFTzlxclNlTDFreXBzRG5WaHJ1UjVSV0N3?oc=5",
-      "summary": "ESTADÃO ANALISA 🎧 \"Uma das lógicas da manutenção desse inquérito aberto há tanto tempo é a ameaça, a geração de medo\", diz Carlos Andreazza. 📲 Assista ao episódio completo e acompanhe de segunda a sexta, às 7h, no YouTube e redes sociais. A Instagram",
-      "date": "2026-11-10T08:00:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "ESTADÃO ANALISA 🎧\"Lula esvaziaria a ideia de conflito de interesses se não tivesse indicado seu advogado pessoal e um senador togado ao Supremo\", diz Carlos Andreazza. 📲 Assista ao episódio completo e acompanhe de segunda a sexta, às 7h, no Yo - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sdk5ycjY2bndfRUprXzFxRFBYNzVpVUNvU19CMUJ1VHJzcm5jUjNDTTRUMFlrZi1tRXl0NFZjd2t1TjUzWDNRUGtMcWgtZ01BNTU0WDFR?oc=5",
-      "summary": "ESTADÃO ANALISA 🎧\"Lula esvaziaria a ideia de conflito de interesses se não tivesse indicado seu advogado pessoal e um senador togado ao Supremo\", diz Carlos Andreazza. 📲 Assista ao episódio completo e acompanhe de segunda a sexta, às 7h, no Yo Instagram",
-      "date": "2026-11-09T08:00:00+00:00",
+      "title": "Andreazza: STF virou clube e seus donos têm poder de veto sobre Lula | Estadão Analisa - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdDFPSmV3WkVjelBaY1JEd0xteWJNVGJCaHl1bHFUSlJPQktkTmlycnVTQnJNamxfOFpJVVFDMHJqRHdRUzFOSG85c000cVZYcTJ4LWZSUjByY3JFX3J0cjhBQkp5Y0NEY1p1M2VCYi1tMHpueE1zTTB0M08yenJjUF9oVGFtLUY0MnR2d0NSOThqUlQzakJtVTlMTTFkeUVSUlZnVHQ0MlF4VkVUT2VUdmdLTTBQX1J6N2RFU3V4OHc3Mzdfb2F4VlBabFNVdTRWVVHSAdcBQVVfeXFMUG9RcFlPcmdsVWJuMHlXbVhlbHJPeEwxUUhJSUdjNnFnSnZRbVk0Yy1oaXg3Vk0xQk9na2FGRmo0RzFBWXJKSlEzVG5Zd3ZxYUdwblpKV0Q2VGd6SFRqb2l1VlhESUxQakpzYU11dGRhUjZVcXg2Xy02YnhvNU9fMWJwV0NSVXlHWDBpLTcxTWhpQ1B4dUJPbHo5UFFja3V3X2NKTnRiZklCM1draFhTejUzSWppeU55Z2JmblhHalhjRFFjNkNZTnpSMG5BYVlzRzNmQXVhYW8?oc=5",
+      "summary": "Andreazza: STF virou clube e seus donos têm poder de veto sobre Lula | Estadão Analisa Estadão",
+      "date": "2026-11-30T08:00:00+00:00",
       "image": ""
     }
   ],
   "espn": [
     {
-      "title": "Santos define Claudinho como prioridade para disputa da Libertadores e inicia conversas para repatriar o meia - ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPS1lNanExZGhneTkwRDdTM3lHTThfNjZHbFNBNHEtNXhIWVI1RjNpdjIyYjF4NmZhLWtKYU4zWXlKaHhhQkwxbm4tMDEyWmV6T2RBMlVOZm5WMlByTG9IWjMzbzNfQzAzRjM3QzhHMGJvaURxQXBzRzNoV01HMHpxV1R1MjZsZ2FvTjNvQUg1bm82cGhQTXd6Um5IRVJWTWw5VWV1VFZGNDZPYzRjZ1plcDM1QUd4SEJ4dHJxRVZHSWQ3cVJ6b2JIRmlxVXBLWHkwY1o3c25kU2VLUHFLam9LVFV6Zw?oc=5",
-      "summary": "Santos define Claudinho como prioridade para disputa da Libertadores e inicia conversas para repatriar o meia ESPN Brasil",
-      "date": "2026-12-08T20:58:00+00:00",
+      "title": "São Paulo encaminha a contratação do técnico Rafael Guanaes, ex-Mirassol - ESPN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV0lURDZwTXBDZm1JOE1mR1c0Mjd2VGRvQ0pZMFVlVUhYdkRQd1NZNXYzS1pQSkk3RU1FN1BVZWxYdDZxRVp0d3dSZEcxTzlYcXFzQXAxYjJOLWRBY0ptVTUybVBGVVZSTHBRNkt6OFBwUjBzV2xUQklKdmI0aHB3RFhXR0VHMWFubmNIdkRlY0JLR2pvR0Q3MTZfLThiZVFQOEVtMVZkTG9jTTAydWl5TDUwQXQxZw?oc=5",
+      "summary": "São Paulo encaminha a contratação do técnico Rafael Guanaes, ex-Mirassol ESPN Brasil",
+      "date": "2026-12-09T13:33:19+00:00",
       "image": ""
     },
     {
-      "title": "Barcelona x Manchester City AO VIVO: placar, lances e onde assistir ao jogo da Champions League - ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNy1CN09wM3ppSXBSSkl2dlNhWWFxUmdVNEFLVXI3VllXQWJaempub0dKbWViT3I5djFTV29LTzhUSXZPUTV3TDk0Uk01Tm9tSUw3WjJyQnhqdXZDcmFwc05fRExUM0twNlNZNmU4T1RNcTZuVVZrSzBZVHFYeWs2eHkzcVQzckpGam5jSGJNaFdzd2t5Tkw3NlRYNnhNaFVBRVc1bmVmTFM2NkV5NGxOUC1TbFFCTG9vNkFhVDUtSGlVdTdJWjk3YUF4Z1ZkdHBCeUlUYk5vWVBTcEFOaTdaaTV1cnVzSS1HYmpz?oc=5",
-      "summary": "Barcelona x Manchester City AO VIVO: placar, lances e onde assistir ao jogo da Champions League ESPN Brasil",
-      "date": "2026-12-08T19:07:00+00:00",
+      "title": "André notifica Corinthians e pede rescisão por atrasos salariais - ESPN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc1hHYTFrQm85WkhHWDViakFYZlRCZ0dwaFhHb3RqLVRQT000ZlhZMzlFc29fWHlSLTBQTHpQYkhEVFNwcXNfemdqZXhHNm5xU1lQTklOYWJ2b1VWNmo1N05fTURLcG1QRDg1dm5IZHZKWllITVJ6aVh3eDZBZ2R5T2dYaWNPRmlHLVNVVXlNZGJfcV9HdTZxVkRpTEtfNW9PT2R1WEtjUTlqOHE0VnI2S05zaDNTNlU2MHVPSk9ZYnVFbThFbGtzRXpYcnRFM3lqZXBaMQ?oc=5",
+      "summary": "André notifica Corinthians e pede rescisão por atrasos salariais ESPN Brasil",
+      "date": "2026-12-09T03:48:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Impasse sobre tempo de contrato deixa Jardine dividido entre Flamengo e propostas da MLS; entenda bastidores - ESPN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxON2J6cnQ2bW1YQnhqMG5yVEk0a3FROGNlZlpxM21rQmpxajZCOWp2a0lScnlWSFFUMWZvLTI3c0trNzI0enRrY2ZBODdNM3RLTGhJMHFPejlSUmFxenpKZGVzX3hqdlFXZEkycGpWVndqZHJxeHRPX3VMSEluS0VFdmpHSXdzVmdaYzIwd3NacXRkZGRjMVhQNWJrd1hMTTFzV3ZUZlFxWGxPeDcxMFRvUTdwMWNXTE14MHRqV0JQb3l3SC10NWRENktQSU9jM2cwLXNnZ1VHdXRFSmdENk1TbElLOW1oQjNoTTQteDlBOXpjd0k?oc=5",
+      "summary": "Impasse sobre tempo de contrato deixa Jardine dividido entre Flamengo e propostas da MLS; entenda bastidores ESPN Brasil",
+      "date": "2026-12-09T02:11:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Flamengo recebe sondagens de europeus por Samuel Lino e Carrascal; veja situação de cada um no mercado - ESPN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPYWdQUUVKdmhwdEtaX3U5U3hVcFBDT3BBQ1VkcGVIZ0tKVGgxYWEtSzE5cHlpa3FPNkRZUmw5ejdIMEg2RDZRczRJX2VVbXZwU0x6Z0N3bmYzVzRlazJoOVF3Y2RZSnhwTUNuajVHdWJpb1NwMjFOM1kteUlxRFhTRDY4aDVSbmhXcGxRQVNlcFM1M3ZTZmZfcmhhcFR4TDZkeTAxMFJtWVJRalRkN3A1THhKVGhUM2o1N2lUWURPNUdLMXpfalh4cEl3aHJmY0MtZy1zQjdpX19mVC1tQXZQVEtmTHNuNWVtSUJKSU0zYUJiRVFYMlE?oc=5",
+      "summary": "Flamengo recebe sondagens de europeus por Samuel Lino e Carrascal; veja situação de cada um no mercado ESPN Brasil",
+      "date": "2026-12-09T13:35:20+00:00",
+      "image": ""
+    },
+    {
+      "title": "Atlético-MG tem lista de negociáveis com Dudu, Scarpa, Lyanco e mais dois; veja a situação de cada um - ESPN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTEpNUlBvZ1MxS0NxWUdoTkl4Y3BBNGlKRllLWnZjZDNrNUd1QkVWQnJmdXdvN2JPRE9JS0FnbkZYNl9WMDBmVy0weW1RaWcyMTBJSjhBUEg3MUFMS3dEZFhoelFlMWh5WmVMR3FqRDFlUnhUT1JFeDZmUGtoRlU4ZzhWaThleFlwcHV1RUhhVmF5Y2k1TkNrT1dkd0Y0VGxqZVo2WjFHVVdWYVRyT2hIY3lzWDZoajdrMjI5T0w4MUJ4U01GQ1BoLUNvR09XbGZBT3JMWTZablNEczFfemNnVkE0RFlYaUFwS3hQT3lWV0ZMMHZOTGc?oc=5",
+      "summary": "Atlético-MG tem lista de negociáveis com Dudu, Scarpa, Lyanco e mais dois; veja a situação de cada um ESPN Brasil",
+      "date": "2026-12-09T12:31:08+00:00",
+      "image": ""
+    },
+    {
+      "title": "Jardine encerra conversas com Flamengo, recusa mexicanos e tem acerto verbal com Orlando City - ESPN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZ3Z5SjQ5RjMwMmdhb3BMeFhOUkREZEFEaVpEYm5XOUQyVjh6QXBwcG5sRTlOWXY4SmtWN1RGZGJJUy1XVnJiS2NpNGZaeXNXQkZzUUNsUGpsRDcwa0VmQkdkQlhzUy1DdU1SbFJRTlF2eUZ4N2owN2VrWDFfZEJzd2p0cnpMbUJFajZGMlNxbG4wNUNxNXZxaUpVbkdoU0lJekRiSHRWVi0zU1dCQXhsMnNpVFNvZUxveE5kd096YWRGUkxNRGpEVGY3TVprOXRXSjU3dWxOZlRMeTRYY1UyNQ?oc=5",
+      "summary": "Jardine encerra conversas com Flamengo, recusa mexicanos e tem acerto verbal com Orlando City ESPN Brasil",
+      "date": "2026-12-09T12:32:00+00:00",
       "image": ""
     },
     {
@@ -244,6 +272,13 @@
       "image": ""
     },
     {
+      "title": "Raphinha decide, chega a 26 gols na temporada, e Barcelona vence City na Champions - ESPN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMzhEQTVXWGtUcG05X1dUTzhHSFlsMl9zcjZ4ZkZ4T0Frb05rWjMzNFhBSW5rM2VnM0dtOU05LWJQVG1zR2VSbTB3NGhveEtuaVluYS1od2R0WEFudVh5cFJPb1FLRGtjV0ZqdFdBbEUyc2lJUVRYMDgyUmN2Z1RJLWJKTkdOOFI2QWNGOHRQNGJvUXdEMkJMTEpfUkVRVnpkOHduTkluU2ZmanhZRXpjOFdHVnBWQnU0Q1FldTRvQ0FKN09yTzhMUlhTRUxudGYzekZwSVRJSnNGS0c1Z0dDS3dvMEdCY1hj?oc=5",
+      "summary": "Raphinha decide, chega a 26 gols na temporada, e Barcelona vence City na Champions ESPN Brasil",
+      "date": "2026-12-08T22:54:00+00:00",
+      "image": ""
+    },
+    {
       "title": "Inter diz à Justiça que tem dívidas com pedreiro, faxineiro, zelador, vigilantes e loja de tintas - ESPN Brasil",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdWRodVlCTFFzMDlXQ3lsWkJwZlRqNFFJWUNfZDEzZjF3Tml0cl91ZVNOTXJ5TE8wc01NeG9xdUJqcDZmZXplU21JeExlcDc0RXktM3A0MV9qMElDb2Z3TngzTHFXY2k2T0FWYkxlZlcwbDZXSzlWUHFIRkRJZXRiNlViSTVmY0tNa0oyY0hDaDJzNTRyVVF2UW9IVWpteDQ0TC1LbzZPLUdRZnQ0Y0ktQTlkRG5aY1JMeHhMdEhGWQ?oc=5",
       "summary": "Inter diz à Justiça que tem dívidas com pedreiro, faxineiro, zelador, vigilantes e loja de tintas ESPN Brasil",
@@ -258,10 +293,17 @@
       "image": ""
     },
     {
-      "title": "Alerta ao Palmeiras? À ESPN, Messi elogia clubes do México e vê obstáculo para Inter Miami voltar ao Mundial - ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVUIyY19OUlkzdEhsNlJmbDBaYzltN0VSMk81cjI0MGxyMmNfRXI3SmlOaHExVTZJTWFLNUNNUmMyZ3RhV3hjVUN3eE11aXR6UmUwRG1OQVB6WFZQa0dRQ2pZSlJWcS0xY2s3aC14QVFfSVVJMnVXeUZ6RDluZXRmZjdNREk4TjVQRDdyY2s1UkJHTkk1SEJ3NVFGQndNWEhVQjF1eXhtbzNmeHV2ci0xdzFZX2I1N0pCdU41RzlicWxoVU9iNVVWeldRcmVRUQ?oc=5",
-      "summary": "Alerta ao Palmeiras? À ESPN, Messi elogia clubes do México e vê obstáculo para Inter Miami voltar ao Mundial ESPN Brasil",
-      "date": "2026-12-08T14:20:00+00:00",
+      "title": "Médico do Palmeiras revela trabalho para manter jogadores acordados em avião e atualiza situação de Piquerez - ESPN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMEN6ZTRsMjBIRm96OENxRmJhcFlUWnlaUm9WdTVMaVhEa2ZYU1BWbC0ydXhSUkJrRXd4NEhNWnlTYUZUWFl5SjlHaXNPTWVQc3dVOVI5NnJlLTBEc0RkQlFPVmJRMXlabGxHMHhTMFRJbUIwZDhWTkN2MzhRS2Rwemx3bk14bWJGbDN0d2U2LXJtUDhOanBWejkyaDBfVHBtcjI4cFZyWUFMSFVKZWhCSUpXcXJfQkhfREdGZkVBZ04tNjEyWXZDVXVZVXlGNFZ0cHc?oc=5",
+      "summary": "Médico do Palmeiras revela trabalho para manter jogadores acordados em avião e atualiza situação de Piquerez ESPN Brasil",
+      "date": "2026-12-08T13:26:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "O que Luis Enrique falou sobre Palmeiras e possível duelo com PSG na final da Copa Intercontinental - ESPN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeDZFVl9OU0FCQWhKUFNaX2prczF1NGZhTTJtNC1LT21WWEJ3TUVkMDQ3QlVfVGotZWQxc0pQTW10NFJiQ19ib2JUQ3laWlYyekd3UnZnc0NEZHNyeWNUZTVmM1VWZWpLeXRYbkh0UTlTRE9DdWVESmI0dGs1LWp0aS1vTWlaWVhLSU5fMVJjOHJ0ZUZVcWhTWmRnOEI4NXRmTjFqeElyQ1B1OEJpeE9Ncl9PX1laeE5sVVZWTGtqMVJ2NUNESUJRc1k5QVJMdmxqdFNiVmduMVVqa0l4UWtJZTAwX3hHanl1?oc=5",
+      "summary": "O que Luis Enrique falou sobre Palmeiras e possível duelo com PSG na final da Copa Intercontinental ESPN Brasil",
+      "date": "2026-12-09T01:13:00+00:00",
       "image": ""
     },
     {
@@ -272,56 +314,21 @@
       "image": ""
     },
     {
-      "title": "Dossiê Toluca: repórter da ESPN México mostra pontos fortes e fracos do rival do Palmeiras no Intercontinental - ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZnVnZ0NGZHRvYjlCSVQ4X3JzUnZJVk8yamNOYmlzTUtyNW5idDBLaG5Ba2JBNENZLUgtZmxlcVhOc0tMOWJOMFJqYV9RYlZOSWpuMEV1RkZha1dCclRwSm9nNE5RVmJwcXNDLTd5WXVpMXAtc1E1aDhVM2w5dFZRaUhsX2lsMU1zM0Y4UUhYX1R6UTNMV2ZtWXBIUDBSMEd3YjZQemdod3hVbms4OHpINEVqazBhNURNZllBWFFfQUZOZHNoR09BWkpSc0lBTm54bFM5TnlPc2pMbnFqNUI1N2NqU0JMUQ?oc=5",
-      "summary": "Dossiê Toluca: repórter da ESPN México mostra pontos fortes e fracos do rival do Palmeiras no Intercontinental ESPN Brasil",
-      "date": "2026-12-08T08:00:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Atlético-MG anuncia saída de Paulo Bracks - ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONldDbUJlMHJvWE1vSkJsMXBXUV93UVR2bThCUDFrZ0xEZmI1cm91NjJhWjdWR3JTQlgwRFFaczZndjdJV2swVEhJeDdjYU0wTTBVRVNxNlFlZkVPc3lJX0locWRUYWNRZjU1eWJxRWZRS1hIdkhhZmVoTk5zX3F5bDBGMTJvT1VMVm8xa1JpVWMxNlJsdDN1UDRPTGZzRjVpaHY0dFBR?oc=5",
-      "summary": "Atlético-MG anuncia saída de Paulo Bracks ESPN Brasil",
-      "date": "2026-12-08T16:43:00+00:00",
-      "image": ""
-    },
-    {
       "title": "Corinthians avança em negociação e tem 'último entrave' para negociar André por R$ 92,5 milhões com o Napoli - ESPN Brasil",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSXJZa0RITC1fSGlIYW5pTVF5QXNSaTlBNHg0QXhTcjluYXhiU2E3LUxRSk9UZFBsWVlCUXNFaGN6VWdINENEMUJEX0I1LVNqUWtiS1VsUGgzRGJBNk5hMEhPdTVmeXBLY2t1ajgzLUVsVkxPa2xMOGRnMkswTi1fMHd2RC1hSDFRdjZXTFhVeGNRS2V6Z3RPZXhfRGdsSHpJVkhLUERRRzFDR2trWUpHZ0NyUmNjVUtNSVotdWRNZ1dnNWM?oc=5",
       "summary": "Corinthians avança em negociação e tem 'último entrave' para negociar André por R$ 92,5 milhões com o Napoli ESPN Brasil",
       "date": "2026-12-08T13:09:00+00:00",
       "image": ""
-    },
-    {
-      "title": "Corinthians quer outro executivo após acerto com Ricardinho; Diego Cerri e mais dois estão no radar - ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPakU0Z0RUeGRwNG9Na1ZBV3gwVUw1ZW9Bd2s5YXNDLTdVd1BsS1ZwMHduQWJwSmZ4Zk5mY3ZHWjVDSVdOSWtTZ3VhS1dRbHcwTmNnRlpmV2NCN0FxWG4zNEVWWXc5cE5KV2FILWowMzJYc1NKS2g0eHZFcTd3bDlTR2p6UnFvSGFWaHROZTZzVENXQWRyaXN3VnBaWU5ZajhKUlhNcjk4SzViR09fdUxyR0dwRG5VejVubHJZZEJpcXNZeGk2MEcyUVNSWnEwVVJfblZoZmVDLTZpNEFBSXRFRjdOQXNrRnd2MVRNMWZaRWo1UVQtVHc?oc=5",
-      "summary": "Corinthians quer outro executivo após acerto com Ricardinho; Diego Cerri e mais dois estão no radar ESPN Brasil",
-      "date": "2026-12-08T14:17:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Gerson tenta recurso para provar que deixou Flamengo em comum acordo: 'Foi amigável' - ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORk5mQWRYcFJHX0F6aFo4d20zUEVPNTJkWmpQVUIwWEFNLWNjUFhiajBQeEVGaTQzeE84dlBuWUxqZXZLd08zTlJERXR5aUR5a0hKY2Q3WUg0WEJHOXpPOFRHd3ZLUHR6VHB6cDBiSFljMWgwOEszZjRYZjVZYXhZQkVrQklXdl9OU0d4UWxLbG9jXzIxRTl5Y2FXZXB6QTJUQWlyVDFMQnFldHhDekcybkJneE5SQzdKT1lRQnZJTWJ1RkRmY0E?oc=5",
-      "summary": "Gerson tenta recurso para provar que deixou Flamengo em comum acordo: 'Foi amigável' ESPN Brasil",
-      "date": "2026-12-08T15:10:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Abel Ferreira diz que PSG está longe e dá receita inusitada para Palmeiras superar cansaço - ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPelhtREFYWGRPR2IyNlUwdUFMc3N3LW1JRHhkN0czeGhqcGlhSUw2ZFBIUm5hS3B5MGJTc3lITHRlWGlXSV95cjNXMFh1YUJIM21ZVV90SlhNcWhBUDl5WWZ0Szh3OFJlekt6T2RtbVUydFFUQ2QwaFJ6RWxYaGJwTklmQVNXN2NjV3RNNjlwV0RrYnBSTW9zejRYZzYxc0UyOEJ4Wl9ZX0lHS3h3aW0zcU1RbEdqemNYUjhjeTl0dm1LbFNnUFFoUGM4UTl3QlBCZzNNR3Q2V2RBbTBsRGo4STUyWnFJeEtBaXd5N01leV9YcWpWdTM4?oc=5",
-      "summary": "Abel Ferreira diz que PSG está longe e dá receita inusitada para Palmeiras superar cansaço ESPN Brasil",
-      "date": "2026-12-08T12:34:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Zagueiro do Grêmio revela como vídeo de influenciador mexeu com vestiário a pedido de Renato: 'Impactante' - ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYlRFLWpxajNxQzVFSFVfQUlnZUFET0xsVGM2ZE5EQnNrblMtaU1TZjNYekFiRzBEMl9qOHUzZWFwRGFrYzkweGtqSlBDbDV0Nk9qVkkwbFZ6aE9uR0syTlp4TFdKYnF5dm90VFZvX1pfUGQ0SlYyLW1fbXpyQUdYYW5wel81RUd1c3p1SVp0VkRxdXI2elBuSFo1SXF5a2I3NTk1RG5INTZMY3YxSjRILVlwZFJqOXhIam9XSFZKXzc0Z2RiME94TmZXRHExZmk3RnIxalM1MFgtYWtDVS16a2t3dw?oc=5",
-      "summary": "Zagueiro do Grêmio revela como vídeo de influenciador mexeu com vestiário a pedido de Renato: 'Impactante' ESPN Brasil",
-      "date": "2026-12-08T16:29:00+00:00",
-      "image": ""
     }
   ],
   "sportv": [
+    {
+      "title": "Edição de 08/12/2026 - ge",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSG9LZDF6YWhxbUJyZndGZEZQVERxR0VGVHJKOE9iWXJpbVhLelJtbklQOF9jV3phMVFJcHMwTG9CQ2pES3VNNUVyVU9vZ3V5a3JJcFJjM0szVVU1a1BqZW9TWW02LVh1My1WV2RmaVM0aEFZRXc1Y0hyR3VNd3hEQ0RjajdKS2g2a2FsUEh1YTJ0NU9jalJnbdIBpwFBVV95cUxObkt4amF1b1NUTjliejBVMzE2bFlpUUlzWlZrenRjeEhaV0REQ2lDTDF4V1BDWWNlRzJoSjlVM19leEJlUlNFUVA5a1ZvMVNfdkZnVHhmSUxjYm0yMExhY2doWlpsSC1yTHA0V1VYUFpOdjRNWUhjV25UUVVRU3AwdzlYNUwtbWJJUndFUl9NTGtvVEZTTnJBLXhfMnVXenpkbHc1OGhTdw?oc=5",
+      "summary": "Edição de 08/12/2026 ge",
+      "date": "2026-12-09T03:21:02+00:00",
+      "image": ""
+    },
     {
       "title": "Mansur defende que caso Grêmio x Mirassol vá a julgamento - ge",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdDZBZXFqaFhHUk00eURBc25oXzBod1Q1d2trT1hjamxDeFVIcEhhdUlaVVZNcGluMTVrTnE4c0h4N1RuRWR3TUU4VEUyMFN1a255dWo4anlVY2hRSzZOaWVhMVkwTkxuUWNhVnNCRzRnOEVIQ1c5WkNUVjhuRjRGS3UxckZtUG1zbGEwWno2RGZuc1NBMXhWdEs5ZWQzVG1BRm1LbFlibVNqWnd3YUFVbkY2eUNURnpjTzh6UzJ3SktZQlhnbUVqSHBIdETSAdsBQVVfeXFMTWQ4MlFBdVlCaU1NYzFIZDl3b0JZeTliX19FckVGc1FQMnBfQV9saEpHU056MHVkWTZQTE0wUFRhWUFhSUdyMGdGWERYbkRZaTZXcXJrWVh4NU1EX3Y2bERPcF93aXo5U3JCQV9uQkZLdFNRLU1TU1ptaUR4X004eG1jdzloeVg5cXhmMF95aTZVM1NDZkJTaGVBaTlzbDFXeGFiTTJhbktudXF4NERWSGtPUEpIOG5NYi04SnpNaS1vYzYyYjdoMkUyM3cyY013S295a21sY3dVeXdj?oc=5",
@@ -330,10 +337,10 @@
       "image": ""
     },
     {
-      "title": "Felipe Melo: 'O Abel subiu o sarrafo para treinadores no Brasil' - ge",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbGx3bV9uRkdDZ0RCR19abWJIaXB0clRZeGp0akxGOWxlZHQ0WFQ0Y2lNcTc1N1hPOWtveVZuMjl2S2VpMUQ5RXZrRVc3OWVnMFp3YXZUWUxSZlpqX3Fkekphem1faW9vdmRuUFRKaDZ1c1BLRWxCOUZ5YlplcGhvYTVlQ1oxVEpHckJMZGRTbXpZYVo5aWxYanpsX2hOOWxBcFRuOGNzb0VDV3B1cGYzOHF1cFNzNXlYQl80M2tPLWk2eTNuRGZ6enpCMmxoMVoy0gHfAUFVX3lxTE1iSFphSkg1RUpRNUJCZWx2ZFo4eDhxSTRwSWh3NDVHaHJrS0ZXN3ExU19HYXpVNVhIcTduczlhYnVxUjNQU3J5M3llVU5WdmQ4aGlRdE1idTd0aWlQdXg2bXU1SmRBMWgyMm9TWll2VFhrQWFQVEJUdGxLRmJyazh4ZEdMT0JxdzhUeDZHamZsZzB5cTlZY3Yya1I3SlFIQTZwaWM5RlNZWHo2dUotbHFnTGYwLVB0bWVHSVo3eWZHdl9tbERFYjI0bTB4RzRibjF4czhMcllFa2lUaF82TUU?oc=5",
-      "summary": "Felipe Melo: 'O Abel subiu o sarrafo para treinadores no Brasil' ge",
-      "date": "2026-12-08T17:32:11+00:00",
+      "title": "Felipe Melo: 'O diferencial deste momento do Palmeiras é a Leila' - ge",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYkstaTh1czUzdkNtWHJkYkF4TWtheldzQ0JYWktRWDhkUlJCNGxBeFZocmZfY3drTWVPZGdHdDdFcEJCYTNWckx2ODFkVS03LTB3RzIwdFdEZndQM09FaW5vYkpTd1E2TUdCeDU5ajJrMXZEOWRJSU1UQUk0T2RkRzhXQll2WlgyWWFvak1EUXBlUk9yYXRsVHM3eXN2aE9XTVJVbG1ya0NmbjVYaS15eDBlUHN0THZGZFEyM3I3dG5zcmpkamVRZU5ocHBlcm9IcUHSAeABQVVfeXFMTlNETEI0M0JtUmtNcmJLR24zRkJqb3k2RXcxVndobVRqTDFPR3psMVJ4RmFiUURyYnV2VExNa1dKOHIzMmNNOENDdHpKYldSX2dyY2NRMGpkd3NmbDlzbmpJQWJQYWtvRzR0VWlyQnBNTGluNnVhUEJVdUVtdXk4bmNkdlNNcWVlY2JuWU1nRW84X2xkajh1WUVjWjNvTUtLVUpsSndqeXI0dS0tSk8ySWFlUkE3bFVrWVNhZE1TVmN4VWJQSlQ2S0pIM24xcHV5NDVGSFgxVlpUcmI0RWJnTHA?oc=5",
+      "summary": "Felipe Melo: 'O diferencial deste momento do Palmeiras é a Leila' ge",
+      "date": "2026-12-08T17:43:13+00:00",
       "image": ""
     },
     {
@@ -358,10 +365,10 @@
       "image": ""
     },
     {
-      "title": "\"O coração dele que manda\", diz Pedro Lourenço sobre possibilidade de retorno de Gabigol - ge",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUFE3MEpjbEpwcEJIaHNoMjBSREJ3NjNDdVNFeTNpdVdhWmt2OFhJelJ4enZmVndwODB4ZXJKT2tuTlJvVno3LUtCVmxkSG5zWk9IOV92emp6U0QtS3RJTmhwZTI1S0xaZFYzRXVrTS1yeDRzcmUyQTU1RnRhNGtiM2xMY2sxUjNDQS1Xa0RyLXR1RnN0Xy1TWlM1OTBFb3h1Z3dkbjdpdThsdG1iVjF3eUJBUXNiX0ZHV0sta3kyMmIyb09IejByLUlSZGF1SHhjTW92OE8yaFcxTFZiWExRNERuNlVwSV80UDdfZDgyZFZIQdIBgAJBVV95cUxQYm5aMGxzLXdJNHQtUnU3VlpfeEwyc2xLVmE3SWx4S1RpTXJTcTlhbGE3U2p6cVBuX2g4OGI1cXZKNGdrdjF1NHVIRURweXJLZHlxT1JoSkJ4WmdUT0pRYnVtandHR1NQMmhzWTBMV1VLMnVlUU1MS2hPMzc0bmVqejVxc2haRVRLUVhfYndLNXpyMWlHSHFTRVNOV1BqZmRIN3dTZEdfcTVyZURrV0lWdW9nRnFNNmFXQ0lOVUlYbDdZamFQSkF4LXFGMDR2SlFydWhsUFM4RDJJSFV3UTZ6RlhNQ2J2VHlYTnJ1bkg1SHR4ZENNLUt0SUNVNERLRXdS?oc=5",
-      "summary": "\"O coração dele que manda\", diz Pedro Lourenço sobre possibilidade de retorno de Gabigol ge",
-      "date": "2026-12-04T02:10:10+00:00",
+      "title": "Panela sportv - 7 de dezembro de 2026 - ge",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS2t6U1czUU1tYWhoRlhSMFFzd0gzZWtYRks4cG52Sy1KZGk3dGR3a3lJTS1oVFBsMEpEV1pIVmdQUlJsbjN4TFNocEZnYmw4S0lzM2dJRFJNRVJ6MXJtd1c5ci1JUkpOX2NXNzR1b3FmWERDbkZCSUhWNVB6bm5nczBHaGJHd1FpVFI0bnYxSHcxVGs4U2wxR3NTcEIxRVlqUlJ1RTFsYzJ6RGox0gG7AUFVX3lxTE9QMTZTQ01UZDZwLVdGLTZTMUQ2aDJIaDlmbEliTnRxZ1RQS0ttbmpmZGI1TFo1WGJCS3hKX0RlaXg0WkVLb2JFWFdaOTNKZ3dLQndHemwtcGJvU1ltQ2phRm1lREhuNk5nQXZKMXd6TU1obGNvME9oWEgzcG1DQ0tIcHN2RXpINExlSjNVOW9NUkN4V1J5ak4ydFdVbXhZSHk4TkN5b00taFdudllwcEpiOUU5UERrZGVZZVU?oc=5",
+      "summary": "Panela sportv - 7 de dezembro de 2026 ge",
+      "date": "2026-12-08T10:10:24+00:00",
       "image": ""
     },
     {
@@ -372,17 +379,10 @@
       "image": ""
     },
     {
-      "title": "Roger Flores: \"É o pior rebaixamento da história do Botafogo\" - ge",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU2RMd3d0TURXcGkySUVIVUlTYzlPeUppam14ZWhVa2FsR1c1OUVseThONEhoNnNRaktocExydy12aVFWRkVRZ2VRYmdKYkgxUnE1LTBMZlY2ZFZKZlNMazVKMVRwaXZwYldPXzdLVGppQWx3SGxybDlpVVN0U2hxekZhU2pxcTJGUzFUWkh4WG91SlNfdkFvRTVnQkhHTkdXZmF6NE1JbF8wT003cEloTUdZbGpDNVQzUlpQQzYyeUlha1RWcmI2cmFkNFTSAdsBQVVfeXFMT1FBN0w1U25XbjBiWTF5UWNiV3JHYTlvYlVRdW1tdGhyZTZQeUZRNGZoM19EN1VaZWxqM1dpaUFLd0lkSXRXdzRwRXZfVkswT204U2NzaGx4S3hCNkttWHRxWENnQ1Y4MWhHTENjT3ZrNFgtaExGMU0zalktbkRBWm54cUR4c2lYNjl6eWRXZ05uZXEyNVJpdDRzZUxURjFjS0xBcEZrNkVsVDU2RW5SN1RLbzl3WWlITTRoVTFtcnlONkplVWFUb1NuaWtrenMtSE9iTTVsRUZOeDBF?oc=5",
-      "summary": "Roger Flores: \"É o pior rebaixamento da história do Botafogo\" ge",
-      "date": "2026-12-03T19:10:22+00:00",
-      "image": ""
-    },
-    {
-      "title": "Panela sportv - 7 de dezembro de 2026 - ge",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS2t6U1czUU1tYWhoRlhSMFFzd0gzZWtYRks4cG52Sy1KZGk3dGR3a3lJTS1oVFBsMEpEV1pIVmdQUlJsbjN4TFNocEZnYmw4S0lzM2dJRFJNRVJ6MXJtd1c5ci1JUkpOX2NXNzR1b3FmWERDbkZCSUhWNVB6bm5nczBHaGJHd1FpVFI0bnYxSHcxVGs4U2wxR3NTcEIxRVlqUlJ1RTFsYzJ6RGox0gG7AUFVX3lxTE9QMTZTQ01UZDZwLVdGLTZTMUQ2aDJIaDlmbEliTnRxZ1RQS0ttbmpmZGI1TFo1WGJCS3hKX0RlaXg0WkVLb2JFWFdaOTNKZ3dLQndHemwtcGJvU1ltQ2phRm1lREhuNk5nQXZKMXd6TU1obGNvME9oWEgzcG1DQ0tIcHN2RXpINExlSjNVOW9NUkN4V1J5ak4ydFdVbXhZSHk4TkN5b00taFdudllwcEpiOUU5UERrZGVZZVU?oc=5",
-      "summary": "Panela sportv - 7 de dezembro de 2026 ge",
-      "date": "2026-12-08T10:10:24+00:00",
+      "title": "Carlos Vinicius se emociona e confirma que se despediu da Arena: \"Esse clube me abraçou\" - ge",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZEE0MHNLTVBHTTE3RFRQMnUxTTdid05TeEp4Q0hGRzVHWXRUTk91cy0yV05Wczdic2JfWGMwWm5wLTdLWFlMU0xVRkxwc1ZpQVRPWmozMFFybWREeWdUaElXUFF1cVhqRjlDbk9iTm02SF9taGYybk9wTXBxeXFRRVl1VVFaNHhRZzBUQW9lT1JCUEFLaDFtenpGZzdfaU5TdnlZY1Z2LXk4SDVMbkhBaGNKd1I5eDl2a0JmY3pPU2pHM0U0ZExNMXNsbjBueUVxaVp5RmxHbnF0ZDliN25xNVQ5ZFR5bkllOFNKY1czZ3dSUdIBgAJBVV95cUxPMnZqbXc2VTJDS0tac295Rmp1OHIzeHZNOUVINDZyRTAxR2FZR1JsZnVaaFpnb09WQk5EWGhNbjlJYmtXQngxNW1LM0JwRklaRWhOeGRVYjZvbjlpLTRXb180SmRPWVFvaTktcmpwVnRxbWh2ZGc3RUh3bDFVNXl6dEtKSkhkT3JMRlljVVhsNUstamFzazVnZ2J6ZWw1c2tWalBvTGtiSUM0WUFFMUhjbkhZSGVMampxZ1I4a3JaSXBWeXFjRzByRjJHZEw2OUthYTRMLXp0NnZxNkc2NWRiZ2ZxRmZnN2VaQ1dDSF8zaW0xZDhDU1N1SnlzclppWnpk?oc=5",
+      "summary": "Carlos Vinicius se emociona e confirma que se despediu da Arena: \"Esse clube me abraçou\" ge",
+      "date": "2026-12-03T18:36:44+00:00",
       "image": ""
     },
     {
@@ -393,10 +393,10 @@
       "image": ""
     },
     {
-      "title": "Lino: 'O Botafogo estava anestesiado, o Inter sofreu mais' - ge",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX1ZHSzZIZm0wVHJDXzF4cU9GRG9CYlE0NTBndURaelk2N2VhaW9EalZYWkUwaVRHT2JLclNzSDJRb0V2NkxsRDYzTmh2VnN1WExnSktqN3RLY1Q5QVA2R05ldndfSjBMdmZuQUplQXY3amVFNmM2OWFaTFVlbWRMRWk2eEhjTW1iUDlNM3VudWpJMjVTTk80OUlXdXh5UkQ5LVZ6MFhuVVBkM3hSRUtocXN1LTc5OVRidkJ4TWRxZF9rY2VxMFVF0gHWAUFVX3lxTFAybi1lUkhhdzktYmxuUUVvQ3Y4T0NwMGhzTE1kQUlMNk9tM0VONnNaSXF2VGZiTDZscmx2MnVhcWZfSjdLQjU1WHFzN2NSbWpzWW9MLWpEZ0VIZzhKWkhjSmtMeHFhaHN6SjVoT2VpZUhpaEpiSVlPV2YtME51bWV2MXl5U3BSNmFGcG0yT0ZCV090VEFrUl9CWWJWNHBvQk1sdjRSbGtzRURTQmZDUGdGR0JYa1BRa2RKRFRQdlBJamY2WFJHb0dlNTlSY2tkZ3Atck8zMFE?oc=5",
-      "summary": "Lino: 'O Botafogo estava anestesiado, o Inter sofreu mais' ge",
-      "date": "2026-12-03T20:41:09+00:00",
+      "title": "Lino: 'O Mirassol abriu mão de lutar por uma vaga na Sul-Americana' - ge",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdGF5dW9pdEJxVjdlQ2pBbVFhZFZmZmhHc2x5TlF0MVZqcjFPRnRJTlBHNkdWSzI1RjRKWEJBYTJ3M1VlWVVoNEVJd29GSTZtWF9keWdQQ3RhM3BKdWtpcmMyNHFCZnozRlo4Wk9LWEVhREFNUVJWdEIyUjBKRi1xcTYwNG42d1B5Rk5qQ0h4S0k3U3gtTGhpVXNsM2wwRzl1Z2xlTTFIX2pOMTZobkRmTVhKTHNiZWhsOHZiUjl6QnpHRnV5NGxxYjlxX1h6YU5rSlBHN9IB4wFBVV95cUxPY01EWDk4eUhQWWVDRlNwVFdLNHFOa1l4Ny1QdXVCa1NOZk1BeHloalppQ0FoakVORm9Jcll2NWMtUElSVTRsV1JaUm4tOVJWU0pmZ2t3UEtoS0FBSGZGNl9ZVkI2Nnh0ZEp0RXBoVFJSLXZjQ0laQ1gwV0d4UFI1OUFsby01TDZnMTRmd3RVb0tpNkFuRDhkaFdIWXF4UzNIS0lUWnZLRWQ5RG1JSEV0d0tpODZsaVBxOUhFaWppSDNfUW1ack5oYkJXVnViX2dfdkFMLTE3ZFpjdVVCUERzWVdBTQ?oc=5",
+      "summary": "Lino: 'O Mirassol abriu mão de lutar por uma vaga na Sul-Americana' ge",
+      "date": "2026-12-03T20:54:57+00:00",
       "image": ""
     },
     {
@@ -421,10 +421,10 @@
       "image": ""
     },
     {
-      "title": "Thales Machado apontou algumas decisões que culminaram com o momento ruim do Botafogo - ge",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaGV5ZWlVN2M4SlJFRnJhaHZjSURIdTNEbU50UVZINkZIWWFfeTVteXVtWHFzR3dxRjFraDZYaktwbThRN0gydDl4UnhJUGRwV3J5by1iZ3hWb2J0bFpNM3dvU2dqUjFFZFp4cHBoX2hic3FNZ25GSGFWeEtxemo3MWhtTy1FYVFmZU94Q09QczAzeS13aHJnUHpwejQ5RFM4TF9tVEstYzh4TWtHcG55aFB3anpIRkd2VFcxS29JRk1vUVRPLUNiQXdWMm5nUkluSzZIQ0VjU3NHcmlJOUlSd0I2Z2JiVHU3OXpQc056NE7SAf8BQVVfeXFMTmRJdjIyNFpDTnEyMjFlVllqQ1N6WTdQeEl3UUlaM2pEVG4tNlhXVHlocHFqcDRneUxfamFhZ01hRGFxaTZ3RlloZTJGeU0xSWhmS003VGVoR0V4RFBZMWhHakRxSDlRVl81SzF2WkpFdnJMLWEzTjJTN0RUd1JVS2F2RmxUQkM1OGdQR2FfRjNUblpIWE9rTG41bVc0b29lVWtEcW1EM09WaGJLQ05GOFozVGlZZUkzNmVPNDM4cFNmUkw0UEtSaXpLN3JOZW5Da1NsUGpCU3NlZW4xM1NXQktyUVdZNFA3RVZPUGxLSkZBTzA1b2daR2pFcm5EVU5N?oc=5",
-      "summary": "Thales Machado apontou algumas decisões que culminaram com o momento ruim do Botafogo ge",
-      "date": "2026-12-02T14:03:22+00:00",
+      "title": "O futebol brasileiro já conseguiu curtir que Neymar está por aqui? - ge",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYTd3N0lQWDA3dGcxMS1CZkNJUlpBQ1A2VV9GU3JvRWVFVE1QR1JndjNXa0RpU2RCYWJRWnlKWXhTQmluTklidjNZckpnTThocHFhZ1JrbnJ2eUc3UFF0X1lFSlAxeUJ4azNmNWlfTHFYNTkyVjB2NE8wb1lwTHJzRGQyU2FMcDU3TElCdV9FN2JYRDRyNkg4MkVrejl0UGU2Qzl6TTF2UTA0clFxTTN5YThrTlpha203bkJnUTRzMGtiNkFXTFVpV0JqUktWM2V3RUYtVDN30gHkAUFVX3lxTFB3dzZ3WEh6bUVWS2UwTGtDLUozVjA0UERZZGplUGpDVmlsY2FMSzVIYmVjZ0hwSEN0cHc2aF94VVRrTUF2RF9UaEN4WWVGck4tYWxUZ3JySWtQQnNaRDl0M1dyZkVERUR6ZmhYVkNSVTM4cFVlMmZoTVJJZkN3NGJUYjJfNTBrc1FzYXJsUXFSZWtWNHdXeEF0Y0RjQXB4ZnBRTG4yM1NvVTdyQUZCRXUxTk1PU09sYkJZMGxpQzFYU3dXVlNzZHhzdktuWkFmbm9NQ3BSaWYySjRINDFfM2l4SGI1LQ?oc=5",
+      "summary": "O futebol brasileiro já conseguiu curtir que Neymar está por aqui? ge",
+      "date": "2026-12-02T15:26:13+00:00",
       "image": ""
     }
   ],
