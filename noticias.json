@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-28T20:29:18.202619+00:00",
+  "updated": "2026-12-29T04:04:44.917500+00:00",
   "thenews": [
+    {
+      "title": "NIGHT #381",
+      "url": "https://thenewscc.beehiiv.com/p/night-381",
+      "summary": "28/12/2026",
+      "date": "2026-12-28T21:31:06+00:00",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/0daf8b8b-421a-4fbd-86be-3c7acd6dbaba/image.png"
+    },
     {
       "title": "28/12/2026",
       "url": "https://thenewscc.beehiiv.com/p/28-12-2026",
@@ -98,13 +105,6 @@
       "summary": "tudo que você precisa saber pra começar seu dia bem e informado",
       "date": "2026-12-20T12:21:30+00:00",
       "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/7ee2aee4-c56a-4af9-aa6c-922b4b3dfdcc/image.png"
-    },
-    {
-      "title": "19/12/2026",
-      "url": "https://thenewscc.beehiiv.com/p/19-12-2026",
-      "summary": "tudo que você precisa saber pra começar seu dia bem e informado",
-      "date": "2026-12-19T09:02:00+00:00",
-      "image": ""
     }
   ],
   "andreazza": [
@@ -144,6 +144,13 @@
       "image": ""
     },
     {
+      "title": "Andreazza: Oligarcas do Judiciário acertam as contas políticas com Dallagnol | Estadão Analisa - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNEpma0sya3N0blpJdmZuRjhWRmxOVWRkVzBLci0wQnJEWkJvQXRpUUFEYTBrVkNOTm5QV1ZZMExKVUZvOXhyckkxVC1PSlFTS1pBZ3JocmIyYjhUZURCeWNFTGFrV2NiSlN5ck96UzZXS0d5LWsxUVNvSzhUd1dudnA1TnQzTUxRZ1FjbDA3LWdWUTJMQTk5LWJXdU55ZHJ2dlRxUTVSNUtBTTZaNHdfY0Zod3ZKRzF1Rkg0SGota3I2SnBYdm1ISU1nLXRTVktlZTZhbThTTmxxaFJk0gHiAUFVX3lxTE80Sm80LTZNSVdVOUR3VEh5QkdZZlR0S2RjWTBrY1pyWFYtQ2Z2ampPVDJOeXFHWEI3WUowa3gwSWpvd3RPa1VDNUFsZlJJNlhEX3I1YVQ3Mm55VVNibENVVkUzYjFrWEsyai1RcGRWQ0RaUERIWmp1ZnBqTGpFNTJCVEw1NVpwa0RrMlhYdVh2SG9vemdEVWlncDdyTHBkcE5kMXRiUFVzLUh2eFdkWHhtZGpYeG5QRUlvLW9qeEVhWGR3Tm5Ibjh6N0tDZERSYTI4OUVwTDk4QUpXZGhGWVAzRlE?oc=5",
+      "summary": "Andreazza: Oligarcas do Judiciário acertam as contas políticas com Dallagnol | Estadão Analisa Estadão",
+      "date": "2026-12-18T08:00:00+00:00",
+      "image": ""
+    },
+    {
       "title": "Andreazza: Blindagem a Moraes. Forno ligado. Qual será o tamanho da pizza? | Estadão Analisa - Estadão",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLVIycXNqd1NlNm01VjR4dEJ6UEJILUN4a0FMV0Y0d0ZCbnVSNS01ZF9sTUtabHhVcUgyTS1XeWM5Yy1BZk5zNXc5S1J1NkhUX2lkbE9nNEJ4TVZ6R0JJNFNRVWJUZDVqUUJJel9Lc0NlRlBJVXprcFBrTTRLYmZQdXFMQTVPSE5wVVJ6NXptbEVrNWJfbkVjU0dzMXhXU1NqSUI1cGlSeUY1eWRIV1J5R05Rd0xDUEdmTDl4S2p6SUlfUjNHQkpvY0QyQmxFWXMya1BCc0x3?oc=5",
       "summary": "Andreazza: Blindagem a Moraes. Forno ligado. Qual será o tamanho da pizza? | Estadão Analisa Estadão",
@@ -155,6 +162,13 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeWktb21pdnFKb0FiOTFDd0xXTGVQRUI2Wk1rYko5dXAwVHV6anRWUXp6em5XOFhBMzg3WS1jU1lqaldSbDFtNDNfTy05UTB2WDVVT3BWWFF2R2N2OU53bmRkSkJJVlRfaG9PQjZ6a2ZiNVNJck4yUjlORXdZWlFFdjJUR3VVYVVUVkQxTHFRZHIxRHdzeTVLOUk1RmVWX3lvTnZ6b0JMT2tUMHNhR2VSZWp0WjEzZUlaWWJQeUdqUDNZZGdVZWpzVElSRTVUcHFGV09fNVB5RkhpTUU30gHiAUFVX3lxTFBEN3E5c1JCcnRISG9ybUdsUWFlMjdPSDlhVVdYWTkxUEd0dGwxUHZKQ1dSSWFnZlp6N2lyakZSYjJSZFZjcVpSX1FqT1JoRmlhT1JzS09tOFdtWGlSTGwzdmdBLWNoREgwNXB1QjFRT0I0TlZWUGI3OGNkc3RpZ3U5S1QxU2dFSENKRDk3WWJucWljQ1VHdFhQb2F0MVdkLWZHUW43VTByVzYzVi1ULVRWUDFTNUdoVDUxdU1rcGFVNklwTzRUMXR0R04taEU4YUQ4YlNpWHg4QlRPNllHQWEwbUE?oc=5",
       "summary": "Andreazza: O plano Moretti 2, com gatilhismos e pente-finismos. E as fissuras no Pós-Bolsonaro. Estadão",
       "date": "2026-12-08T08:00:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Direito xandônico pleno: Moraes condena assessor que o denunciou | Estadão Analisa - Estadão",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUFE3V180OTEyRDdmLXdhZC1Ebjd1ajBLU0VMN1NKVzBBMjF1d3VSd0ZwTFFSdUZ6VGxGam9CQ24wSUh0QzFzeUpXd2tJSnpaWDE5UnljcS1VWTI1WC00cno2blFTQUtJMnBFSzRhUnk1Tk9oMm1zRHNLRV9DV2JZRHBpT1VwOEFtbVhEM2VWNzlGMmZiUElqcnEweXBsSmNzN1pvSjBaeTVBOEhKNkt6UW1qWHRJdm9TQ3FwU1VoSTBPZ0QtWVB5RUsweXfSAdIBQVVfeXFMTzRvQ1hqNkpZRFJrWGdsQWhYV0cxcldIdU5tZkN0UlFqUEdkTlhMV0JOZXJjakxmNlRBZzh1XzFQMUZUbVgySER4ejBvSzl3c1R5X1pXSTdzWV95MnhDSWdOQ092T1pkZjZZdV9HWm1TT1hSa3Mzb2xmT010bGxsWmMtQlM0cEpocGotZEFGWWM2d2hSUnBaTzFiSnUtWGpHUElPdUJrTE8xcmJaNG13a1ZhVWYyaWxoMVU4M3EtbTBOdWQwTDE2RlpwTEl5a3RTSWtR?oc=5",
+      "summary": "Direito xandônico pleno: Moraes condena assessor que o denunciou | Estadão Analisa Estadão",
+      "date": "2026-12-14T08:00:00+00:00",
       "image": ""
     },
     {
@@ -198,23 +212,23 @@
       "summary": "Não é normal que Lula se reúna com ministros do STF para discutir quem será indicado à Corte Estadão",
       "date": "2026-11-30T08:00:00+00:00",
       "image": ""
-    },
-    {
-      "title": "ESTADÃO ANALISA | \"O 'Alcolumbrismo cultural' não pode admitir a existência da Lei das estatais, diminui a superfície para a ocupação e negociação\", avalia Carlos Andreazza.⁣⁣⁣⁣ ⁣⁣⁣⁣ Assista ao programa completo, transmitido ao vivo de segunda a - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6YmFNSDBCVDJEZDExRnpJZWE4c0FhZkNFNkJCVlFhMXI1NzAya3BuSUxhZ3FMZnA2MWx6b0dRMktMUmwwMGo3bERBZTdEQzRIUG10cDN3?oc=5",
-      "summary": "ESTADÃO ANALISA | \"O 'Alcolumbrismo cultural' não pode admitir a existência da Lei das estatais, diminui a superfície para a ocupação e negociação\", avalia Carlos Andreazza.⁣⁣⁣⁣ ⁣⁣⁣⁣ Assista ao programa completo, transmitido ao vivo de segunda a Instagram",
-      "date": "2026-12-01T08:00:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "ESTADÃO ANALISA 🎧 \"O problema não é uma delegacia de polícia instalada no gabinete de André Mendonça, como acusa Gilmar Mendes, mas sim ele não ser um aliado\", diz Carlos Andreazza.⁣ ⁣ 🔗 Assista ao episódio completo e acompanhe de segund - Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10OVdlZHhYLXR0b3luVjdHdTJLb00tOHhwbU1RMHRyWmMxQmZWVms4SklLTm9adUt5eEI2ZXhKZjUwQVBVMkV2Rm42NjA5c0NJQTZkUGVn?oc=5",
-      "summary": "ESTADÃO ANALISA 🎧 \"O problema não é uma delegacia de polícia instalada no gabinete de André Mendonça, como acusa Gilmar Mendes, mas sim ele não ser um aliado\", diz Carlos Andreazza.⁣ ⁣ 🔗 Assista ao episódio completo e acompanhe de segund Instagram",
-      "date": "2026-12-15T15:01:52+00:00",
-      "image": ""
     }
   ],
   "espn": [
+    {
+      "title": "Presidente do Corinthians diz que demitiria Memphis Depay por escudo pegando fogo em clipe: 'Inadmissível' - ESPN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNYnRnajI0WjF1VXBOSTRxLVlSMl9pbUZ1MTR1RzEyOUpFNTdsMUdRLXJEeWp5bzV0bi16dnZhNWVYVnhGSmVVenBHZHBhV2Y2MFVkQmkzMkZ1RkpZa1lCWVI5QjdVdi12WkJpWklTVFU2T3EwR1VqekZaaUJhcXk4OXhfNlVzYXhDRDQ5TTFyZVdTbmFLZVRfM25CNUthRUc0MzluSU14RGxmUVBZUzV3b1RVSFEyb1pYaUpzeXMxWFo3akladHM1Sll0QlhaZFV0UXVkY2JZQWFfV2ZZZEhCeFVTaDREbkJa?oc=5",
+      "summary": "Presidente do Corinthians diz que demitiria Memphis Depay por escudo pegando fogo em clipe: 'Inadmissível' ESPN Brasil",
+      "date": "2026-12-28T20:39:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Gremio e Flamengo mantêm negociações por Luiz Araujo mesmo apos \"entraves\"; veja os bastidores - ESPN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZnptVjdnamtGN3d3VWVQbEgtN1hrOVp5ejMySWllTjhyN0pVSTJyRElvX0w3cjVzSTFaSFZFZTR1NGhqOE5EbE9rTG51bUZKQmg1R2xacXdxMWFnZ2VOdlFsVUxFZVA4OWJQb0NMVURqRGdtTnpUN25ld191djdUZnFSUVJLY0JFMzdZTnEwYW9MVi1HbkR6dFg2RFhCMnc5cTE5ZUYyaElkS28tWnZ5MVpCY0xQckhicjloVzNsTUtqMVFzOVpHdi02QmlfcTl1dUZ0aA?oc=5",
+      "summary": "Gremio e Flamengo mantêm negociações por Luiz Araujo mesmo apos \"entraves\"; veja os bastidores ESPN Brasil",
+      "date": "2026-12-28T17:48:00+00:00",
+      "image": ""
+    },
     {
       "title": "Cruzeiro discute contratação de zagueiro e mira nome na Inglaterra, antigo alvo do Palmeiras e brasileiro na Rússia - ESPN Brasil",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOM0w1YnUtMHZEb2pRWWt5STNGdElna2x6OG5WcDQ5NVQ4a3l0NXEtVHV6a3l5bjdEWkxRcktaaTVUTlE0VmVEVFduRGtIX1dkazBmQ1p0R3g3SXgwVERLOGZFWkppQnZ4em5iZ3owNmpsMjFELWNVY3BFNG5PaWJMUW1wMTRRdFhSLTJTS2w5WXFBc2wtdC1RYXBrVjBHcElvOWlFTGdYU1BZNWtERl91N1FDUHhHRlZJV0NoOXd0bURHejlW?oc=5",
@@ -223,10 +237,10 @@
       "image": ""
     },
     {
-      "title": "Gremio e Flamengo mantêm negociações por Luiz Araujo mesmo apos \"entraves\"; veja os bastidores - ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZnptVjdnamtGN3d3VWVQbEgtN1hrOVp5ejMySWllTjhyN0pVSTJyRElvX0w3cjVzSTFaSFZFZTR1NGhqOE5EbE9rTG51bUZKQmg1R2xacXdxMWFnZ2VOdlFsVUxFZVA4OWJQb0NMVURqRGdtTnpUN25ld191djdUZnFSUVJLY0JFMzdZTnEwYW9MVi1HbkR6dFg2RFhCMnc5cTE5ZUYyaElkS28tWnZ5MVpCY0xQckhicjloVzNsTUtqMVFzOVpHdi02QmlfcTl1dUZ0aA?oc=5",
-      "summary": "Gremio e Flamengo mantêm negociações por Luiz Araujo mesmo apos \"entraves\"; veja os bastidores ESPN Brasil",
-      "date": "2026-12-28T17:48:00+00:00",
+      "title": "À ESPN, Corinthians confirma saída de Duda Sampaio: 'Maior venda do futebol feminino na história do Brasil' - ESPN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSnZMRUlqZkl6VHNmcUFEMUxjWl8yVklUbWN5OE52aXZmRXViQ01WeXZBTGY2em9xWDJaZm5aMG9ObFppMEpXYzVCb1JXQkd0d2tGdEs1YzlNQTNBbjlVVXRSaHJ5SzJCLTBYV1BJNDVqOTNxN3JYOWNLSk8tWFZ0N0VDVWpwS196TzRLbmR5MWpfVkRpTXJrODNYUjlZdWFsY19KZk4yeVY1MzJOdjlnV1JTdm1KV0FRdzB3VGktdzd6NU0wWlhCOE9JaXVHZHl2TXN2Y0F0N0ZGWFplS0NKQnlRUQ?oc=5",
+      "summary": "À ESPN, Corinthians confirma saída de Duda Sampaio: 'Maior venda do futebol feminino na história do Brasil' ESPN Brasil",
+      "date": "2026-12-28T20:58:00+00:00",
       "image": ""
     },
     {
@@ -251,10 +265,31 @@
       "image": ""
     },
     {
+      "title": "Atlético-MG explica ausências de Dudu e Scarpa, que desabafa após não se reapresentar - ESPN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQcW1lNGJ6bFNOVVE0TGpPYnhVakplMERCUGRnbkNVNzZsM08wN2RvR1dZc0VJUmpSSmEzQjY5aGg1WmYydlBsejlJUFdZRVM3cFFPcUFJMXZDeWM0cVBCVzJNZHoyY2JBR1J0VFZpWUtNYm1HYkRWeE43VzdLZ3VQc1RkMUxJX1VaeXRuU1JEV256cE5PdlVVM3lkMzF2VURFR01ZOHNtaTRwQzVGWGlQTkxhWUhTTVZuaWVOeWRMUUwwWUxpSlhFQ0wxTGZQb2JIV0JhWGp6TWRGaW9GY1pjdzlqVWNiVml4XzZwckxSYzR4aDd0OW1ZT1c0UEszMFZkTmExb1Bn?oc=5",
+      "summary": "Atlético-MG explica ausências de Dudu e Scarpa, que desabafa após não se reapresentar ESPN Brasil",
+      "date": "2026-12-28T21:31:00+00:00",
+      "image": ""
+    },
+    {
       "title": "Ainda no Corinthians, Yuri Alberto entra no radar do Fenerbahce para substituir carrasco do Brasil na Copa - ESPN Brasil",
       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPRUppUlNCVFcyb3VuVV9mX2RjMm1UdDUxSTlpT3M3YVlhV3piSkE0TXNWMXd4TUg3OHpVbkM3WUxsbXJmV1JVWVJZS1cwYkpJMEoxOEtpeDB4S0dfZ0t4MXJ4NWZtREdXbXZnUWFJTWRGdVNLeTQ1VGpmU1ljZU5KTHpicjM3ZUNJZXZnck9lNzhvYnVtRnc3aWNEQTA4SG84cU5hTWRyUTJSLVlCZFhBTnJvem5IcWZnTi1uaVgxSVhGYW1SeDdfU3M3emRaZGZqNkloN05YWmJ2VmJEVHZmY1NYWGRPc2YwTnJMQngwSkF0WjZOSjE1ZW04TURzRXc?oc=5",
       "summary": "Ainda no Corinthians, Yuri Alberto entra no radar do Fenerbahce para substituir carrasco do Brasil na Copa ESPN Brasil",
       "date": "2026-12-28T15:11:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Alvo do São Paulo, Chrystian Barletta tem venda encaminhada pelo Sport para outro clube - ESPN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcmhwbnBNcXJ3N2pZd3lYdFRmMFBtdjFvWV9ydk9BZEx3Q1NDZ1JoZDN6ZDRLNTZYZ3MwZm5UdlRMSUMtYXZ5ampGc0RjWFdmY1dXaTZjbnQ3bzV1eXMtWkVTZGo5cEtqeEpKRWx4NEVvbUFYTnpYUVktN2hoSmxEc0JTWHM4SGQ4VFJhR09GZFBHV1hwN0pqVV9HMmRTaGlvVVJPakxXNjBZRVFxd0RnRmg4RVd1YWtwMzMwRGcxN1BRNUlVbDFyUlZYQy10cmozTVRpZXlDRDhEVThlalpnWjdQTzU?oc=5",
+      "summary": "Alvo do São Paulo, Chrystian Barletta tem venda encaminhada pelo Sport para outro clube ESPN Brasil",
+      "date": "2026-12-29T00:23:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "Cristiano Ronaldo diz o que Mbappé precisa fazer para levar a Bola de Ouro: 'É uma máquina de gols' - ESPN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdzdDLXBHNUZ5RG9mNWZsQzhqYzE3UTAzdzREYlF5ZWFUYUZsQU1GMzUxRWIyejg1R1lkZ2NZSGF5TEloOVpfbHVtamRRVnBoTVU2TUNvaDZfM3hjNkxrdFVkdkVnb2dHel9TXzdkb1k4aTJ3aG1pdWU1Z2ZRQUZKdm1jV1Y1RFVjQ2pIWUp4OEU0aVVVWDIzd3E2TGlKY1ZsbU4yaUdiNDJBTjhCUG9IcThTWTVZelplM0E?oc=5",
+      "summary": "Cristiano Ronaldo diz o que Mbappé precisa fazer para levar a Bola de Ouro: 'É uma máquina de gols' ESPN Brasil",
+      "date": "2026-12-28T19:22:00+00:00",
       "image": ""
     },
     {
@@ -265,68 +300,33 @@
       "image": ""
     },
     {
-      "title": "Hugo Souza sobre 'convite' de Carlos Miguel para Yuri Alberto: 'Eu mato ele' - ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPbHNRWVpfUWlSSTdCaGVkUFBfVWp6QkJXTzdreDBSRkwwTGxfTDRMMVg4VjNhZTRIQXBlbnM2T25hNW5PZC04cllKVWRrNnlKOGViRmpMWDdFMnBSeExsUHpyTS04WnpVMzJtWTc1cXZKUnkxT0ZINGtNcEhkTklla2xudTJrc3Rja1FPaFpUU2Z5eXNRN2tJVG16RlFGeWY0TzhXMW9HSmhsSmNTSktVVVdOQlBUZWtOQVdiREMwLUZrNjFnYXRvemtQR21CcmRfQ0xlWkZJVW1iWjJsM3B1NjVvMTA2R2tLVHJTS3k2SWY2X25LTHlUaU5tVTJXUkNDckE?oc=5",
-      "summary": "Hugo Souza sobre 'convite' de Carlos Miguel para Yuri Alberto: 'Eu mato ele' ESPN Brasil",
-      "date": "2026-12-27T23:01:00+00:00",
+      "title": "Cristiano diz que meta de mil gols será 'ainda melhor' do que Champions e Bola de Ouro - ESPN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNbEg5WTBsODFnSlNtX09FUFF3TURnckxYajVZRUJOZ3hnNUxWZFVEejhxbGM3ZlFjeHlPcVhLU3NxZVFqYWZydHRpUkxpRkRyems5WmVmNFhTQUk3WldiYkViSkVCaEs0SnBiV18yVEpvNklFZG5aRGJPQ1lPbWtnQ2F0WnhnS1Fwa0FZaFVFMDVZTC1aNzhZLVg1MVNhNk5BMzNQUXBSaWNjU3dWekdhTUtaRVVaLV9lSEJEb1NLdmJJWnpYcGRYMUdJU2hfRm1SU3ZwRm9VaFJkQlVySDNEUEcwdFhrOWg1SkpKOFRPQ2kzMFFMQTdWWTMybDBDV0R6SzBEdGNhOA?oc=5",
+      "summary": "Cristiano diz que meta de mil gols será 'ainda melhor' do que Champions e Bola de Ouro ESPN Brasil",
+      "date": "2026-12-28T18:29:00+00:00",
       "image": ""
     },
     {
-      "title": "Ídolo do São Paulo, Muller se desespera com provável novo reforço do clube: 'Não tem ninguém melhor na base?' - ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPM0lCX2YwZl9Sckl5WFg4Wl82UTNNSEhubHlHVWVOUnRvZmZMNERrNlY2SlAydUdKR2dQWW1ZWVhCZUNBam9Dd1NJVzVxbnlTNmVwVHJfNEtQQzBhMlhzN015ckJJLVJXYjYzM2hYaUJQaVlyeE84UkhQOFUzdEdlY3FBZWdyWjM2NWh6QUZWLW1aS0lTaUw4ZlM4bk5RSG9qYTFlTFgyX2l2S2NRRV9RMVFnZzZfWFBiVXVmWDhwdDdkUVhHc1BiVDVZc3dONGY3dmRMRlVrSElzQ1ZOU1FRTw?oc=5",
-      "summary": "Ídolo do São Paulo, Muller se desespera com provável novo reforço do clube: 'Não tem ninguém melhor na base?' ESPN Brasil",
-      "date": "2026-12-27T21:17:40+00:00",
+      "title": "Cláusula para Santos comprar Gabigol será de R$ 30 milhões após novo empréstimo - ESPN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOakRPdW9CdmpQanFtQW95azByalBtcWM5REhaZXV2dzJIeWZiX28zeFBsc1VScUZwXzFvTjRlc1c3bGFabXRJbjliSFRxYnc2UWcyU19EWE96UTdieDJuTlRlaGc5Z1U3ZUJsQjdELW1xRjE1VW52Z3pxWDJJckdiNGs4SXVabEkyOGhUZTdkUUtUWWZMQk9jU1R0S3FaVjZGcEVTYTlpd0xVRnBlbGZUSjhHbGdsMFZsR29pY3JwRFZpUmE3QmZvaEZGRFF0d2F3MlRoV29MWlFnX1FDcGcyZERtLVdNdVQxc3dFUEo3enNkRU1rNE42M195R1dRcFcyMEpVRlhJZzktM1Zx?oc=5",
+      "summary": "Cláusula para Santos comprar Gabigol será de R$ 30 milhões após novo empréstimo ESPN Brasil",
+      "date": "2026-12-28T23:54:00+00:00",
       "image": ""
     },
     {
-      "title": "Zico se diz chateado com Maracanã e esclarece brincadeira com Xuxa: 'Ela tem história' - ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLVJJcmxCM3FmMnZRQ0tPck9NT0hvb2N4TF9RYkZoMDhwZEZGcW5DOHpYMzJEX2tVZ2hCLWl3LUFlME5yWjJnMndoTm5pWVVMcHN3TTVQeG9ZeXFIR3hqbnBENTMtY05RbUpJcnBkbFlHZ0p6bjZWX3FPYXBwa2gtZkpCRHN4R1phYnFsSzlpbEZSdUdLTHd6SHFTMUhUNkp4a2pfSzZVV2g0TnNWLXpJM3A1QXcwQlRBdkpv?oc=5",
-      "summary": "Zico se diz chateado com Maracanã e esclarece brincadeira com Xuxa: 'Ela tem história' ESPN Brasil",
-      "date": "2026-12-28T01:22:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "São Paulo chega a acordo com Vasco e acerta a contratação de Adson, ex-Corinthians - ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQUlVQ0ZvaTdLNXBlYW5kTzVFSXhwUEx6ZS1tRHdkQjh5QmtPUWRCUFFUUEhTVmxTTTg1QjFOUktXNDVzTkluUXBwY3RUNmR2c1NONldfMno0ZXVGNW5WemZVam1nV3JnX1lHM05rTFIyNDNLc2VTNjctbGNOLUx2ZzNZN3RFV2VIbmpuWTQ5QWNhVVd6ak1ablhsYnM1RVdmSU1KbGFoRnpJaHg5TVpuOXN1bGViTmZadXJFU0Uxa20xdnZWUkEza0FXQQ?oc=5",
-      "summary": "São Paulo chega a acordo com Vasco e acerta a contratação de Adson, ex-Corinthians ESPN Brasil",
-      "date": "2026-12-27T16:02:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "João Pedro brilha com hat-trick, comanda vitória do Chelsea sobre Coventry City e deixa campo lesionado - ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZFRmeEJTQUJUNS1CNU9ERnQ2WG9GcnNCcF9UWkVnSnJlZ3pxODNmUUNYYUxTTHhTOGd5SjFxMVZKS3FxZFRNdkN6ZVJ4OEFCdDM1bVJhcnJ2clg5T1JZQXA2VE1SRWdMV3FoZFQ5S25aSXdnZEgyaDI5eUU2ZWEwT2pUcElTaG1mNzJhZVg0aUZKVlVnQ05sMVlNUl80NFdVbjJvZTZlVnZtdUpHZGRZYzRQVW1HR1ZRUm12YVR6MXBDNlJJMTU0dmpLWE1GcTZ4eHNBYnc3ZnVvdFZodVZXSlZDd1IzZm90TkhaR1l4NnBoYkE?oc=5",
-      "summary": "João Pedro brilha com hat-trick, comanda vitória do Chelsea sobre Coventry City e deixa campo lesionado ESPN Brasil",
-      "date": "2026-12-27T16:55:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "São Paulo abre conversas por atacante ex-Corinthians; Fortaleza e Inter também têm interesse - ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTWh0NWtZdzRsdzNpWmNSR0ZYTHU4N2FmTkJmczlhOUI2NkVPTEk2M21ER2c2cmp3SHZwVFp6clZ0Vm5RTGJxRUZoeExJZUwyemRvOVBEMl93a3p5eFZQMjk2c1F4NlkxTl90TllRR2dKRTNqeHl4WDFIXzdHcjI2c3RHWS16N2dJckhrQkhfNUtnVFluaVpMVmN0VjByby1NdlpvSzN2UGM2bFBlNnUxUjk0MDd2WXpfU1Y3Wm9JTW03XzhPZE9Dd09Xbkl2OWVDYldDbGJLQThxRTEx?oc=5",
-      "summary": "São Paulo abre conversas por atacante ex-Corinthians; Fortaleza e Inter também têm interesse ESPN Brasil",
-      "date": "2026-12-27T01:27:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Arsenal marca em lance polêmico, mas leva empate do Palace e tropeça na Premier League - ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObFR0VEZFZHpTeWk3MGFJSkFIdDRSeDZ4SXFjalBVM21yTlNGWWVSNDlpTk1JdVRLcXNxMWotZDhrR0d6eUVJTS1SaFdERWhhWXAwOHY5cUxWSVVaai0xd1kyRi1WMzZKN1ltZFhKX1Zsdmk5WVBQODhIR0xVSHFORGdUWXo2VkFzREplemtoSEJVZVo4T0h1Y09zZlcyV0NSX0I1LTM5VF9haHZjWFdGZW4xOUtWOTlUYzBiVHhMSkdmcEtlekVzYWcxYVkweThVUmNyQQ?oc=5",
-      "summary": "Arsenal marca em lance polêmico, mas leva empate do Palace e tropeça na Premier League ESPN Brasil",
-      "date": "2026-12-27T21:53:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "United supera Forest, vence após três jogos e deixa lanterna da Premier League - ESPN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ2pPckxiTHgwWWZiU2stcVl4Q3Z0UjVTaUhRTWNmTFI5bW5yRFRCWEpPLXZrY29Fd0ZnUF9qUlN6ZVh5bW5idjV2Z093RjUyQTEwMWs4MUlIWnZXQUgzUTl3cVp1SWpwZjJqRW9LcWFGM0dvMUlsdjd5ZnE3X1U0TC1kRDV4YnY0NmswalJGMk9ib1liVzRsVTJEZm9aUkRxTVhJNm1jRWFGbnFudWZ0bUtBZnJ4Z3JTeXVkNTMxalNwQzB3am9OWjR1YXJLWTEwaFRSTGVZMA?oc=5",
-      "summary": "United supera Forest, vence após três jogos e deixa lanterna da Premier League ESPN Brasil",
-      "date": "2026-12-27T19:23:00+00:00",
+      "title": "Ex-Palmeiras revela 'quase ida' à Europa e admite que ficou 'mexido' com a fama - ESPN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOTGZiNUpUdzBNSUhKYkVnajRoSHdCbWxodmRLOENGTi1zeDBwWmZzaEZ2UnY3a3l0S2QzNTRfRXpJNTQyTGRKeUYtcF8zMk56M1RUODBXTjRtMlM3ZGdHbzhtUnlncTAybWp5Z0E2UHNMUkFSNWsxYmVrRGJXWWkxQlh3Z3dRdnoyWFFyY1hVdGpISEVkOXBEYnpST09oMFltNEllcUVYMThuX2FRQl8yNlJUczc3SWNhLWd1ZmgySVNfS0FXWW44RUxoN25jTDQwLWt6QU8taEpPQW56Nnc5Q0VEbHd4YjJmWlA5ZGtSMkNGSW92d0pUZVlB?oc=5",
+      "summary": "Ex-Palmeiras revela 'quase ida' à Europa e admite que ficou 'mexido' com a fama ESPN Brasil",
+      "date": "2026-12-28T17:12:00+00:00",
       "image": ""
     }
   ],
   "sportv": [
     {
-      "title": "Edição de 27/12/2026 - ge",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWkdIbGR4T0VuQ0FpTDVKb1V1SjZId0VCd3pnb0NVVXE3eEFYYTdXVUNPUGl4c2M1UHJINnlCem9KUzVIckVwRXJrTVU3TnAzMnFTc1hvYy1nZGluRktDQVRBYkxaLTJKRWswMF81MGF4eDRubXdCT09mazVPZHJQcTY3Z0ZBNHFpdEFMV1hpdnVraEhDQnplb9IBpwFBVV95cUxNWkZRUllxLURkYjlBSUJOcFhTWVAwNUNxUUlGTnhNRHA0UFctVkpGSXYzeU8xRnd1NnVUSTBLTmk0UlQyMzQ3RWszUDZWT1NIbmFJWnNqVzlkTG92aG5hOHhBY0hKVGRIaTN5cXNlN0thWUhjVDFYTDA4aDhqWVZkZE40N2lPMjR4V3BfWmMwUlF2dVIwd2ZLVzAxRmZyN2xOcXVSWXVQdw?oc=5",
-      "summary": "Edição de 27/12/2026 ge",
-      "date": "2026-12-28T00:30:36+00:00",
+      "title": "Edição de 28/12/2026 - ge",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYk9KeWkwWmNiMmh4RW04LXJheDV3OVVGRGhUbDd3V0dmZHBNd0t3TG0zdUdLVFhSMVh4SWlIcEZyOUFIakVFTnM2OUc0OUY4VTA2UWpuODBSWGQ2bFR0b09nUjZ1RERMS2NHNS0wSlFkZGF4ZVpnMTNJSVQxa2NBSzFjX21fSzJKOVdDd3lCaUN4LXhXV1phQ9IBpwFBVV95cUxQaTh2b2tZUDNRQnhybVhUSTlkN3F4UE5SZDRpTjZNMUFPdW9MeXowVXI4QVB6OHdJNlBtclc4Z25KcVcyMUp5cXBGN1diRWVDOHgwNEJRYkZva0Vnb01ydml0YjZWU3VMckktS1U2dkJKXzJpVzVhTFludXRtN01DRjhSNjEtNEJRVzJad21uYVlPbktmbkRuSDI3SnpVV2tXN292SUk1aw?oc=5",
+      "summary": "Edição de 28/12/2026 ge",
+      "date": "2026-12-29T02:28:36+00:00",
       "image": ""
     },
     {
@@ -367,10 +367,24 @@
   ],
   "palmeiras": [
     {
+      "title": "Com Bertinato e mais quatro, Palmeiras inicia a pré-temporada na Academia de Futebol - ge",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVkNKNDd5SUNfRGpQbnNUQ1FJQ0paQlFhdWJDbEk0aEdNTlFaZ01tUmRaUGtVcjZtZDY2dV9OUmN6NVlhZHBsME5HQng3NEZlZWVTalJBSG5MVHJuTnVwVGxDQ3FyUzFZQVZQT1BKRjRnSjVZMGJDdDFUZkxtcFJfYUJVMWEtS0c1TVJOclh0TDFSS1M3dnhpRmprT0IybHJfZlctNEhGTzByRFdQQ29kMHk5Y0JJQ0cybHFERVI1WE1TY2R6Rnp1aWlMbHY5X3dnVUNnSGc0RlVCN05UclRkR3dBcHJ2VEth0gH3AUFVX3lxTFBLa2hkNWRvWmVfZzRXRDQ1NTl3dGV2Qlc5UWZSUHdyZzZLdERSQWZuM1pXUWwycGt6cHF0NkZ3WVZVZ2RISnczQl9Pd2EtdDhXci04cnpUdFlINDBvWUI3YlREUWM4Vkhqejh3MkVPRHhpR3JodXBOTlRFaEhOVWNsMTdJSmVmSFdXa0xYNURyUGUxaTBXaXlubS02M2w1UHI2cVJsV3FKQVcyV01MQWpHUFQxbG5Md0dUcGJYLXEtcFFVbUJXOWdMcFM1Y21kOW9CY280Q3FBWFd6MC1EdG53ZnRGdHNqMExzc0V0aldZclloU0hiSGc?oc=5",
+      "summary": "Com Bertinato e mais quatro, Palmeiras inicia a pré-temporada na Academia de Futebol ge",
+      "date": "2026-12-28T22:05:44+00:00",
+      "image": ""
+    },
+    {
       "title": "Palmeiras renova com o goleiro Bruno Bertinato até o meio de 2027 - ge",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQzdhY2ltLUozb1ZpZ09EaXpnZkVwYWVqbXhudXk5OF84YzRaM1U2cGNubFdreGdhNS1BLUdESmR4bS1lVDlDaUo5RHVWRmZmdjAycF9od0RIZlVDRVFXSE9tSDRJSGhiOTJsbE5rWEFySlJnd1JmVFpnNTZEOEtxYTF3cXhDaHdlemNCQktMdWdCN0NVLVpEN3NFMVNFMFc3c0ZJdjgtX0NadWtuZXh3RkNhUG1aOGxGYW5yT1JHeUhQcER1TElrZmVwT3d6ck8y0gHfAUFVX3lxTE5MMkpvVWRMOWh6VzlzOTJFdFJrTDRCaXIwR3Qzc29QVjVuWnRra2RmSE1ac3poM09lcTF1WmU2QkNBSHg3VldrTzNTUE15bXJMeFJzV0M3Nk5GNnZnekhFOVdSejFZalJLbnloNDktNjNiWnRlUkZBVTd4T2dOYmNCaDVxLTFlSWM4WmJRNy1ya2ZyM1hFNHMtbXZOTVNYdGEtMzZlNElkM1Mxc1NEVzA5a3BpT09Cell3VFMtN2V6bnAwVUlqdl80X2ZhZTIwSzl2UXFlRERwZTFCN2hVUEk?oc=5",
       "summary": "Palmeiras renova com o goleiro Bruno Bertinato até o meio de 2027 ge",
       "date": "2026-12-28T19:21:05+00:00",
+      "image": ""
+    },
+    {
+      "title": "Resumo da Central: acordo de Santos e Cruzeiro por Gabigol, e Dudu e Scarpa fora do Atlético-MG - ge",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVHRuZDMwajNHeVFqVnRJR0pSUC1oeUpST0lBN3diVk13YkE3NWVvZ3dydGRfR0xrXzAxaE02NnNNeW9pZGhNMDNWRWdUby10b2JkcWR2QUgyRlZnRlVHOGVCemtiODVfSmZrR1paczNaVUJEZVhQeVpPT1QxbVRkYVh1dk9TdFhTeWI2cmQtM1cxRGVjd2ctb2g3aWpEb2l1NUZFa3pDUjQtQzZwVnVRNkhtaWQyVG1qN3RGd0oyYlZTOXJUYkJiRUNJT0J4ZmFjVnVXMU5rNDZTMFlYT0J6UllNVUXSAfMBQVVfeXFMTUxKWjJjTjdhcXY3WTBzMkJmN0RxWjB1SFZvTTlEWDhKNGVmYVFpWkdfeFh0WGNaeHBpS3duN1ZwYWNKZWFFcTVkcjEzS1hzTVJ1YXRCSUl5cjFuRmhtdTUtZ0MzR0R6Rm5lOVVhdGhjTXRxbEEtUUI4VkFQRFY5TEFVLUpFcVJqMHNrWEVBVFpiTTdhZTNvYThWWXk1SVg2dkVjWHZnR0Q2R2t4V01YOG9UWWhXU1B1SHY5MGVHbDJHOXNTNUxma2pjLXlrVWhBcmsyaFFvUHJrRnA5T0RjWXZOdVVZU0FUSlg0YmxmaDQ2dFZJ?oc=5",
+      "summary": "Resumo da Central: acordo de Santos e Cruzeiro por Gabigol, e Dudu e Scarpa fora do Atlético-MG ge",
+      "date": "2026-12-28T23:01:28+00:00",
       "image": ""
     },
     {
@@ -454,21 +468,7 @@
       "title": "Botafogo negocia com argentino vice para o Palmeiras na Libertadores; veja bastidores - ESPN Brasil",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUTdPU2pKSUFTMnBKR3RTVmI3Qk96SENOMllUcmU2eDZTSVp2SlRhc3hXd2tnbWdYYnNqNVJOdEVrMFg1b1FPQWRfOG9kLURDd3pxdC1nNV9BNTJyemhTLWpHSzVEMDJlNm5yYWpHdWVwX2N4WjcxdEdKRlVWRzd1TWRUWUxxekc0ZEJVOUZxNzJNNTlKV2ZzajV0SVFOSWg2dUxnLTduTUpiZ09WcXA4RDA1Q3FZUXZUZUFla0E1RXlyMkUwMDhIX1dJeU1VRm1oSzRMbkllWU41M0FQNnc?oc=5",
       "summary": "Botafogo negocia com argentino vice para o Palmeiras na Libertadores; veja bastidores ESPN Brasil",
-      "date": "2026-12-28T19:43:49+00:00",
-      "image": ""
-    },
-    {
-      "title": "Goiás contrata Patrick de Paula, ex-Palmeiras e Botafogo - ge",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdzNYSTQtSmlRRmJlVjVCR1hZbl83WVd4THF5TW1SdEZRZjlidFkzVVk4Rm9CTEFneU1lcGxKZ2EyNnZaUXozS0pYaF85bWs5dnM2ZW1xemp0WGI1ekVVVlNkVUpJZHZKYlpJaGxYVDFnSjcxVlJ6V2szZGxyeDRQOU1nTjRRSXlXZVU1ZnhmM0VQM2ZvYlZvSkFCSng4OXg4N290ay1KNFEtb1h2ck5yR05xc2ZPZDFUYVg2RFNHTnVCUdIB0AFBVV95cUxQZXVEZlhleEljTkZaNmwzc25xN3pxcnlTekJYV252aFJTQlpVcXhSTWlBdnFleU1TLW5yT0cyMFVCNDk5SGNJbmowNEZTVWRVY2p2WUNrdWo0S2dLY2lDVkI3LUM5RlhIZnNPTEhmNXkxN19nM2d5ZUhSbGhZbVdCa0pneHN2dXB5dXRDYVhXUFJSTGJ1bU15czl4MFFRQm80b19vZTFVY0NTQ0xxWkI4X2p3MjZLMERTR2J0ZmtRWW1qUFhaYzY2YUhvOHU0dkZN?oc=5",
-      "summary": "Goiás contrata Patrick de Paula, ex-Palmeiras e Botafogo ge",
-      "date": "2026-12-28T17:53:59+00:00",
-      "image": ""
-    },
-    {
-      "title": "Joia de R$ 436 milhões, ex de cantora famosa e mais: os reforços de times que disputam o Paulistão - ge",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSHgzTG1qTEFkSnZJVTVnbm1pUk11WGtYWGxHNFhEbWdNZ0w3alNtUDRieThialFuaVlvNjdMeU9iZWoyNWNQV2xMdUVvX0Q3UVZGdHdIQTZEWW1KUllrSHB1SWNhVExwRGdvQ1hjbDV3SzVtcUk1Unc1emlZYTViZ0JBRjlwY19VSXFjRjdZWGcyX2ViZmFFcTc0RW1lc3F2a1lNTHF2TGRrVmhCeG1Dd1lORVNiTkZoSk5SckJGdlA0OWR1SnNSM2NjbWYxdEZJOHQ2SDBvejV5Z25GSDAwM1AxN1F5aW_SAfYBQVVfeXFMUENmcTVERFlZUFNDWVppMzFEbFoxYlRCY1JKYlU5RVhZeUFaYjNWWDRVcXdYdTJjeWwzdFpoaG5HMm1CamdTSWlxeTVldkctemxmQ1Y3TWt2SDBiWmkyVU1MYnFuOXZVSnhhbFRJMmNJdndKSmNfZDd6NFB5MWRVMWpsU0F1SnZNT1VKSDVzaXhjS1FVc1d4ZDdzWUhjb2JVazd6bl9iWWZoanNEcGhHM0FUUldGZzA1YzZKaTVDdHpZeUNvVFQwLWJWMmZjWmRadVZDSGN5cFM3cWVLSVZjM0h4bGVoTm1KNllpZzRzb0Y5anVvdFZn?oc=5",
-      "summary": "Joia de R$ 436 milhões, ex de cantora famosa e mais: os reforços de times que disputam o Paulistão ge",
-      "date": "2026-12-28T13:20:21+00:00",
+      "date": "2026-12-28T20:05:00+00:00",
       "image": ""
     }
   ],
@@ -481,10 +481,10 @@
       "image": ""
     },
     {
-      "title": "Suzano visita o São José no último compromisso de 2026 pela Superliga Masculina - ge",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOamN5QlREQjB0WlJwRTdjOTZoSFBrT2ZuaG1pd2dNMUUzSllXN0diTVVieU5FWWEwSE1GUUtaa1VEcU9TZG13aFIxaHYwLW4tZ2Q5aEthaHZtYU1xemlqazE3NEdkbkNDV0R0ZjdrLXBMd3ZwVTZpeEJsXzhYOFU1cS1XN1FVN2hER2RNMm9aWTh2N3VsdVVWRzBUWVdzS3FFa1R2QXVEYm9KNThlM0pfLTZxWTRYcDJMUW9xQ25Ba3FiajhHNWd2aGJXSEMzUVdEenJjdThvSXJyQlo1emplUElscU5mLXlIekk0MWZn0gH8AUFVX3lxTE9Lenl2TWZnd1JMcEpPWnM5NmU0MFotZEM0Q05mQjBNb2lHWlRmeW4tQXpyOVJOU2I5bXlGbWFPTWpOSVhtMXNLUnNGX2xxT2FGdkJTVGpDSUJoMF9OdVA3d1k5SWZjcHZLRUl2MXpHVHZmb1Q5bkpZaGx2YzY0bTBhbFFHUTU3REoxNVByaDh3OExKT0xEckp5VERHdF9MY0hmM2ZnWVZVYWtmWVZVT1g1dmJEd0FCaWg0dUpEa1N2MldKRkpsSnc3NHpFVzMzT0xybnVpbVg5N0NibUFLc2xFNk1YWVlObDN1QklOWjRTaXVRd1hPTnNmNkw4dg?oc=5",
-      "summary": "Suzano visita o São José no último compromisso de 2026 pela Superliga Masculina ge",
-      "date": "2026-12-23T07:00:01+00:00",
+      "title": "Titãs Vôlei conquista primeira vitória na Superliga B - ge",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWGhpbDVHSjBSellFcWVNcXJQZDlUVnhKbnU3NG1JUlZIbGx5OVRYSWNvdzRqQVFRZnVLQVRyb0wxc2dka0Jud1B5UVlKN2pqaERQYWxSUlBLNWNheGZxVGVQTlRLNzRpU3N0NFZCajJFbFo4ZHE1OHNKdWhENDJhUDVxU1FzeTNYWGFYa0ZScmJoSGhjOVFmZnVBbFdwOFJPSkhGZG5TSTRSNGFSOFg4WGIxbWlxd3BK0gHHAUFVX3lxTE1LZHh5UGllZnJtb2lSdDhiNjZZbGlldnRDUkFLaEpOaTVvQWR2SE1IbUs0MXg2ZDBPUDNKbW1aUm16MzdVY2R3b0syQ05GbTRWaERzVGVVUVUyck9ObGJfeHY5ZzU0X29tYVN5U3h5N29DUjJyVGNEa1dMd1pYVUR4MUwwLWNZNjAyZlpHcHVsSnU1T3hRY2RjaGl5YkZIT0E1cnFDOFZhRjM1RExSQng0NklkRTVDZ1c2bDZZZVgtSk55cXlKWWc?oc=5",
+      "summary": "Titãs Vôlei conquista primeira vitória na Superliga B ge",
+      "date": "2026-12-24T18:18:19+00:00",
       "image": ""
     },
     {
@@ -495,31 +495,17 @@
       "image": ""
     },
     {
+      "title": "Suzano visita o São José no último compromisso de 2026 pela Superliga Masculina - ge",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOamN5QlREQjB0WlJwRTdjOTZoSFBrT2ZuaG1pd2dNMUUzSllXN0diTVVieU5FWWEwSE1GUUtaa1VEcU9TZG13aFIxaHYwLW4tZ2Q5aEthaHZtYU1xemlqazE3NEdkbkNDV0R0ZjdrLXBMd3ZwVTZpeEJsXzhYOFU1cS1XN1FVN2hER2RNMm9aWTh2N3VsdVVWRzBUWVdzS3FFa1R2QXVEYm9KNThlM0pfLTZxWTRYcDJMUW9xQ25Ba3FiajhHNWd2aGJXSEMzUVdEenJjdThvSXJyQlo1emplUElscU5mLXlIekk0MWZn0gH8AUFVX3lxTE9Lenl2TWZnd1JMcEpPWnM5NmU0MFotZEM0Q05mQjBNb2lHWlRmeW4tQXpyOVJOU2I5bXlGbWFPTWpOSVhtMXNLUnNGX2xxT2FGdkJTVGpDSUJoMF9OdVA3d1k5SWZjcHZLRUl2MXpHVHZmb1Q5bkpZaGx2YzY0bTBhbFFHUTU3REoxNVByaDh3OExKT0xEckp5VERHdF9MY0hmM2ZnWVZVYWtmWVZVT1g1dmJEd0FCaWg0dUpEa1N2MldKRkpsSnc3NHpFVzMzT0xybnVpbVg5N0NibUFLc2xFNk1YWVlObDN1QklOWjRTaXVRd1hPTnNmNkw4dg?oc=5",
+      "summary": "Suzano visita o São José no último compromisso de 2026 pela Superliga Masculina ge",
+      "date": "2026-12-23T07:00:01+00:00",
+      "image": ""
+    },
+    {
       "title": "Jaraguá vence a segunda, e Chapecó é derrotado em casa na Superliga B Masculina - ge",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMThuclBUaHBwNHNLdUpEZ2ZwZU5nVzg5eXNrLVdXNzBnUHdLWVBHaFFZNHJ4SmxnajVQV1RlWWdacG1WRkZZVmRiS05yMXRCYUp2QXNKRFJpSVR3akVSQnVKSHZRVkxaZGdIWURLRm5aYlYwQnlCUnUzQmhpVEM4UldvbzVUbUZRUm12NkF4cVlOZFFmeDdaRFNOcWtVVlBJRXJQUm45WjZHNm9reml1MEQxUHNQMjdCSFRiR21fT2Q4cGY5dklxOVNVUkZZd9IB3AFBVV95cUxPcjZEZ0tFY3dtdDg1cHp5dVJ6anZQVEozS3FxQzRHUzVkX3ZCaF9qWjNzZ0MyaXVoV3htU1VaSDJoeUpIbnFrVWV3UUVyeTk5WnVCSWdkZDRJT3JHbTNWN1JxcDFuTnVWa2hvaXZheU9ZNUwyWXc2cXg3bkotZHhGczUtNFk5Q3I4T2VQc0ljWk5wanBPTkEyY0l3OUtoMVJ1UFBWOUE4QmlYSHZ5UEpBa2l4b1N4QjkxYjJKcmJheVFwaTFiYkZUQUlyTC03aXR5NGFlN3I4N2ViOUxK?oc=5",
       "summary": "Jaraguá vence a segunda, e Chapecó é derrotado em casa na Superliga B Masculina ge",
       "date": "2026-12-24T12:18:30+00:00",
-      "image": ""
-    },
-    {
-      "title": "AO VIVO: Praia Clube bate Montes Claro com tranquilidade pela Superliga Masculina - ge",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQakhjU2xSb1o1SW1UdnNHLXpfYWVjbXhUTWtUUnVhMExpR3B2ZlRad3I1MXlqMzR3WE5GcEczZFVuU211ZlNCRzA2dFpMbG9aZml1MnVIT19idVJpel9MV25vU1V1WExmWnJ2el9RR3NWN1NsNlRxTmtSWC1pdElFa1ZuVW0wdFFaSTVDWmZGMlUxRnVDUnUzaXp6RzBQb0FQTmZmLVQyMnY3MnhmcUlYLWZ6aE5DRmUzN2E5UURxRQ?oc=5",
-      "summary": "AO VIVO: Praia Clube bate Montes Claro com tranquilidade pela Superliga Masculina ge",
-      "date": "2026-12-21T21:02:58+00:00",
-      "image": ""
-    },
-    {
-      "title": "Titãs Vôlei conquista primeira vitória na Superliga B - ge",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWGhpbDVHSjBSellFcWVNcXJQZDlUVnhKbnU3NG1JUlZIbGx5OVRYSWNvdzRqQVFRZnVLQVRyb0wxc2dka0Jud1B5UVlKN2pqaERQYWxSUlBLNWNheGZxVGVQTlRLNzRpU3N0NFZCajJFbFo4ZHE1OHNKdWhENDJhUDVxU1FzeTNYWGFYa0ZScmJoSGhjOVFmZnVBbFdwOFJPSkhGZG5TSTRSNGFSOFg4WGIxbWlxd3BK0gHHAUFVX3lxTE1LZHh5UGllZnJtb2lSdDhiNjZZbGlldnRDUkFLaEpOaTVvQWR2SE1IbUs0MXg2ZDBPUDNKbW1aUm16MzdVY2R3b0syQ05GbTRWaERzVGVVUVUyck9ObGJfeHY5ZzU0X29tYVN5U3h5N29DUjJyVGNEa1dMd1pYVUR4MUwwLWNZNjAyZlpHcHVsSnU1T3hRY2RjaGl5YkZIT0E1cnFDOFZhRjM1RExSQng0NklkRTVDZ1c2bDZZZVgtSk55cXlKWWc?oc=5",
-      "summary": "Titãs Vôlei conquista primeira vitória na Superliga B ge",
-      "date": "2026-12-24T18:18:19+00:00",
-      "image": ""
-    },
-    {
-      "title": "Monte Carmelo bate Goiás e fica com última vaga na Copa Brasil de Vôlei masculino - ge",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVW12eE9vUmdZd1Y0US1IeDlfX2NEaGlvUVgzR1VCU1VfdFdQRzN5TlUxUmpGWm56NmtyMkNvaUdER3UxSXRpUjhFT0lPLW15ZEI2ejhPUXloZ25MN1VGZUdOaWhqNzBnUU56LW5zZjRMamF5REdLWnV4a0lNY3k2TVpVbDZIU1RSRWdpS1FEWmlJMDBWYmJsWmJhNUtYdWxCY0VDV2JJamNCMVh3ZHRmM2hPYlZCSEZuQzRod3dQV1BxYVNZYkV0TTdYRVR6SjByMTkxcXRZUGxTemhESjZpdHhKRTRZazJCU2fSAfgBQVVfeXFMTXY4c0lncEN0bm5xR19BeDZqckJxaFUzWHltTEtFWGtYVl9saVB2cDZRdHVMMnc4VGJ2RnZEWk5BbENLb2lEVExsQ0ZSeFJ6eWVJY2ZEMEFkTjVrOEZLNXQxcEV2UGNWcXlqX2NCM2VzVG1nWDdXc3dOS3RyZV9KTkpQRWRTbllmaUtjUlJMSXgyb2E5LWtNSFR2cktJbVN3a2cyaU4tTnFOQTNCcUVQQ2sxa2JHNVlvM3JfTnVzak5lblNEZ054NHdSVmNyRVpWU3lqeHNuVkdKRV8xTW95S2lMbl9XOV9ZX2lCNmNWa2g5ZWdNamY5ek0?oc=5",
-      "summary": "Monte Carmelo bate Goiás e fica com última vaga na Copa Brasil de Vôlei masculino ge",
-      "date": "2026-12-22T01:23:12+00:00",
       "image": ""
     },
     {
@@ -551,6 +537,13 @@
       "image": ""
     },
     {
+      "title": "Monte Carmelo bate Goiás e fica com última vaga na Copa Brasil de Vôlei masculino - ge",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVW12eE9vUmdZd1Y0US1IeDlfX2NEaGlvUVgzR1VCU1VfdFdQRzN5TlUxUmpGWm56NmtyMkNvaUdER3UxSXRpUjhFT0lPLW15ZEI2ejhPUXloZ25MN1VGZUdOaWhqNzBnUU56LW5zZjRMamF5REdLWnV4a0lNY3k2TVpVbDZIU1RSRWdpS1FEWmlJMDBWYmJsWmJhNUtYdWxCY0VDV2JJamNCMVh3ZHRmM2hPYlZCSEZuQzRod3dQV1BxYVNZYkV0TTdYRVR6SjByMTkxcXRZUGxTemhESjZpdHhKRTRZazJCU2fSAfgBQVVfeXFMTXY4c0lncEN0bm5xR19BeDZqckJxaFUzWHltTEtFWGtYVl9saVB2cDZRdHVMMnc4VGJ2RnZEWk5BbENLb2lEVExsQ0ZSeFJ6eWVJY2ZEMEFkTjVrOEZLNXQxcEV2UGNWcXlqX2NCM2VzVG1nWDdXc3dOS3RyZV9KTkpQRWRTbllmaUtjUlJMSXgyb2E5LWtNSFR2cktJbVN3a2cyaU4tTnFOQTNCcUVQQ2sxa2JHNVlvM3JfTnVzak5lblNEZ054NHdSVmNyRVpWU3lqeHNuVkdKRV8xTW95S2lMbl9XOV9ZX2lCNmNWa2g5ZWdNamY5ek0?oc=5",
+      "summary": "Monte Carmelo bate Goiás e fica com última vaga na Copa Brasil de Vôlei masculino ge",
+      "date": "2026-12-22T01:23:12+00:00",
+      "image": ""
+    },
+    {
       "title": "Gabriel Medina supera Pelé e Ayrton Senna em títulos mundiais e se iguala a Rebeca Andrade - ge",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOLXdqZXUyRWgzdjNQQnBrbWEzNVlqakxnaE5jLWlUNlVkUE1neC1NLWFUUzduU2lWQlkzYkpGY3RiMHZBQUNadERMUUozdGxhaGFoakdKRF9JSTdYekw4MEp3M0g2QThWcnBYUURvNVpJOVBNY0x6VnJ3Wk1nUzlmZVhRMnB2aXpNS2xnbDJQV0lUdzF0My1aN2lmWERKNlJkM2FLS1llNnRHUXY4Y2dPQ0w3cDhRUHhSUXpNZE5adTAta2I4Rm1zYUdEZVhPMjZwOWJmWVJseldzODdIWjFN0gHuAUFVX3lxTE5aTnRzMkdTWmd2SGYzc1RfRjdraldGMTktUW5qcjlfSkVMVkp6MGpkQkozVnNSdXA5eFVqWEpicF9JbHdTN09oMk1CcWVVNEI5XzBpX09HR25INlBhM0prV0hvZDB5ajhiQUtORUMwb1NBaHg5MWlZUFNvMHhua2lLOG45ZzZOM29idVF0b242THZzeTVhZFhlc2lzOGczTXBGNGFHVDVFVnFLSWQ4QWpRbzF1MXE4REtQWDIwOXVPWVJFd3gyRlZpdmVxRjhrampabE5KSlZQVjZnejc3XzYyQkxMaFRRRnFtSXVMamc?oc=5",
       "summary": "Gabriel Medina supera Pelé e Ayrton Senna em títulos mundiais e se iguala a Rebeca Andrade ge",
@@ -565,17 +558,24 @@
       "image": ""
     },
     {
+      "title": "JF Vôlei vence Jaraguá fora de casa e recupera na Superliga masculina B - ge",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUkdPM1dUWjQ2emFCakdZUU1zSWI5ZEZoR3BVSi1fMjNCeUhxcFZEdXVHWHh1OUlkcUpwaDV3MnBhSWtjck43LTVMZ1J4WUUzbzBxRnJuMmJYbmhieWJZUjY4enVtZDZGMXI2TWdCdzdTX0F1a1haLW1KQzJ3QVNOQ2hjQzk0dWU5aHZCcm1aWW1Jak5kZ1dKeEhtLXl5MDBVZ0VXQ295M3h0blN4Y0p6QXhIZENEdmdlX0pNQm1XaE9wUnY5QjBlSWZlVW1sTjRJbmdER1p5YWs0Y25IaUJEenFjOTZzS2_SAfYBQVVfeXFMT21wZzByTmpUYXBtRTdDa1A1NFlhRXU5Njh6SEcxWWtvaENqbThnZUtrTlNOS1hmbFpsMi1pVEpqRi1hbUZNTE5FMll4Z0lIakpMbnE0UDdmQ2V6U0ExUjViOU9oNkU3YU1sVjJDcVZFTmhMZ19XeVM1YXdDaDEyU2xjVU42NlYxa0sxei1LckRBQi1uT1hBc2NfTmRZYnRyUEFkdGNPdzdPQl8zMUtEamJZWkoyNEtGbXpYSnZrOGhBeF92bTFvVGtBQkhHY3c1TXdVWm9JeTZGQ0ZURmVIQTd0RUwtSkQ5bTFmSHBrTEpEQWVSV0F3?oc=5",
+      "summary": "JF Vôlei vence Jaraguá fora de casa e recupera na Superliga masculina B ge",
+      "date": "2026-12-16T08:00:00+00:00",
+      "image": ""
+    },
+    {
+      "title": "AO VIVO: Praia Clube bate Montes Claro com tranquilidade pela Superliga Masculina - ge",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQakhjU2xSb1o1SW1UdnNHLXpfYWVjbXhUTWtUUnVhMExpR3B2ZlRad3I1MXlqMzR3WE5GcEczZFVuU211ZlNCRzA2dFpMbG9aZml1MnVIT19idVJpel9MV25vU1V1WExmWnJ2el9RR3NWN1NsNlRxTmtSWC1pdElFa1ZuVW0wdFFaSTVDWmZGMlUxRnVDUnUzaXp6RzBQb0FQTmZmLVQyMnY3MnhmcUlYLWZ6aE5DRmUzN2E5UURxRQ?oc=5",
+      "summary": "AO VIVO: Praia Clube bate Montes Claro com tranquilidade pela Superliga Masculina ge",
+      "date": "2026-12-21T21:02:58+00:00",
+      "image": ""
+    },
+    {
       "title": "Jaraguá supera o Joinville e vence a primeira na Superliga B Masculina - ge",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdjB1cnlIVFVrc2EwRE9yR1FwdlFRLVhoaTFja3I0cFhwZEw5bTNhQ0Y5M2FPZ2pGWmhpX0hKRFg3U05yNTNFeTVwaWNyQ1ZGalFtUU1BRXNlTDFMYk1YS3pKOV9odnlBZm9vWXVaTVNJakJhRG1pOXZFaWtROUExcFhDVXIxWjQ0R0plVkNCWENjcW1YeDV6NmNBTHBUWTRnOEprS2h6SmxneEVoM0xOSmxDMFNwbkszVTFpMWZEb25zQTDSAdIBQVVfeXFMUGlMMXJTTGEtVjlSdFRNeE9MTkhTQzIxRkttRUppUHE1Mk51VVVFQ1hhaU9hcm40TlJfbmV3M1JkVVRGbTZ6cUtjcTUxT2E3ajFnVjZIVE9KS09ONVItRWZvaHJ6X183bVBKdTlULWtLU21GQVNUY292TThjcTZvMEpwZkdaeE5sNmNUYTJZVjVNMi1nRXZCalVzMUxFNEsybmxkV2VhYzhGellibE9aUW95LVRYQ3lpODdabnNiZ1ZxdFpuM2ZXNlo2eWxaOTI4TVZB?oc=5",
       "summary": "Jaraguá supera o Joinville e vence a primeira na Superliga B Masculina ge",
       "date": "2026-12-19T08:00:00+00:00",
-      "image": ""
-    },
-    {
-      "title": "Corinthians assina renovação do patrocínio com o banco BMG - ge",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaWFFNm4xR1dIOU9zMUEwTkl1OFFwVW8tc2pFODF1RDFpQVJ2cnY1ZjlUcmNhUi1KdVZzaGlDczFPQ1JmZEhjNUE3S0JvdzllVXBzZHlKM2tndk4tbmI3LXF6d25ueWtFYTJjVVpqbTgzTFo2VTR1RGVTbFA2S2pZVDllelk3TUQ1b240djhVOXB3UHB5Mkc2RXdaZ3B1V184TDBFTHhUa3p1amZYUWgydlV6aGNFallWZ181am5LNUJPaHpPSzlYZC1n0gHYAUFVX3lxTE9ySDczdnp4ejB6OUIwelktRnl1NkVqbXcwbDk2ZlBGSHlXWUdMMUI4T1hTRmNBTEhzRlQzQi1lU3pFOWJCVEU2OFJDZGx5SVJVazRDODlOUnVRQ2VKLUQ2SWZrcHVhM1hEcW1ucTJKeE1nT0NKcGdCWWpfa3NfTFl3REVRZ1E3ajhNUjZUbTF4XzhFZVhmOG04dFlPMWM2ZlR2ZjhjU2pNNzV0TFBKdWl1UU11VzhjSjVUeVh6blZ2UFkxOVhtRElmTERMeWlWMUpCRVBoWGtKSQ?oc=5",
-      "summary": "Corinthians assina renovação do patrocínio com o banco BMG ge",
-      "date": "2026-12-16T08:00:00+00:00",
       "image": ""
     }
   ]
